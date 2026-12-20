@@ -86,11 +86,21 @@
       if (norm(s.artist) === norm(seed.name))
         push(out, seen, s, 'on the ' + s.places.join(' and ') + ' chart');
     });
-    if (seed.place) {
+    // A city artist has no MusicBrainz place on the card, but we know which city's
+    // list they came from, and that is the same fact stated plainly.
+    var place = seed.place || seed.chartPlace || '';
+    if (place) {
       artists.forEach(function (a) {
-        if (a.place && norm(a.place) === norm(seed.place) && norm(a.name) !== norm(seed.name))
-          out.push({ artist: a, reason: 'MusicBrainz also places ' + a.name + ' in ' + seed.place });
+        var ap = a.place || a.chartPlace || '';
+        if (ap && norm(ap) === norm(place) && norm(a.name) !== norm(seed.name))
+          out.push({ artist: a, reason: 'also listed from ' + place });
       });
+      var p = places.filter(function (x) { return x.name === place; })[0];
+      if (p) {
+        p.songs.slice(0, 6).forEach(function (s) {
+          push(out, seen, s, 'top of the ' + place + ' chart');
+        });
+      }
     }
     return out;
   }
@@ -194,14 +204,6 @@
 
   document.addEventListener('DOMContentLoaded', function () {
     load().then(function () {
-      window.__eng = function () {
-        return { songs: songs.length, artists: artists.length, places: places.length,
-                 ritviz: artists.filter(function (a) { return /ritviz/i.test(a.name); }).length,
-                 hit: JSON.stringify(findArtist('Ritviz') || null).slice(0, 120),
-                 normR: norm('Ritviz'),
-                 normA: artists.filter(function (a) { return /ritviz/i.test(a.name); })
-                   .map(function (a) { return JSON.stringify(norm(a.name)); }) };
-      };
       var form = document.getElementById('eng-form');
       if (!form) return;
       form.addEventListener('submit', function (e) {
