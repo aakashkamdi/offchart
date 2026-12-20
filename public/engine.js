@@ -194,6 +194,10 @@
 
   document.addEventListener('DOMContentLoaded', function () {
     load().then(function () {
+      window.__eng = function () {
+        return { songs: songs.length, artists: artists.length, places: places.length,
+                 ritviz: artists.filter(function (a) { return /ritviz/i.test(a.name); }).length };
+      };
       var form = document.getElementById('eng-form');
       if (!form) return;
       form.addEventListener('submit', function (e) {
