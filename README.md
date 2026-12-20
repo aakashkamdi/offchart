@@ -11,6 +11,17 @@ Place-first music charts. Pick a place, get four lists.
 Every list exports as a plain tracklist, a CSV with ISRC, and an m3u. Each track links
 out to Apple Music and to Spotify.
 
+## Artist gender
+
+Every charting song is tagged with the gender MusicBrainz records for its credited
+artists: `male`, `female`, or both (`female + male`). Each place page says which way its
+chart leans, and the engine takes `male`, `female` or `both`, optionally `in <place>`.
+A song is tagged `male` or `female` only when every artist on its credit is a person
+recorded with that gender. Bands carry no gender in MusicBrainz and nothing is inferred
+from a name, so a credit with a band or an unknown artist on it is left untagged and not
+counted. This is who is on the chart, not who is listening: no free source publishes a
+listener's gender. Check the logic with `python3 test_build.py`.
+
 ## Places
 
 World, India, Pune, Mumbai, Delhi. World is computed: songs ranked by how many of the

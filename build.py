@@ -12,6 +12,7 @@ Sources
   LRCLIB                      one lyric line (free, no key)
 """
 
+import functools
 import json
 import os
 import re
@@ -281,8 +282,9 @@ def mb_artists(area_id, limit=100):
     return out
 
 
+@functools.lru_cache(maxsize=None)
 def mb_artist_place(name):
-    """Where MusicBrainz records this artist. Returns a short place string or None."""
+    """Where MusicBrainz records this artist, and their gender. None when it has no match."""
     url = ("https://musicbrainz.org/ws/2/artist?query=%s&limit=1&fmt=json"
            % urllib.parse.quote('artist:"%s"' % name.replace('"', "")))
     d = get_json(url, tries=5, polite=1.4, timeout=40)
@@ -293,8 +295,55 @@ def mb_artist_place(name):
     if int(a.get("score") or 0) < 90 or norm(a.get("name", "")) != norm(name):
         return None
     area = a.get("area") or {}
+    gender = (a.get("gender") or "").lower()
     return {"place": area.get("name") or "", "type": a.get("type", ""),
-            "id": a.get("id", "")}
+            "id": a.get("id", ""), "gender": "" if gender == "not applicable" else gender}
+
+
+def credit_gender(credit, lookup=mb_artist_place):
+    """The gender MusicBrainz records for an artist credit. "male" or "female" only
+    when every credited artist is a person recorded with it, "female + male" as soon
+    as both appear, otherwise empty: a band carries no gender there, an artist it
+    does not know could be anyone, and nothing is inferred from a name."""
+    # shortcut: the top exact-name hit decides, so a namesake can lend the wrong gender;
+    # upgrade to artist ids (ISRC -> recording -> artist) if a wrong tag shows up
+    # the whole credit first, so "Simon & Garfunkel" stays one act and not two people
+    hits = [lookup(credit)]
+    if not hits[0]:
+        hits = [lookup(n) for n in re.split(r",\s+|\s+&\s+", credit)]
+    found = {h["gender"] if h else "" for h in hits}
+    known = sorted(found - {""})
+    return " + ".join(known) if len(known) > 1 or found == set(known) else ""
+
+
+def gender_block(songs):
+    """Is a chart credited to male artists, female artists or both: a verdict, a split
+    bar and the count behind every segment. Empty when no song carries a tag."""
+    tags = [s["gender"] for s in songs if s.get("gender")]
+    if not tags:
+        return ""
+    male, female, both = tags.count("male"), tags.count("female"), sum("+" in t for t in tags)
+    parts = [("m", "Male", male), ("f", "Female", female), ("b", "Both", both),
+             ("o", "Other", len(tags) - male - female - both),
+             ("n", "Not counted", len(songs) - len(tags))]
+    parts = [p for p in parts if p[2] or p[0] in "mfb"]
+    if male * 2 > len(tags):
+        lean, why = "Leans male", "Male artists alone hold more than half"
+    elif female * 2 > len(tags):
+        lean, why = "Leans female", "Female artists alone hold more than half"
+    else:
+        lean, why = "Both", "Neither male nor female artists alone hold more than half"
+    counts = ", ".join("%d %s" % (n, name.lower()) for _, name, n in parts)
+    bar = "".join('<span class="g-%s" style="flex:%d" title="%s: %d of %d songs"></span>'
+                  % (c, n, name, n, len(songs)) for c, name, n in parts if n)
+    legend = "".join('<li><i class="g-%s"></i>%s <b>%d</b></li>' % (c, name, n)
+                     for c, name, n in parts)
+    return ('<div class="gs"><p class="gv"><strong>%s.</strong> %s of the %d songs counted.</p>'
+            '<div class="gbar" role="img" aria-label="Artist gender on this chart: %s">%s</div>'
+            '<ul class="gl">%s</ul>'
+            '<p class="gn">Artist gender as MusicBrainz records it. Not counted: a band or '
+            'an artist with no recorded gender is on the credit.</p></div>'
+            % (lean, why, len(tags), counts, bar, legend))
 
 
 def mb_release_groups(artist_id, limit=100):
@@ -387,6 +436,13 @@ def build():
         if not s.get("album"):
             s["album"] = dz["album"]
         s["spotify"] = spotify_search(s["artist"], s["title"])
+
+    # ---- artist gender per credit; one at a time, MusicBrainz allows one call a second
+    # shortcut: every run looks every credit up again, a few minutes of calls; commit a
+    # name -> gender file under data/ if the daily build gets too slow
+    log("artist gender for %d credits" % len(keys))
+    for k in keys:
+        pool[k]["gender"] = credit_gender(pool[k]["artist"])
 
     # ---- one lyric line for the top of each chart, once
     targets = {}
@@ -541,7 +597,8 @@ def track_rows(songs, show_rank=True, limit=None):
             links.append('<a class="lnk" href="%s" target="_blank" rel="noopener">Spotify</a>'
                          % esc(s["spotify"]))
         meta = " &middot; ".join(x for x in [esc(s.get("genre", "")),
-                                             esc(s.get("released", "")[:4])] if x)
+                                             esc(s.get("released", "")[:4]),
+                                             esc(s.get("gender", ""))] if x)
         out.append(
             '<li class="tr%s">' % ('' if show_rank else ' norank')
             + ('<span class="rk">%d</span>' % i if show_rank else '')
@@ -648,7 +705,7 @@ def page_shell(title, desc, body, active, root="", extra_script=""):
   <p><strong>What this is.</strong> A place-first chart reader. Every list is built from
   free, public data, refreshed by a scheduled job, and nothing here is guessed.</p>
   <p><strong>Where it comes from.</strong> Charts: Apple Music country charts (marketing
-  tools feed). Track metadata and ISRC: Deezer. Artist places and releases: MusicBrainz.
+  tools feed). Track metadata and ISRC: Deezer. Artist places, gender and releases: MusicBrainz.
   Lyric lines: LRCLIB. No account, no key, no paid tier.</p>
   <p><strong>What does not exist.</strong> No city-level listening chart is published for
   any Indian city, and no state-level chart exists at all, free or paid. City pages say so
@@ -742,13 +799,18 @@ def render_site(payload):
         if p["slug"] == "world":
             continue
         top = p["songs"][0] if p["songs"] else None
+        stat = "%d songs &middot; %d only here" % (len(p["songs"]), p["only_total"])
+        line = "%s — %s" % (top["artist"], top["title"]) if top else ""
+        if p["kind"] == "city" and p["artists"]:
+            # every city reads the India chart, so lead with what differs: who is from there
+            stat = "India-wide chart &middot; %d artists from here" % len(p["artists"])
+            line = "From here: " + ", ".join(a["name"] for a in p["artists"][:3])
         cards.append(
             '<a class="card" href="/%s/">'
             '<span class="cn">%s</span>'
-            '<span class="cc2">%d songs &middot; %d only here</span>'
+            '<span class="cc2">%s</span>'
             '<span class="ct">%s</span>'
-            '</a>' % (p["slug"], esc(p["name"]), len(p["songs"]), p["only_total"],
-                      esc("%s — %s" % (top["artist"], top["title"]) if top else "")))
+            '</a>' % (p["slug"], esc(p["name"]), stat, esc(line)))
     hero_top = world["songs"][0] if world["songs"] else None
     body = f"""
 <section class="hero">
@@ -757,13 +819,16 @@ def render_site(payload):
   <p class="sub">Pick a place. Get four lists: what is charting there now, what is charting
   there and nowhere else, who is actually from there, and one line from the songs.
   Copy any list out as a tracklist, a CSV with ISRC, or an m3u.</p>
-  <div class="now">
-    <span class="nl">Number one, worldwide</span>
-    <span class="nt">{esc(hero_top['title'] if hero_top else '')}</span>
-    <span class="na">{esc(hero_top['artist'] if hero_top else '')}</span>
-  </div>
+  <a class="now" href="/world/">
+    {'<img src="%s" alt="" width="64" height="64">' % esc(hero_top['artwork']) if hero_top and hero_top.get('artwork') else ''}
+    <span class="nw">
+      <span class="nl">Number one, worldwide</span>
+      <span class="nt">{esc(hero_top['title'] if hero_top else '')}</span>
+      <span class="na">{esc(hero_top['artist'] if hero_top else '')}</span>
+    </span>
+  </a>
 </section>
-<section class="grid">
+<section class="grid two">
 {''.join(cards)}
 <a class="card wide" href="/world/">
   <span class="cn">World</span>
@@ -780,7 +845,7 @@ def render_site(payload):
   </a>
   <a class="card" href="/engine/">
     <span class="cn">Engine</span>
-    <span class="cc2">Seed: a song, an artist or a city</span>
+    <span class="cc2">Seed: a song, an artist, a city or a gender</span>
     <span class="ct">Returns what this data can actually support, and says why for every
     pick. No taste profile, no account.</span>
   </a>
@@ -840,6 +905,7 @@ def render_site(payload):
     <h2>Playing here now</h2>
     <span class="cnt">{len(p['songs'])} songs</span>
   </div>
+  {gender_block(p['songs'])}
   <ul class="tracks">
     {track_rows(p['songs'], limit=30)}
   </ul>
@@ -984,20 +1050,31 @@ def render_engine(payload, playlists):
     for p in payload["places"]:
         for a in p["artists"]:
             opts.append('<option value="artist:%s">%s</option>' % (esc(a["name"]), esc(a["name"])))
+    for g in ("male", "female", "both"):
+        for p in payload["places"]:
+            opts.append('<option value="%s in %s"></option>' % (g, esc(p["name"])))
     body = f"""
 <section class="phead">
   <p class="kick">From this data only</p>
   <h1>Engine</h1>
-  <p class="sub">Give it a song, an artist or a city. It answers from the charts, the
-  MusicBrainz artist list and the release dates we already hold, and every pick carries
-  the reason it is there. It does not know your taste and will not pretend to.</p>
+  <p class="sub">Give it a song, an artist or a city, or ask for male, female or both.
+  It answers from the charts, the MusicBrainz artist list and the release dates we
+  already hold, and every pick carries the reason it is there. It does not know your
+  taste and will not pretend to.</p>
 </section>
 <section class="block">
   <form class="eng" id="eng-form">
-    <input id="eng-input" list="eng-list" placeholder="Song, artist or city" autocomplete="off" required>
+    <input id="eng-input" list="eng-list" placeholder="Song, artist, city, or male / female / both" autocomplete="off" required>
     <datalist id="eng-list">{''.join(opts)}</datalist>
     <button class="btn" type="submit">Run it</button>
   </form>
+  <p class="chips">Try
+    <a class="lnk" href="?seed=female">female</a>
+    <a class="lnk" href="?seed=male">male</a>
+    <a class="lnk" href="?seed=both">both</a>
+    <a class="lnk" href="?seed=both+in+India">both in India</a>
+    <a class="lnk" href="?seed=Mumbai">Mumbai</a>
+  </p>
   <p class="bl" id="eng-status">Waiting for a seed.</p>
   <ul class="tracks" id="eng-out"></ul>
   <div class="ex" id="eng-actions" hidden>
@@ -1007,9 +1084,12 @@ def render_engine(payload, playlists):
 </section>
 <section class="src">
   <p><strong>What it can answer:</strong> same artist, same genre tag, songs charting in
-  the same place, other artists MusicBrainz puts in the same city, and release dates.
+  the same place, other artists MusicBrainz puts in the same city, release dates, and
+  songs credited to male artists, female artists or both, by the gender MusicBrainz
+  records for them.
   <strong>What it cannot:</strong> anything about what you personally like, anything
-  outside these charts, and any audio similarity, because we hold no audio features.</p>
+  outside these charts, any audio similarity, because we hold no audio features, and
+  what men or women listen to, because no free source publishes a listener's gender.</p>
 </section>
 """
     write_page(os.path.join("engine", "index.html"), page_shell(

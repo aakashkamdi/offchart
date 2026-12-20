@@ -116,7 +116,19 @@
     return out;
   }
 
-  function render(seedLabel, results) {
+  // "female", "male" or "both", optionally "in <place>": the gender MusicBrainz
+  // records for the credited artists. Never a guess from a name, never the listener.
+  function fromGender(g, place) {
+    var out = [], seen = {};
+    (place ? place.songs : songs).forEach(function (s) {
+      var sg = s.gender || '';
+      if (g === 'both' ? sg.indexOf('+') >= 0 : sg === g)
+        push(out, seen, s, 'MusicBrainz records the credited artists as ' + sg);
+    });
+    return out;
+  }
+
+  function render(seedLabel, results, empty) {
     var list = document.getElementById('eng-out');
     var status = document.getElementById('eng-status');
     last = [];
@@ -152,7 +164,7 @@
     });
     status.textContent = results.length
       ? n + ' picks for "' + seedLabel + '", each with the reason it is here.'
-      : 'Nothing in this data matches "' + seedLabel + '" strongly enough to recommend. Try another spelling, or a city name.';
+      : empty || 'Nothing in this data matches "' + seedLabel + '" strongly enough to recommend. Try another spelling, or a city name.';
     document.getElementById('eng-actions').hidden = !last.length;
     if (last.length) {
       var m3u = ['#EXTM3U'].concat(last.map(function (s) {
@@ -193,6 +205,11 @@
       var a = findArtist(val);
       if (a) return render(a.name, fromArtist(a));
     }
+    var gm = norm(v).match(/^(male|female|both)(?: in (.+))?$/);
+    var gp = gm && gm[2] ? findPlace(gm[2]) : null;
+    if (gm && (!gm[2] || gp)) return render(v, fromGender(gm[1], gp),
+      'No song on ' + (gp ? 'the ' + gp.name + ' chart' : 'these charts') + ' is credited to ' +
+      (gm[1] === 'both' ? 'both male and female artists' : gm[1] + ' artists only') + ' right now.');
     var pl = findPlace(v);
     if (pl) return render(pl.name, fromPlace(pl));
     var ar = findArtist(v);
