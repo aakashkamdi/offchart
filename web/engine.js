@@ -196,7 +196,11 @@
     load().then(function () {
       window.__eng = function () {
         return { songs: songs.length, artists: artists.length, places: places.length,
-                 ritviz: artists.filter(function (a) { return /ritviz/i.test(a.name); }).length };
+                 ritviz: artists.filter(function (a) { return /ritviz/i.test(a.name); }).length,
+                 hit: JSON.stringify(findArtist('Ritviz') || null).slice(0, 120),
+                 normR: norm('Ritviz'),
+                 normA: artists.filter(function (a) { return /ritviz/i.test(a.name); })
+                   .map(function (a) { return JSON.stringify(norm(a.name)); }) };
       };
       var form = document.getElementById('eng-form');
       if (!form) return;
