@@ -35,10 +35,29 @@ World, India, Pune, Mumbai, Delhi. World is computed: songs ranked by how many o
 | Track metadata, ISRC, artist listeners | Deezer public API | free, no key |
 | Artist place and releases | MusicBrainz | free, no key |
 | Lyric lines | LRCLIB | free, no key |
+| 30 second previews | iTunes lookup | free, no key |
+| YouTube video ids | YouTube's public search page | free, no key, unofficial |
 
 Nothing paid, no accounts, no API keys, no database. `build.py` is stdlib-only Python:
 it fetches, computes and writes the site into `public/`. A scheduled GitHub Action runs
 it daily, commits the snapshot under `data/`, and deploys `public/` to GitHub Pages.
+
+## Playlists in one click
+
+- **Open as YouTube playlist** on every list: one link that YouTube turns into a
+  playlist of up to 50 videos, which your own YouTube account can then save.
+- **+** on every track, and **Add all** on every list, put songs in **My playlist** on
+  the Playlists page. It is kept in the browser's local storage: no account, nothing
+  uploaded. It opens on YouTube in one click too, or exports as a tracklist or m3u.
+- The cover of a track plays its 30 second preview.
+
+The YouTube id of a song is the first video on YouTube's public search page for its
+artist and title. That is not an API: it can pick the wrong video, and it can stop
+working, in which case the buttons simply do not appear. Ids are kept in
+`data/youtube.json` so a daily run only looks up songs it has not seen.
+
+There is no one-click save to Spotify or Apple Music. Both need a registered developer
+app and a signed-in user, and this project has neither.
 
 ## What does not exist
 

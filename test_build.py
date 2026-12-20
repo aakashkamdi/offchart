@@ -30,4 +30,16 @@ assert "Leans female" in build.gender_block([{"gender": "female"}])
 assert 'class="g-f" style' not in build.gender_block([{"gender": "male"}])  # zero draws nothing
 assert "<strong>Both.</strong>" in build.gender_block([{"gender": "male"}, {"gender": "female"}])
 assert build.gender_block([{}]) == ""  # an old snapshot with no tags prints nothing
+# one-click YouTube: ids come off a public search page, the list opens as one URL
+assert build.yt_first_video('x"videoRenderer":{"videoId":"Pd1yGW_g2T8","thumb') == "Pd1yGW_g2T8"
+assert build.yt_first_video("<html>captcha</html>") == ""
+two = [{"youtube": "aaaaaaaaaaa"}, {"youtube": ""}, {"youtube": "bbbbbbbbbbb"}]
+assert "watch_videos?video_ids=aaaaaaaaaaa,bbbbbbbbbbb" in build.one_click(two)
+assert "watch_videos" not in build.one_click(two[:2])  # one video is not a playlist
+assert len(build.one_click([{"youtube": "a" * 11}] * 80).split(",")) == 50  # YouTube's cap
+
+import html, json
+row = build.track_rows([{"artist": 'A "B" & C', "title": "T<1>", "preview": "https://p/x.m4a"}])
+assert json.loads(html.unescape(row.split('data-s="')[1].split('"')[0]))["artist"] == 'A "B" & C'
+assert 'data-preview="https://p/x.m4a"' in row and "T&lt;1&gt;" in row
 print("ok")

@@ -18,7 +18,7 @@
 <a href="/delhi/">Delhi</a>
 <a href="/playlists/" class="on">Playlists</a>
 <a href="/engine/">Engine</a></nav>
-  <span class="stamp" data-built="2026-12-20T19:53:09+00:00">Refreshed 21 Dec 2026, 01:23 IST</span>
+  <span class="stamp" data-built="2026-12-20T20:01:59+00:00">Refreshed 21 Dec 2026, 01:31 IST</span>
 </header>
 <main>
 
@@ -29,7 +29,22 @@
   same scheduled run. Nothing is hand-curated and nothing needs an account. Take the m3u
   or the CSV into whatever you listen on, or copy the tracklist.</p>
 </section>
-<section class="grid"><a class="card" href="/playlists/everywhere/"><span class="cn">Everywhere at once</span><span class="cc2">World &middot; 15 tracks</span><span class="ct">Songs on more than one of the 16 country charts we read, ranked by how many.</span></a><a class="card" href="/playlists/new-this-week/"><span class="cn">New this week</span><span class="cc2">World and India &middot; 10 tracks</span><span class="ct">Tracks released in the last 45 days that are already on a chart, newest first.</span></a><a class="card" href="/playlists/india-only/"><span class="cn">India only</span><span class="cc2">India &middot; 15 tracks</span><span class="ct">Songs on the India chart that appear on no other country's chart we read.</span></a><a class="card" href="/playlists/india-now/"><span class="cn">India now</span><span class="cc2">India &middot; 15 tracks</span><span class="ct">The top of the India chart right now.</span></a><a class="card" href="/playlists/pune-only/"><span class="cn">Pune only</span><span class="cc2">Pune &middot; 10 tracks</span><span class="ct">No Pune city chart is published anywhere free. These are songs on the India-wide chart that appear on no other country's chart we read: the nearest real data for a city.</span></a><a class="card" href="/playlists/pune-now/"><span class="cn">Pune now</span><span class="cc2">Pune &middot; 15 tracks</span><span class="ct">No Pune city chart exists. This is the top of the India-wide chart, labelled for what it is.</span></a><a class="card" href="/playlists/mumbai-only/"><span class="cn">Mumbai only</span><span class="cc2">Mumbai &middot; 10 tracks</span><span class="ct">No Mumbai city chart is published anywhere free. These are songs on the India-wide chart that appear on no other country's chart we read: the nearest real data for a city.</span></a><a class="card" href="/playlists/mumbai-now/"><span class="cn">Mumbai now</span><span class="cc2">Mumbai &middot; 15 tracks</span><span class="ct">No Mumbai city chart exists. This is the top of the India-wide chart, labelled for what it is.</span></a><a class="card" href="/playlists/delhi-only/"><span class="cn">Delhi only</span><span class="cc2">Delhi &middot; 10 tracks</span><span class="ct">No Delhi city chart is published anywhere free. These are songs on the India-wide chart that appear on no other country's chart we read: the nearest real data for a city.</span></a><a class="card" href="/playlists/delhi-now/"><span class="cn">Delhi now</span><span class="cc2">Delhi &middot; 15 tracks</span><span class="ct">No Delhi city chart exists. This is the top of the India-wide chart, labelled for what it is.</span></a></section>
+<section class="block" id="mine">
+  <div class="bh">
+    <h2>My playlist</h2>
+    <span class="cnt" id="mine-count">0 songs</span>
+  </div>
+  <p class="bl">Press + on any track on this site, or Add all on any list, and it lands
+  here. It is kept in this browser only: no account, nothing uploaded.</p>
+  <ul class="tracks" id="mine-out"></ul>
+  <div class="ex" id="mine-actions" hidden>
+    <a class="btn" id="mine-yt" target="_blank" rel="noopener">Open as YouTube playlist</a>
+    <button class="btn ghost" id="mine-copy">Copy tracklist</button>
+    <a class="btn ghost" id="mine-m3u" download="offchart-my-playlist.m3u">Download m3u</a>
+    <button class="btn ghost" id="mine-clear">Clear</button>
+  </div>
+</section>
+<section class="grid" style="margin-top:36px"><a class="card" href="/playlists/everywhere/"><span class="cn">Everywhere at once</span><span class="cc2">World &middot; 15 tracks</span><span class="ct">Songs on more than one of the 16 country charts we read, ranked by how many.</span></a><a class="card" href="/playlists/new-this-week/"><span class="cn">New this week</span><span class="cc2">World and India &middot; 10 tracks</span><span class="ct">Tracks released in the last 45 days that are already on a chart, newest first.</span></a><a class="card" href="/playlists/india-only/"><span class="cn">India only</span><span class="cc2">India &middot; 15 tracks</span><span class="ct">Songs on the India chart that appear on no other country's chart we read.</span></a><a class="card" href="/playlists/india-now/"><span class="cn">India now</span><span class="cc2">India &middot; 15 tracks</span><span class="ct">The top of the India chart right now.</span></a><a class="card" href="/playlists/pune-only/"><span class="cn">Pune only</span><span class="cc2">Pune &middot; 10 tracks</span><span class="ct">No Pune city chart is published anywhere free. These are songs on the India-wide chart that appear on no other country's chart we read: the nearest real data for a city.</span></a><a class="card" href="/playlists/pune-now/"><span class="cn">Pune now</span><span class="cc2">Pune &middot; 15 tracks</span><span class="ct">No Pune city chart exists. This is the top of the India-wide chart, labelled for what it is.</span></a><a class="card" href="/playlists/mumbai-only/"><span class="cn">Mumbai only</span><span class="cc2">Mumbai &middot; 10 tracks</span><span class="ct">No Mumbai city chart is published anywhere free. These are songs on the India-wide chart that appear on no other country's chart we read: the nearest real data for a city.</span></a><a class="card" href="/playlists/mumbai-now/"><span class="cn">Mumbai now</span><span class="cc2">Mumbai &middot; 15 tracks</span><span class="ct">No Mumbai city chart exists. This is the top of the India-wide chart, labelled for what it is.</span></a><a class="card" href="/playlists/delhi-only/"><span class="cn">Delhi only</span><span class="cc2">Delhi &middot; 10 tracks</span><span class="ct">No Delhi city chart is published anywhere free. These are songs on the India-wide chart that appear on no other country's chart we read: the nearest real data for a city.</span></a><a class="card" href="/playlists/delhi-now/"><span class="cn">Delhi now</span><span class="cc2">Delhi &middot; 15 tracks</span><span class="ct">No Delhi city chart exists. This is the top of the India-wide chart, labelled for what it is.</span></a></section>
 
 </main>
 <footer class="foot">
@@ -37,11 +52,13 @@
   free, public data, refreshed by a scheduled job, and nothing here is guessed.</p>
   <p><strong>Where it comes from.</strong> Charts: Apple Music country charts (marketing
   tools feed). Track metadata and ISRC: Deezer. Artist places, gender and releases: MusicBrainz.
-  Lyric lines: LRCLIB. No account, no key, no paid tier.</p>
+  Lyric lines: LRCLIB. Previews: iTunes lookup. YouTube links: the first result of a
+  public YouTube search, unofficial and now and then the wrong video. No account, no
+  key, no paid tier.</p>
   <p><strong>What does not exist.</strong> No city-level listening chart is published for
   any Indian city, and no state-level chart exists at all, free or paid. City pages say so
   rather than inventing a number. Spotify and Apple links are search links unless noted.</p>
-  <p class="tiny">Built 20 Dec 2026, 19:53 UTC. One lyric line per track,
+  <p class="tiny">Built 20 Dec 2026, 20:01 UTC. One lyric line per track,
   linked, never full lyrics.</p>
 </footer>
 <script src="../app.js" defer></script>

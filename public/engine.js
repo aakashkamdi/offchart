@@ -149,19 +149,14 @@
         n++;
         return;
       }
-      var s = r.song;
-      last.push(s);
-      var li2 = document.createElement('li');
-      li2.className = 'tr norank';
-      li2.innerHTML = '<span class="cov">' + (s.artwork ? '<img src="' + esc(s.artwork) + '" alt="" loading="lazy" width="52" height="52">' : '') +
-        '</span><span class="tx"><span class="ti">' + esc(s.title) + '</span><span class="ar">' +
-        esc(s.artist) + '</span><span class="mt">' + esc(r.reason) + '</span></span><span class="lk">' +
-        (s.apple_url ? '<a class="lnk" href="' + esc(s.apple_url) + '" target="_blank" rel="noopener">Apple</a>' : '') +
-        (s.spotify ? '<a class="lnk" href="' + esc(s.spotify) + '" target="_blank" rel="noopener">Spotify</a>' : '') +
-        '</span>';
-      list.appendChild(li2);
+      last.push(r.song);
+      list.appendChild(window.offchart.row(r.song, r.reason));
       n++;
     });
+    window.offchart.paint();
+    var yt = document.getElementById('eng-yt');
+    yt.hidden = !window.offchart.youtubeAll(last);
+    yt.href = window.offchart.youtubeAll(last);
     status.textContent = results.length
       ? n + ' picks for "' + seedLabel + '", each with the reason it is here.'
       : empty || 'Nothing in this data matches "' + seedLabel + '" strongly enough to recommend. Try another spelling, or a city name.';
