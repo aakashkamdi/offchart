@@ -1,0 +1,803 @@
+#!/usr/bin/env python3
+"""
+Offchart - place-first music charts.
+
+Stdlib only. Fetches free, keyless sources, computes four lists per place,
+writes a static site into public/ plus export files (txt, csv, m3u).
+
+Sources
+  Apple Marketing Tools RSS   country charts (free, no key)
+  Deezer public API           ISRC + artist listener counts (free, no key)
+  MusicBrainz                 artists by area, latest release (free, no key)
+  LRCLIB                      one lyric line (free, no key)
+"""
+
+import json
+import os
+import re
+import sys
+import time
+import unicodedata
+import urllib.error
+import urllib.parse
+import urllib.request
+from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime, timezone
+
+ROOT = os.path.dirname(os.path.abspath(__file__))
+PUB = os.path.join(ROOT, "public")
+DATA = os.path.join(ROOT, "data")
+CACHE = os.path.join(ROOT, ".cache")
+WEB = os.path.join(ROOT, "web")
+
+UA = "offchart/1.0 ( https://github.com/aakashkamdi/offchart )"
+USE_CACHE = "--cache" in sys.argv
+
+# Countries we read a chart from. The world list is computed across all of them.
+COUNTRIES = [
+    ("us", "United States"), ("gb", "United Kingdom"), ("ca", "Canada"),
+    ("au", "Australia"), ("de", "Germany"), ("fr", "France"), ("es", "Spain"),
+    ("it", "Italy"), ("br", "Brazil"), ("mx", "Mexico"), ("jp", "Japan"),
+    ("kr", "South Korea"), ("id", "Indonesia"), ("ng", "Nigeria"),
+    ("za", "South Africa"), ("in", "India"),
+]
+
+MB = {
+    "india": "d31a9a15-537f-3669-ad53-25753ddd2772",
+    "pune": "b8c7dbf2-3b35-46ab-b2ec-3e8b7934ef55",
+    "mumbai": "e24de96f-81de-4021-8af3-1b656b6b1e42",
+    "delhi": "ae724c3f-35ab-41f6-aa97-07c63f778fca",
+}
+
+PLACES = [
+    {"slug": "world", "name": "World", "kind": "world"},
+    {"slug": "india", "name": "India", "kind": "country", "cc": "in"},
+    {"slug": "pune", "name": "Pune", "kind": "city"},
+    {"slug": "mumbai", "name": "Mumbai", "kind": "city"},
+    {"slug": "delhi", "name": "Delhi", "kind": "city"},
+]
+
+NOW = datetime.now(timezone.utc)
+
+
+# ---------------------------------------------------------------- fetching
+
+def _cache_path(url):
+    key = re.sub(r"[^a-zA-Z0-9]+", "_", url)[-120:]
+    return os.path.join(CACHE, key + ".json")
+
+
+def get_json(url, headers=None, tries=4, timeout=35, polite=0.0):
+    if USE_CACHE:
+        p = _cache_path(url)
+        if os.path.exists(p):
+            try:
+                with open(p, encoding="utf-8") as f:
+                    return json.load(f)
+            except Exception:
+                pass
+    hdrs = {"User-Agent": UA, "Accept": "application/json"}
+    if headers:
+        hdrs.update(headers)
+    last = None
+    for attempt in range(tries):
+        try:
+            req = urllib.request.Request(url, headers=hdrs)
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                body = r.read().decode("utf-8", "replace")
+            data = json.loads(body)
+            if USE_CACHE:
+                os.makedirs(CACHE, exist_ok=True)
+                with open(_cache_path(url), "w", encoding="utf-8") as f:
+                    json.dump(data, f)
+            if polite:
+                time.sleep(polite)
+            return data
+        except Exception as e:  # noqa: BLE001 - any transport error is retryable here
+            last = e
+            time.sleep(min(12, 2.5 * (attempt + 1)))
+    log("  ! failed: %s (%s)" % (url, last))
+    return None
+
+
+def log(msg):
+    print(msg, flush=True)
+
+
+def pmap(fn, items, workers=8):
+    """Run fn over items in a small thread pool, keeping input order."""
+    items = list(items)
+    if not items:
+        return []
+    with ThreadPoolExecutor(max_workers=workers) as ex:
+        return list(ex.map(fn, items))
+
+
+# ---------------------------------------------------------------- helpers
+
+def norm(s):
+    s = unicodedata.normalize("NFKD", s or "").lower()
+    s = re.sub(r"\s*\(feat[^)]*\)|\s*\[[^\]]*\]", " ", s)
+    s = re.sub(r"[^a-z0-9]+", " ", s)
+    return re.sub(r"\s+", " ", s).strip()
+
+
+def song_key(artist, title):
+    return norm(artist) + "|" + norm(title)
+
+
+def art(url, size=200):
+    if not url:
+        return ""
+    return re.sub(r"/\d+x\d+bb\.(jpg|png)$", "/%dx%dbb.\\1" % (size, size), url)
+
+
+def spotify_search(artist, title):
+    q = urllib.parse.quote("%s %s" % (artist, title))
+    return "https://open.spotify.com/search/" + q
+
+
+def esc(s):
+    return (str(s or "")
+            .replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+            .replace('"', "&quot;"))
+
+
+# ---------------------------------------------------------------- charts
+
+def fetch_charts():
+    charts = {}
+
+    def one(item):
+        cc, name = item
+        url = ("https://rss.applemarketingtools.com/api/v2/%s/music/"
+               "most-played/50/songs.json" % cc)
+        return cc, name, get_json(url)
+
+    for cc, name, d in pmap(one, COUNTRIES, workers=6):
+        rows = []
+        if d and d.get("feed"):
+            for i, s in enumerate(d["feed"].get("results", []), start=1):
+                rows.append({
+                    "rank": i,
+                    "title": s.get("name", ""),
+                    "artist": s.get("artistName", ""),
+                    "apple_id": str(s.get("id", "")),
+                    "apple_url": s.get("url", ""),
+                    "artwork": art(s.get("artworkUrl100", "")),
+                    "genre": (s.get("genres") or [{}])[0].get("name", ""),
+                    "released": s.get("releaseDate", ""),
+                    "album": "",
+                })
+        charts[cc] = {"country": name, "updated": (d or {}).get("feed", {}).get("updated", ""),
+                      "songs": rows}
+        log("chart %s: %d songs" % (cc, len(rows)))
+    return charts
+
+
+def world_list(charts):
+    """Rank songs by how many of the tracked countries they chart in, then by best position."""
+    songs = {}
+    for cc, _ in COUNTRIES:
+        for s in charts.get(cc, {}).get("songs", []):
+            k = song_key(s["artist"], s["title"])
+            e = songs.setdefault(k, {"song": s, "countries": {}, "best": 999})
+            e["countries"][cc] = s["rank"]
+            e["best"] = min(e["best"], s["rank"])
+    rows = []
+    for k, e in songs.items():
+        rows.append({
+            "key": k,
+            "song": e["song"],
+            "countries": e["countries"],
+            "n": len(e["countries"]),
+            "best": e["best"],
+        })
+    rows.sort(key=lambda r: (-r["n"], r["best"]))
+    for i, r in enumerate(rows, start=1):
+        r["rank"] = i
+    return rows
+
+
+def only_one_place(world_rows):
+    return [r for r in world_rows if r["n"] == 1][:20]
+
+
+# ---------------------------------------------------------------- enrichment
+
+def deezer_track(artist, title):
+    q = 'artist:"%s" track:"%s"' % (artist.replace('"', ""), title.replace('"', ""))
+    url = "https://api.deezer.com/search?" + urllib.parse.urlencode({"q": q, "limit": 3})
+    d = get_json(url, tries=2)
+    for t in (d or {}).get("data", []) or []:
+        if norm(t.get("title", "")) == norm(title) or norm(title) in norm(t.get("title", "")):
+            return {
+                "isrc": t.get("isrc") or "",
+                "deezer": t.get("link") or "",
+                "album": (t.get("album") or {}).get("title", ""),
+            }
+    return {"isrc": "", "deezer": "", "album": ""}
+
+
+def lrclib_line(artist, title):
+    params = {"track_name": title, "artist_name": artist}
+    url = "https://lrclib.net/api/search?" + urllib.parse.urlencode(params)
+    d = get_json(url, tries=2, polite=0.2)
+    if not isinstance(d, list):
+        return None
+    for rec in d:
+        plain = rec.get("plainLyrics") or ""
+        if not plain.strip():
+            continue
+        lines = [l.strip() for l in plain.splitlines() if l.strip()]
+        bad = ("के बोल", "lyrics", "lyric", "song:", "song :", "read more",
+               "all rights", "copyright", "www.", "http")
+        clean = [l for l in lines
+                 if not any(b in l.lower() for b in bad)
+                 and not re.match(r"^[\[(]", l)
+                 and not re.search(r'"[^"]*"\s*(के बोल|lyrics)', l)]
+        lines = clean or lines
+        pick = ""
+        for l in lines:
+            if 30 <= len(l) <= 92:
+                pick = l
+                break
+        if not pick:
+            pick = max(lines, key=len)
+        if len(pick) > 110:
+            pick = pick[:107].rstrip() + "..."
+        if not pick:
+            continue
+        return {"line": pick, "track": rec.get("trackName", title),
+                "artist": rec.get("artistName", artist),
+                "instrumental": bool(rec.get("instrumental"))}
+    return None
+
+
+def deezer_artist(name):
+    url = "https://api.deezer.com/search/artist?" + urllib.parse.urlencode(
+        {"q": name, "limit": 3})
+    d = get_json(url, tries=2)
+    for a in (d or {}).get("data", []) or []:
+        if norm(a.get("name", "")) == norm(name):
+            return {"fans": a.get("nb_fan") or 0, "albums": a.get("nb_album") or 0,
+                    "url": a.get("link", "")}
+    return None
+
+
+def mb_artists(area_id, limit=100):
+    url = ("https://musicbrainz.org/ws/2/artist?area=%s&limit=%d&fmt=json"
+           % (area_id, limit))
+    d = get_json(url, tries=6, polite=1.4, timeout=45)
+    out = []
+    for a in (d or {}).get("artists", []) or []:
+        if a.get("type") not in ("Person", "Group"):
+            continue
+        dis = (a.get("disambiguation") or "").lower()
+        if any(w in dis for w in ("speaker", "philosopher", "politician", "actor")):
+            continue
+        out.append({"id": a["id"], "name": a.get("name", ""), "type": a.get("type", "")})
+    return out
+
+
+def mb_artist_place(name):
+    """Where MusicBrainz records this artist. Returns a short place string or None."""
+    url = ("https://musicbrainz.org/ws/2/artist?query=%s&limit=1&fmt=json"
+           % urllib.parse.quote('artist:"%s"' % name.replace('"', "")))
+    d = get_json(url, tries=5, polite=1.4, timeout=40)
+    arts = (d or {}).get("artists", []) or []
+    if not arts:
+        return None
+    a = arts[0]
+    if int(a.get("score") or 0) < 90 or norm(a.get("name", "")) != norm(name):
+        return None
+    area = a.get("area") or {}
+    return {"place": area.get("name") or "", "type": a.get("type", ""),
+            "id": a.get("id", "")}
+
+
+def mb_release_groups(artist_id, limit=100):
+    url = ("https://musicbrainz.org/ws/2/release-group?artist=%s&limit=%d&fmt=json"
+           % (artist_id, limit))
+    d = get_json(url, tries=5, polite=1.4, timeout=45)
+    return (d or {}).get("release-groups", []) or []
+
+
+def deezer_artist_albums(artist_url):
+    m = re.search(r"/artist/(\d+)", artist_url or "")
+    if not m:
+        return []
+    d = get_json("https://api.deezer.com/artist/%s/albums?limit=100" % m.group(1), tries=2)
+    return [a.get("title", "") for a in (d or {}).get("data", []) or []]
+
+
+def place_artists(slug, floor, keep=14):
+    area = MB.get(slug)
+    if not area:
+        return []
+    cands = mb_artists(area)
+    log("  mb artists %s: %d" % (slug, len(cands)))
+    found = pmap(lambda a: (a, deezer_artist(a["name"])), cands, workers=8)
+    scored = []
+    for a, dz in found:
+        if not dz:
+            continue
+        scored.append({**a, "fans": dz["fans"], "albums": dz["albums"], "deezer": dz["url"]})
+    scored.sort(key=lambda a: -a["fans"])
+    picked = [a for a in scored if a["fans"] >= floor][:keep]
+    if len(picked) < 5:
+        picked = scored[:keep]
+
+    out = []
+    for a in picked:
+        groups = mb_release_groups(a["id"])
+        dated = [g for g in groups if g.get("first-release-date")]
+        if not dated:
+            continue
+        dated.sort(key=lambda g: g["first-release-date"], reverse=True)
+        g = dated[0]
+        a["latest"] = {"title": g.get("title", ""), "date": g.get("first-release-date", ""),
+                       "type": g.get("primary-type", "")}
+        # The name match alone is not proof: check that the Deezer artist actually
+        # carries a release MusicBrainz attributes to this artist. Without this, a
+        # local band called Albatross would be shown with another band's listeners.
+        dz_titles = [norm(t) for t in deezer_artist_albums(a["deezer"])]
+        mb_titles = [norm(x.get("title", "")) for x in groups]
+        overlap = any(m and d and (m == d or m in d or d in m)
+                      for m in mb_titles[:60] for d in dz_titles[:60])
+        if dz_titles and not overlap:
+            log("    drop %s (no catalogue overlap)" % a["name"])
+            continue
+        out.append(a)
+    out.sort(key=lambda a: (a["latest"] or {}).get("date", ""), reverse=True)
+    return out
+
+
+# ---------------------------------------------------------------- build
+
+def build():
+    os.makedirs(PUB, exist_ok=True)
+    os.makedirs(DATA, exist_ok=True)
+    os.makedirs(os.path.join(PUB, "export"), exist_ok=True)
+    os.makedirs(os.path.join(PUB, "data"), exist_ok=True)
+
+    log("fetching charts")
+    charts = fetch_charts()
+    missing = [cc for cc, _ in COUNTRIES if not charts.get(cc, {}).get("songs")]
+    world_rows = world_list(charts)
+    world_keys = {r["key"] for r in world_rows[:50]}
+    india_songs = charts.get("in", {}).get("songs", [])
+
+    # ---- enrich every song once (ISRC, links, album)
+    pool = {}
+    for r in world_rows[:50]:
+        pool.setdefault(r["key"], r["song"])
+    for s in india_songs:
+        pool.setdefault(song_key(s["artist"], s["title"]), s)
+    keys = list(pool.keys())
+    log("enriching %d songs" % len(keys))
+    got = pmap(lambda k: deezer_track(pool[k]["artist"], pool[k]["title"]), keys, workers=8)
+    for k, dz in zip(keys, got):
+        s = pool[k]
+        s["isrc"] = dz["isrc"]
+        s["deezer"] = dz["deezer"]
+        if not s.get("album"):
+            s["album"] = dz["album"]
+        s["spotify"] = spotify_search(s["artist"], s["title"])
+
+    # ---- one lyric line for the top of each chart, once
+    targets = {}
+    for r in world_rows[:12]:
+        targets.setdefault(r["key"], r["song"])
+    for s in india_songs[:24]:
+        targets.setdefault(song_key(s["artist"], s["title"]), s)
+    tkeys = list(targets.keys())
+    log("lyric lookup for %d tracks" % len(tkeys))
+    lyr = pmap(lambda k: lrclib_line(targets[k]["artist"], targets[k]["title"]),
+               tkeys, workers=4)
+    lyrics_by_key = {k: v for k, v in zip(tkeys, lyr) if v}
+
+    places_out = []
+
+    for place in PLACES:
+        slug = place["slug"]
+        log("place %s" % slug)
+        if place["kind"] == "world":
+            rows = world_rows[:50]
+            chart_label = "Computed from %d Apple Music country charts" % len(COUNTRIES)
+            chart_source = "Apple Music country charts"
+            only = only_one_place(world_rows)
+            only_label = "Charting in exactly one of the %d countries we read" % len(COUNTRIES)
+        elif place["kind"] == "country":
+            rows = [{"key": song_key(s["artist"], s["title"]), "song": s, "rank": s["rank"]}
+                    for s in india_songs]
+            chart_label = "Apple Music Top 50: India"
+            chart_source = "Apple Music India chart"
+            only = [r for r in rows if r["key"] not in world_keys]
+            only_label = "On the India chart, absent from the world list"
+        else:
+            rows = [{"key": song_key(s["artist"], s["title"]), "song": s, "rank": s["rank"]}
+                    for s in india_songs]
+            chart_label = ("India-wide chart. No %s city chart is published anywhere "
+                           "free, so this is the nearest real data" % place["name"])
+            chart_source = "Apple Music India chart"
+            only = [r for r in rows if r["key"] not in world_keys]
+            only_label = "On the India chart, absent from the world list"
+
+        off = {"world": 0, "india": 0, "pune": 4, "mumbai": 8, "delhi": 12}.get(slug, 0)
+        lines = []
+        for r in rows[off:off + 8]:
+            got_line = lyrics_by_key.get(r["key"])
+            if got_line:
+                lines.append({"line": got_line["line"], "track": r["song"]["title"],
+                              "artist": r["song"]["artist"],
+                              "apple_url": r["song"].get("apple_url", ""),
+                              "link": "https://lrclib.net/search?" + urllib.parse.urlencode(
+                                  {"q": "%s %s" % (r["song"]["artist"], r["song"]["title"])})})
+            if len(lines) >= 6:
+                break
+
+        if place["kind"] == "city":
+            artists = place_artists(slug, floor=250)
+            artists_label = "Artists MusicBrainz places in %s, ranked by Deezer listeners" % place["name"]
+        elif place["kind"] == "country":
+            counts = {}
+            for r in rows:
+                a = r["song"]["artist"]
+                counts[a] = counts.get(a, 0) + 1
+            top = sorted(counts.items(), key=lambda kv: (-kv[1], kv[0]))[:12]
+            artists = []
+            for a, c in top:
+                pl = mb_artist_place(a) or {}
+                artists.append({"name": a, "songs": c, "latest": None, "fans": None,
+                                "deezer": "", "place": pl.get("place", "")})
+            artists_label = ("Artists on the India chart, with the place MusicBrainz "
+                             "records for them")
+        else:
+            counts = {}
+            for r in rows:
+                a = r["song"]["artist"]
+                counts[a] = counts.get(a, 0) + 1
+            top = sorted(counts.items(), key=lambda kv: (-kv[1], kv[0]))[:12]
+            artists = []
+            for a, c in top:
+                pl = mb_artist_place(a) or {}
+                artists.append({"name": a, "songs": c, "latest": None, "fans": None,
+                                "deezer": "", "place": pl.get("place", "")})
+            artists_label = "Artists on this chart, with the place MusicBrainz records for them"
+
+        cap = 20 if place["kind"] in ("world", "country") else 10
+        places_out.append({
+            "slug": slug, "name": place["name"], "kind": place["kind"],
+            "chart_label": chart_label, "chart_source": chart_source,
+            "songs": [r["song"] for r in rows],
+            "only": [r["song"] for r in only[:cap]],
+            "only_total": len(only), "chart_total": len(rows),
+            "only_label": only_label,
+            "artists": artists, "artists_label": artists_label,
+            "lines": lines,
+        })
+
+    payload = {
+        "generated": NOW.isoformat(timespec="seconds"),
+        "countries": [{"code": cc, "name": n, "updated": charts.get(cc, {}).get("updated", "")}
+                      for cc, n in COUNTRIES],
+        "missing": missing,
+        "places": places_out,
+    }
+
+    with open(os.path.join(DATA, NOW.strftime("%Y-%m-%d") + ".json"), "w", encoding="utf-8") as f:
+        json.dump(payload, f, ensure_ascii=False, indent=1)
+    with open(os.path.join(PUB, "data", "latest.json"), "w", encoding="utf-8") as f:
+        json.dump(payload, f, ensure_ascii=False, indent=1)
+
+    for p in places_out:
+        write_exports(p)
+    render_site(payload)
+
+    log("done: %d places, %d countries" % (len(places_out), len(COUNTRIES) - len(missing)))
+
+
+# ---------------------------------------------------------------- exports
+
+def write_exports(p):
+    slug = p["slug"]
+    base = os.path.join(PUB, "export", slug)
+    txt = "\n".join("%s - %s" % (s["artist"], s["title"]) for s in p["songs"])
+    with open(base + ".txt", "w", encoding="utf-8") as f:
+        f.write(txt + "\n")
+
+    rows = ["Artist,Title,Album,ISRC,Apple Music,Spotify,Chart position"]
+    for i, s in enumerate(p["songs"], start=1):
+        cells = [s["artist"], s["title"], s.get("album", ""), s.get("isrc", ""),
+                 s.get("apple_url", ""), s.get("spotify", ""), str(i)]
+        rows.append(",".join('"%s"' % str(c).replace('"', '""') for c in cells))
+    with open(base + ".csv", "w", encoding="utf-8") as f:
+        f.write("\n".join(rows) + "\n")
+
+    m3u = ["#EXTM3U"]
+    for s in p["songs"]:
+        m3u.append("#EXTINF:-1,%s - %s" % (s["artist"], s["title"]))
+        m3u.append("%s - %s.mp3" % (s["artist"], s["title"]))
+    with open(base + ".m3u", "w", encoding="utf-8") as f:
+        f.write("\n".join(m3u) + "\n")
+
+
+# ---------------------------------------------------------------- site
+
+def track_rows(songs, show_rank=True, limit=None):
+    out = []
+    for i, s in enumerate(songs[:limit] if limit else songs, start=1):
+        art_url = s.get("artwork", "")
+        links = []
+        if s.get("apple_url"):
+            links.append('<a class="lnk" href="%s" target="_blank" rel="noopener">Apple</a>'
+                         % esc(s["apple_url"]))
+        if s.get("spotify"):
+            links.append('<a class="lnk" href="%s" target="_blank" rel="noopener">Spotify</a>'
+                         % esc(s["spotify"]))
+        meta = " &middot; ".join(x for x in [esc(s.get("genre", "")),
+                                             esc(s.get("released", "")[:4])] if x)
+        out.append(
+            '<li class="tr">'
+            + ('<span class="rk">%d</span>' % i if show_rank else '')
+            + '<span class="cov">%s</span>' % (
+                '<img src="%s" alt="" loading="lazy" width="52" height="52">' % esc(art_url)
+                if art_url else '')
+            + '<span class="tx"><span class="ti">%s</span><span class="ar">%s</span>'
+              '<span class="mt">%s</span></span>' % (esc(s["title"]), esc(s["artist"]), meta)
+            + '<span class="lk">%s</span>' % "".join(links)
+            + '</li>')
+    return "\n".join(out)
+
+
+def artist_cards(artists):
+    out = []
+    for a in artists:
+        bits = []
+        if a.get("place"):
+            bits.append("MusicBrainz: %s" % esc(a["place"]))
+        if a.get("fans"):
+            bits.append("{:,} Deezer listeners".format(a["fans"]))
+        if a.get("songs"):
+            bits.append("%d song%s on the chart" % (a["songs"], "" if a["songs"] == 1 else "s"))
+        latest = a.get("latest") or {}
+        if latest.get("date"):
+            bits.append("latest: %s (%s)" % (esc(latest.get("title", "")), latest["date"][:4]))
+        links = []
+        if a.get("deezer"):
+            links.append('<a class="lnk" href="%s" target="_blank" rel="noopener">Deezer</a>'
+                         % esc(a["deezer"]))
+        links.append('<a class="lnk" href="https://open.spotify.com/search/%s" target="_blank" '
+                     'rel="noopener">Spotify</a>' % urllib.parse.quote(a["name"]))
+        out.append(
+            '<li class="ac"><span class="an">%s</span><span class="am">%s</span>'
+            '<span class="lk">%s</span></li>'
+            % (esc(a["name"]), " &middot; ".join(bits), "".join(links)))
+    return "\n".join(out)
+
+
+def lyric_list(lines):
+    out = []
+    for l in lines:
+        out.append(
+            '<li class="ly"><p class="lq">&ldquo;%s&rdquo;</p>'
+            '<p class="ls">%s &mdash; <a href="%s" target="_blank" rel="noopener">%s</a>'
+            '<span class="sep">/</span><a href="%s" target="_blank" rel="noopener">lyrics</a></p></li>'
+            % (esc(l["line"]), esc(l["artist"]), esc(l["apple_url"]), esc(l["track"]),
+               esc(l["link"])))
+    return "\n".join(out)
+
+
+def nav(active):
+    items = []
+    for p in PLACES:
+        cls = ' class="on"' if p["slug"] == active else ""
+        href = "/" if p["slug"] == "world" else "/%s/" % p["slug"]
+        items.append('<a href="%s"%s>%s</a>' % (href, cls, p["name"]))
+    return "\n".join(items)
+
+
+def page_shell(title, desc, body, active, root=""):
+    return f"""<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{esc(title)}</title>
+<meta name="description" content="{esc(desc)}">
+<link rel="stylesheet" href="{root}style.css">
+<link rel="icon" href="{root}favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<header class="top">
+  <a class="mark" href="{root}/">offchart<span class="dot">.</span></a>
+  <nav class="pl">{nav(active)}</nav>
+</header>
+<main>
+{body}
+</main>
+<footer class="foot">
+  <p><strong>What this is.</strong> A place-first chart reader. Every list is built from
+  free, public data, refreshed by a scheduled job, and nothing here is guessed.</p>
+  <p><strong>Where it comes from.</strong> Charts: Apple Music country charts (marketing
+  tools feed). Track metadata and ISRC: Deezer. Artist places and releases: MusicBrainz.
+  Lyric lines: LRCLIB. No account, no key, no paid tier.</p>
+  <p><strong>What does not exist.</strong> No city-level listening chart is published for
+  any Indian city, and no state-level chart exists at all, free or paid. City pages say so
+  rather than inventing a number. Spotify and Apple links are search links unless noted.</p>
+  <p class="tiny">Built {NOW.strftime('%d %b %Y, %H:%M UTC')}. One lyric line per track,
+  linked, never full lyrics.</p>
+</footer>
+<script src="{root}app.js" defer></script>
+</body>
+</html>
+"""
+
+
+def render_site(payload):
+    places = {p["slug"]: p for p in payload["places"]}
+    world = places["world"]
+
+    # index
+    cards = []
+    for p in payload["places"]:
+        if p["slug"] == "world":
+            continue
+        top = p["songs"][0] if p["songs"] else None
+        cards.append(
+            '<a class="card" href="/%s/">'
+            '<span class="cn">%s</span>'
+            '<span class="cc2">%d songs &middot; %d only here</span>'
+            '<span class="ct">%s</span>'
+            '</a>' % (p["slug"], esc(p["name"]), len(p["songs"]), len(p["only"]),
+                      esc("%s — %s" % (top["artist"], top["title"]) if top else "")))
+    hero_top = world["songs"][0] if world["songs"] else None
+    body = f"""
+<section class="hero">
+  <p class="kick">Place-first music</p>
+  <h1>What a place is<br>actually playing.</h1>
+  <p class="sub">Pick a place. Get four lists: what is charting there now, what is charting
+  there and nowhere else, who is actually from there, and one line from the songs.
+  Copy any list out as a tracklist, a CSV with ISRC, or an m3u.</p>
+  <div class="now">
+    <span class="nl">Number one, worldwide</span>
+    <span class="nt">{esc(hero_top['title'] if hero_top else '')}</span>
+    <span class="na">{esc(hero_top['artist'] if hero_top else '')}</span>
+  </div>
+</section>
+<section class="grid">
+{''.join(cards)}
+<a class="card wide" href="/world/">
+  <span class="cn">World</span>
+  <span class="cc2">{len(world['songs'])} songs &middot; {len(payload['countries'])} countries read</span>
+  <span class="ct">The list nobody publishes: songs ranked by how many countries they chart in.</span>
+</a>
+</section>
+<section class="note">
+  <h2>How the four lists work</h2>
+  <ol class="how">
+    <li><strong>Playing here now.</strong> The Apple Music chart for that place. Real
+    positions, refreshed daily.</li>
+    <li><strong>Only here.</strong> That chart minus everything on the world list. The
+    songs a place has to itself.</li>
+    <li><strong>From here.</strong> Artists MusicBrainz places in that city or country,
+    ranked by Deezer listeners, newest release first.</li>
+    <li><strong>One line.</strong> A single line from a lyric, linked to the track. Not the
+    whole song.</li>
+  </ol>
+</section>
+"""
+    write_page("index.html", page_shell(
+        "offchart - what a place is actually playing",
+        "Place-first music charts: what is playing in a city or country now, what is charting there and nowhere else, and who is from there.",
+        body, "world", root=""))
+
+    for p in payload["places"]:
+        slug = p["slug"]
+        os.makedirs(os.path.join(PUB, slug), exist_ok=True)
+        root = "../"
+        if p["only_total"] == 0:
+            only_note = "Nothing on this chart is unique to it right now."
+        elif p["only_total"] >= p["chart_total"]:
+            only_note = ("Every one of the %d songs on this chart charts in none of the other "
+                         "countries we read. This chart is almost entirely its own."
+                         % p["chart_total"])
+        else:
+            only_note = "Showing the first %d of %d." % (len(p["only"]), p["only_total"])
+        missing_note = ""
+        if payload["missing"]:
+            missing_note = ('<p class="warn">Some country charts did not load this run: %s. '
+                            'Lists that depend on them are shorter than usual.</p>'
+                            % ", ".join(payload["missing"]))
+        body = f"""
+<section class="phead">
+  <p class="kick">{'Place' if p['kind'] != 'world' else 'Everything'}</p>
+  <h1>{esc(p['name'])}</h1>
+  <p class="sub">{esc(p['chart_label'])}</p>
+  {missing_note}
+</section>
+
+<section class="block">
+  <div class="bh">
+    <h2>Playing here now</h2>
+    <span class="cnt">{len(p['songs'])} songs</span>
+  </div>
+  <ul class="tracks">
+    {track_rows(p['songs'], limit=30)}
+  </ul>
+  <div class="ex" data-slug="{slug}">
+    <button class="btn" data-copy="txt">Copy tracklist</button>
+    <button class="btn" data-copy="csv">Copy CSV (ISRC)</button>
+    <a class="btn ghost" href="{root}export/{slug}.m3u" download>Download m3u</a>
+    <a class="btn ghost" href="{root}export/{slug}.csv" download>CSV file</a>
+  </div>
+</section>
+
+<section class="block">
+  <div class="bh">
+    <h2>Only here</h2>
+    <span class="cnt">{p['only_total']} of {p['chart_total']}</span>
+  </div>
+  <p class="bl">{esc(p['only_label'])}. {only_note}</p>
+  <ul class="tracks">
+    {track_rows(p['only'], show_rank=False) or '<li class="empty">Nothing unique this run. Every song on this chart is also charting somewhere else.</li>'}
+  </ul>
+</section>
+
+<section class="block">
+  <div class="bh">
+    <h2>From here</h2>
+    <span class="cnt">{len(p['artists'])} artists</span>
+  </div>
+  <p class="bl">{esc(p['artists_label'])}.</p>
+  <ul class="artists">
+    {artist_cards(p['artists']) or '<li class="empty">No artist data for this place this run.</li>'}
+  </ul>
+</section>
+
+<section class="block">
+  <div class="bh">
+    <h2>One line</h2>
+    <span class="cnt">{len(p['lines'])} tracks</span>
+  </div>
+  <p class="bl">A single line from a song on this chart, linked. Never the full lyric.</p>
+  <ul class="lyrics">
+    {lyric_list(p['lines']) or '<li class="empty">No lyric lines matched this run.</li>'}
+  </ul>
+</section>
+
+<section class="src">
+  <p><strong>Source this page:</strong> {esc(p['chart_source'])}. Artists: MusicBrainz
+  area lookup. ISRC and listener counts: Deezer. Lyric lines: LRCLIB. Refreshed daily by a
+  scheduled job; the raw snapshot for this run is at
+  <a href="{root}data/latest.json">data/latest.json</a>.</p>
+</section>
+"""
+        write_page(os.path.join(slug, "index.html"), page_shell(
+            "%s - offchart" % p["name"],
+            "What %s is playing now, what it alone is playing, who is from there, and one line from the songs." % p["name"],
+            body, slug, root=root))
+
+    # static assets
+    for name in ("style.css", "app.js", "favicon.svg"):
+        src = os.path.join(WEB, name)
+        if os.path.exists(src):
+            with open(src, encoding="utf-8") as f:
+                content = f.read()
+            with open(os.path.join(PUB, name), "w", encoding="utf-8") as f:
+                f.write(content)
+
+    with open(os.path.join(PUB, ".nojekyll"), "w", encoding="utf-8") as f:
+        f.write("")
+
+
+def write_page(rel, html):
+    path = os.path.join(PUB, rel)
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path, "w", encoding="utf-8") as f:
+        f.write(html)
+
+
+if __name__ == "__main__":
+    build()

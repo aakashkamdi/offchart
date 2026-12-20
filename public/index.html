@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>offchart - what a place is actually playing</title>
+<meta name="description" content="Place-first music charts: what is playing in a city or country now, what is charting there and nowhere else, and who is from there.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<header class="top">
+  <a class="mark" href="/">offchart<span class="dot">.</span></a>
+  <nav class="pl"><a href="/" class="on">World</a>
+<a href="/india/">India</a>
+<a href="/pune/">Pune</a>
+<a href="/mumbai/">Mumbai</a>
+<a href="/delhi/">Delhi</a></nav>
+</header>
+<main>
+
+<section class="hero">
+  <p class="kick">Place-first music</p>
+  <h1>What a place is<br>actually playing.</h1>
+  <p class="sub">Pick a place. Get four lists: what is charting there now, what is charting
+  there and nowhere else, who is actually from there, and one line from the songs.
+  Copy any list out as a tracklist, a CSV with ISRC, or an m3u.</p>
+  <div class="now">
+    <span class="nl">Number one, worldwide</span>
+    <span class="nt">All I Want for Christmas Is You</span>
+    <span class="na">Mariah Carey</span>
+  </div>
+</section>
+<section class="grid">
+<a class="card" href="/india/"><span class="cn">India</span><span class="cc2">50 songs &middot; 20 only here</span><span class="ct">Karan Aujla &amp; MXRCI — Ashke</span></a><a class="card" href="/pune/"><span class="cn">Pune</span><span class="cc2">50 songs &middot; 10 only here</span><span class="ct">Karan Aujla &amp; MXRCI — Ashke</span></a><a class="card" href="/mumbai/"><span class="cn">Mumbai</span><span class="cc2">50 songs &middot; 10 only here</span><span class="ct">Karan Aujla &amp; MXRCI — Ashke</span></a><a class="card" href="/delhi/"><span class="cn">Delhi</span><span class="cc2">50 songs &middot; 10 only here</span><span class="ct">Karan Aujla &amp; MXRCI — Ashke</span></a>
+<a class="card wide" href="/world/">
+  <span class="cn">World</span>
+  <span class="cc2">50 songs &middot; 16 countries read</span>
+  <span class="ct">The list nobody publishes: songs ranked by how many countries they chart in.</span>
+</a>
+</section>
+<section class="note">
+  <h2>How the four lists work</h2>
+  <ol class="how">
+    <li><strong>Playing here now.</strong> The Apple Music chart for that place. Real
+    positions, refreshed daily.</li>
+    <li><strong>Only here.</strong> That chart minus everything on the world list. The
+    songs a place has to itself.</li>
+    <li><strong>From here.</strong> Artists MusicBrainz places in that city or country,
+    ranked by Deezer listeners, newest release first.</li>
+    <li><strong>One line.</strong> A single line from a lyric, linked to the track. Not the
+    whole song.</li>
+  </ol>
+</section>
+
+</main>
+<footer class="foot">
+  <p><strong>What this is.</strong> A place-first chart reader. Every list is built from
+  free, public data, refreshed by a scheduled job, and nothing here is guessed.</p>
+  <p><strong>Where it comes from.</strong> Charts: Apple Music country charts (marketing
+  tools feed). Track metadata and ISRC: Deezer. Artist places and releases: MusicBrainz.
+  Lyric lines: LRCLIB. No account, no key, no paid tier.</p>
+  <p><strong>What does not exist.</strong> No city-level listening chart is published for
+  any Indian city, and no state-level chart exists at all, free or paid. City pages say so
+  rather than inventing a number. Spotify and Apple links are search links unless noted.</p>
+  <p class="tiny">Built 20 Dec 2026, 15:47 UTC. One lyric line per track,
+  linked, never full lyrics.</p>
+</footer>
+<script src="app.js" defer></script>
+</body>
+</html>
