@@ -150,3 +150,18 @@ h1{font-size:clamp(38px,7vw,66px);line-height:.98;letter-spacing:-.045em;margin:
   .lk{grid-column:1/-1;justify-content:flex-start}
   .hero{padding:40px 0 28px}
 }
+
+/* refresh stamp */
+.stamp{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);white-space:nowrap}
+
+/* two-up card row */
+.grid.two{grid-template-columns:repeat(auto-fit,minmax(260px,1fr));margin-top:0}
+
+/* engine */
+.eng{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 14px}
+.eng input{
+  flex:1 1 300px;background:var(--panel);border:1px solid var(--line);border-radius:999px;
+  padding:11px 18px;color:var(--ink);font:inherit;
+}
+.eng input:focus{outline:none;border-color:var(--acc)}
+.eng input::placeholder{color:#5d5a55}

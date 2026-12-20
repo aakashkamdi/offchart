@@ -22,7 +22,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 PUB = os.path.join(ROOT, "public")
@@ -604,10 +604,27 @@ def nav(active):
         cls = ' class="on"' if p["slug"] == active else ""
         href = "/" if p["slug"] == "world" else "/%s/" % p["slug"]
         items.append('<a href="%s"%s>%s</a>' % (href, cls, p["name"]))
+    for slug, label in (("playlists", "Playlists"), ("engine", "Engine")):
+        cls = ' class="on"' if slug == active else ""
+        items.append('<a href="/%s/"%s>%s</a>' % (slug, cls, label))
     return "\n".join(items)
 
 
+def ist_human(iso):
+    try:
+        t = datetime.fromisoformat(iso.replace("Z", "+00:00"))
+    except Exception:
+        return iso
+    t = t.astimezone(timezone(timedelta(hours=5, minutes=30)))
+    return t.strftime("%d %b %Y, %H:%M IST")
+
+
+BUILD_STAMP = NOW.isoformat(timespec="seconds")
+
+
 def page_shell(title, desc, body, active, root=""):
+    built = BUILD_STAMP
+    built_human = ist_human(built)
     return f"""<!doctype html>
 <html lang="en">
 <head>
@@ -622,6 +639,7 @@ def page_shell(title, desc, body, active, root=""):
 <header class="top">
   <a class="mark" href="{root}/">offchart<span class="dot">.</span></a>
   <nav class="pl">{nav(active)}</nav>
+  <span class="stamp" data-built="{built}">Refreshed {built_human}</span>
 </header>
 <main>
 {body}
@@ -644,11 +662,72 @@ def page_shell(title, desc, body, active, root=""):
 """
 
 
+def build_playlists(payload):
+    """Playlists are derived from the same snapshot the pages use, on every run."""
+    places = {p["slug"]: p for p in payload["places"]}
+    try:
+        gen = datetime.fromisoformat(payload["generated"].replace("Z", "+00:00"))
+    except Exception:
+        gen = NOW
+    out = []
+    world = places["world"]
+    multi = [x for x in world["songs"] if x.get("n_countries", 1) > 1]
+    out.append({
+        "slug": "everywhere", "title": "Everywhere at once", "place": "World",
+        "why": "Songs on more than one of the %d country charts we read, ranked by how many."
+               % len(payload["countries"]),
+        "songs": multi[:15],
+    })
+
+    fresh, seen = [], set()
+    for slug in ("world", "india"):
+        for x in places[slug]["songs"]:
+            k = (x.get("artist"), x.get("title"))
+            d = x.get("released") or ""
+            if k in seen or len(d) < 10:
+                continue
+            try:
+                rd = datetime.fromisoformat(d)
+                if rd.tzinfo is None:
+                    rd = rd.replace(tzinfo=timezone.utc)
+            except Exception:
+                continue
+            if 0 <= (gen - rd).days <= 45:
+                seen.add(k)
+                fresh.append(x)
+    fresh.sort(key=lambda x: x.get("released", ""), reverse=True)
+    out.append({
+        "slug": "new-this-week", "title": "New this week", "place": "World and India",
+        "why": "Tracks released in the last 45 days that are already on a chart, newest first.",
+        "songs": fresh[:15],
+    })
+
+    for slug in ("india", "pune", "mumbai", "delhi"):
+        pl = places[slug]
+        if pl["only"]:
+            out.append({
+                "slug": slug + "-only", "title": "%s only" % pl["name"], "place": pl["name"],
+                "why": "Songs on the %s chart that appear on no other country's chart we read."
+                       % pl["name"],
+                "songs": pl["only"][:15],
+            })
+        out.append({
+            "slug": slug + "-now", "title": "%s now" % pl["name"], "place": pl["name"],
+            "why": "The top of the %s chart right now." % pl["name"],
+            "songs": pl["songs"][:15],
+        })
+    return out
+
+
 def render_site(payload):
+    global BUILD_STAMP
+    BUILD_STAMP = payload.get("generated") or NOW.isoformat(timespec="seconds")
     places = {p["slug"]: p for p in payload["places"]}
     world = places["world"]
+    playlists = build_playlists(payload)
+    payload["playlists"] = [{"slug": p["slug"], "title": p["title"], "place": p["place"],
+                             "why": p["why"], "count": len(p["songs"])} for p in playlists]
 
-    # index
     cards = []
     for p in payload["places"]:
         if p["slug"] == "world":
@@ -659,7 +738,7 @@ def render_site(payload):
             '<span class="cn">%s</span>'
             '<span class="cc2">%d songs &middot; %d only here</span>'
             '<span class="ct">%s</span>'
-            '</a>' % (p["slug"], esc(p["name"]), len(p["songs"]), len(p["only"]),
+            '</a>' % (p["slug"], esc(p["name"]), len(p["songs"]), p["only_total"],
                       esc("%s — %s" % (top["artist"], top["title"]) if top else "")))
     hero_top = world["songs"][0] if world["songs"] else None
     body = f"""
@@ -682,6 +761,20 @@ def render_site(payload):
   <span class="cc2">{len(world['songs'])} songs &middot; {len(payload['countries'])} countries read</span>
   <span class="ct">The list nobody publishes: songs ranked by how many countries they chart in.</span>
 </a>
+</section>
+<section class="grid two">
+  <a class="card" href="/playlists/">
+    <span class="cn">Playlists</span>
+    <span class="cc2">{len(playlists)} built from this run</span>
+    <span class="ct">Every mix is generated from the same data as the pages, and rebuilt
+    daily. Pick a city, take the mix, import it anywhere.</span>
+  </a>
+  <a class="card" href="/engine/">
+    <span class="cn">Engine</span>
+    <span class="cc2">Seed: a song, an artist or a city</span>
+    <span class="ct">Returns what this data can actually support, and says why for every
+    pick. No taste profile, no account.</span>
+  </a>
 </section>
 <section class="note">
   <h2>How the four lists work</h2>
@@ -719,6 +812,12 @@ def render_site(payload):
             missing_note = ('<p class="warn">Some country charts did not load this run: %s. '
                             'Lists that depend on them are shorter than usual.</p>'
                             % ", ".join(payload["missing"]))
+        pl_links = [x for x in playlists if x["place"] == p["name"]]
+        pl_block = ""
+        if pl_links:
+            pl_block = ('<div class="ex">' + "".join(
+                '<a class="btn ghost" href="/playlists/%s/">Playlist: %s</a>' % (x["slug"], esc(x["title"]))
+                for x in pl_links) + "</div>")
         body = f"""
 <section class="phead">
   <p class="kick">{'Place' if p['kind'] != 'world' else 'Everything'}</p>
@@ -741,6 +840,7 @@ def render_site(payload):
     <a class="btn ghost" href="{root}export/{slug}.m3u" download>Download m3u</a>
     <a class="btn ghost" href="{root}export/{slug}.csv" download>CSV file</a>
   </div>
+  {pl_block}
 </section>
 
 <section class="block">
@@ -778,7 +878,7 @@ def render_site(payload):
 
 <section class="src">
   <p><strong>Source this page:</strong> {esc(p['chart_source'])}. Artists: MusicBrainz
-  area lookup. ISRC and listener counts: Deezer. Lyric lines: LRCLIB. Refreshed daily by a
+  area lookup. ISRC and listener counts: Deezer. Lyric lines: LRCLIB. Refreshed by a
   scheduled job; the raw snapshot for this run is at
   <a href="{root}data/latest.json">data/latest.json</a>.</p>
 </section>
@@ -788,8 +888,17 @@ def render_site(payload):
             "What %s is playing now, what it alone is playing, who is from there, and one line from the songs." % p["name"],
             body, slug, root=root))
 
-    # static assets
-    for name in ("style.css", "app.js", "favicon.svg"):
+    render_playlists(playlists)
+    render_engine(payload, playlists)
+
+    # the published snapshot carries the playlists too, so everything a page shows
+    # can be read back from one file
+    for target in (os.path.join(PUB, "data", "latest.json"),
+                   os.path.join(DATA, (payload.get("generated") or BUILD_STAMP)[:10] + ".json")):
+        with open(target, "w", encoding="utf-8") as f:
+            json.dump(payload, f, ensure_ascii=False, indent=1)
+
+    for name in ("style.css", "app.js", "engine.js", "favicon.svg"):
         src = os.path.join(WEB, name)
         if os.path.exists(src):
             with open(src, encoding="utf-8") as f:
@@ -799,6 +908,105 @@ def render_site(payload):
 
     with open(os.path.join(PUB, ".nojekyll"), "w", encoding="utf-8") as f:
         f.write("")
+
+
+def render_playlists(playlists):
+    cards = []
+    for pl in playlists:
+        cards.append(
+            '<a class="card" href="/playlists/%s/">'
+            '<span class="cn">%s</span>'
+            '<span class="cc2">%s &middot; %d tracks</span>'
+            '<span class="ct">%s</span></a>'
+            % (pl["slug"], esc(pl["title"]), esc(pl["place"]), len(pl["songs"]), esc(pl["why"])))
+    body = f"""
+<section class="phead">
+  <p class="kick">Built every run</p>
+  <h1>Playlists</h1>
+  <p class="sub">Every mix here is computed from the same snapshot as the pages, in the
+  same scheduled run. Nothing is hand-curated and nothing needs an account. Take the m3u
+  or the CSV into whatever you listen on, or copy the tracklist.</p>
+</section>
+<section class="grid">{''.join(cards)}</section>
+"""
+    write_page(os.path.join("playlists", "index.html"), page_shell(
+        "Playlists - offchart",
+        "Playlists generated from live chart data: everywhere at once, new this week, and each city's only-here mix.",
+        body, "playlists", root="../"))
+
+    for pl in playlists:
+        slug = pl["slug"]
+        os.makedirs(os.path.join(PUB, "playlists", slug), exist_ok=True)
+        write_exports({"slug": "playlist-" + slug, "songs": pl["songs"]})
+        body = f"""
+<section class="phead">
+  <p class="kick">{esc(pl['place'])}</p>
+  <h1>{esc(pl['title'])}</h1>
+  <p class="sub">{esc(pl['why'])}</p>
+</section>
+<section class="block">
+  <div class="bh">
+    <h2>Tracks</h2>
+    <span class="cnt">{len(pl['songs'])} songs</span>
+  </div>
+  <ul class="tracks">{track_rows(pl['songs'])}</ul>
+  <div class="ex" data-slug="playlist-{slug}">
+    <button class="btn" data-copy="txt">Copy tracklist</button>
+    <button class="btn" data-copy="csv">Copy CSV (ISRC)</button>
+    <a class="btn ghost" href="/export/playlist-{slug}.m3u" download>Download m3u</a>
+    <a class="btn ghost" href="/export/playlist-{slug}.csv" download>CSV file</a>
+  </div>
+  <p class="bl" style="margin-top:18px">Import: most players take an m3u or a CSV with
+  ISRC. Nothing is saved to an account from here, because that would need a login.</p>
+</section>
+"""
+        write_page(os.path.join("playlists", slug, "index.html"), page_shell(
+            "%s - offchart" % pl["title"], pl["why"], body, "playlists", root="../../"))
+
+
+def render_engine(payload, playlists):
+    opts = []
+    for p in payload["places"]:
+        opts.append('<option value="place:%s">%s</option>' % (p["slug"], esc(p["name"])))
+    for p in payload["places"]:
+        for x in p["songs"][:20]:
+            opts.append('<option value="song:%s|%s">%s — %s</option>'
+                        % (esc(x["artist"]), esc(x["title"]), esc(x["title"]), esc(x["artist"])))
+    for p in payload["places"]:
+        for a in p["artists"]:
+            opts.append('<option value="artist:%s">%s</option>' % (esc(a["name"]), esc(a["name"])))
+    body = f"""
+<section class="phead">
+  <p class="kick">From this data only</p>
+  <h1>Engine</h1>
+  <p class="sub">Give it a song, an artist or a city. It answers from the charts, the
+  MusicBrainz artist list and the release dates we already hold, and every pick carries
+  the reason it is there. It does not know your taste and will not pretend to.</p>
+</section>
+<section class="block">
+  <form class="eng" id="eng-form">
+    <input id="eng-input" list="eng-list" placeholder="Song, artist or city" autocomplete="off" required>
+    <datalist id="eng-list">{''.join(opts)}</datalist>
+    <button class="btn" type="submit">Run it</button>
+  </form>
+  <p class="bl" id="eng-status">Waiting for a seed.</p>
+  <ul class="tracks" id="eng-out"></ul>
+  <div class="ex" id="eng-actions" hidden>
+    <button class="btn" id="eng-copy">Copy tracklist</button>
+    <a class="btn ghost" id="eng-m3u" download>Download m3u</a>
+  </div>
+</section>
+<section class="src">
+  <p><strong>What it can answer:</strong> same artist, same genre tag, songs charting in
+  the same place, other artists MusicBrainz puts in the same city, and release dates.
+  <strong>What it cannot:</strong> anything about what you personally like, anything
+  outside these charts, and any audio similarity, because we hold no audio features.</p>
+</section>
+"""
+    write_page(os.path.join("engine", "index.html"), page_shell(
+        "Engine - offchart",
+        "Seed a song, artist or city and get picks from the chart data, each with the reason it was chosen.",
+        body, "engine", root="../"))
 
 
 def write_page(rel, html):

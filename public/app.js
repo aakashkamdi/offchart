@@ -29,6 +29,21 @@
     }
   }
 
+  // The stamp is rendered from the timestamp the build actually used. The absolute
+  // time is in the HTML; this only makes the age readable and keeps it honest as
+  // the page gets older, including if the daily build ever stops.
+  document.querySelectorAll('[data-built]').forEach(function (el) {
+    var t = new Date(el.getAttribute('data-built'));
+    if (isNaN(t.getTime())) return;
+    var mins = Math.floor((Date.now() - t.getTime()) / 60000);
+    var label;
+    if (mins < 2) label = 'refreshed just now';
+    else if (mins < 60) label = 'refreshed ' + mins + ' min ago';
+    else if (mins < 60 * 36) label = 'refreshed ' + Math.floor(mins / 60) + ' h ago';
+    else label = 'refreshed ' + Math.floor(mins / 1440) + ' days ago';
+    el.textContent = label + ' \u00b7 ' + el.textContent.replace(/^Refreshed /, '');
+  });
+
   document.querySelectorAll('[data-copy]').forEach(function (btn) {
     btn.addEventListener('click', async function () {
       var box = btn.closest('.ex');
