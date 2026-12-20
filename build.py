@@ -543,7 +543,7 @@ def track_rows(songs, show_rank=True, limit=None):
         meta = " &middot; ".join(x for x in [esc(s.get("genre", "")),
                                              esc(s.get("released", "")[:4])] if x)
         out.append(
-            '<li class="tr">'
+            '<li class="tr%s">' % ('' if show_rank else ' norank')
             + ('<span class="rk">%d</span>' % i if show_rank else '')
             + '<span class="cov">%s</span>' % (
                 '<img src="%s" alt="" loading="lazy" width="52" height="52">' % esc(art_url)
@@ -808,5 +808,21 @@ def write_page(rel, html):
         f.write(html)
 
 
+def render_from(path):
+    with open(path, encoding="utf-8") as f:
+        payload = json.load(f)
+    os.makedirs(os.path.join(PUB, "export"), exist_ok=True)
+    os.makedirs(os.path.join(PUB, "data"), exist_ok=True)
+    with open(os.path.join(PUB, "data", "latest.json"), "w", encoding="utf-8") as f:
+        json.dump(payload, f, ensure_ascii=False, indent=1)
+    for pl in payload["places"]:
+        write_exports(pl)
+    render_site(payload)
+    log("re-rendered from %s" % path)
+
+
 if __name__ == "__main__":
-    build()
+    if "--from-data" in sys.argv:
+        render_from(sys.argv[sys.argv.index("--from-data") + 1])
+    else:
+        build()

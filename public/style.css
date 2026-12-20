@@ -82,6 +82,7 @@ h1{font-size:clamp(38px,7vw,66px);line-height:.98;letter-spacing:-.045em;margin:
   display:grid;grid-template-columns:26px 52px 1fr auto;gap:14px;align-items:center;
   padding:9px 0;border-bottom:1px solid rgba(35,35,41,.7);
 }
+.tr.norank{grid-template-columns:52px 1fr auto}
 .tr:last-child{border-bottom:0}
 .rk{color:var(--mut);font-variant-numeric:tabular-nums;font-size:13px;text-align:right}
 .cov img{width:52px;height:52px;border-radius:6px;object-fit:cover;background:#1b1b20}
@@ -144,6 +145,7 @@ h1{font-size:clamp(38px,7vw,66px);line-height:.98;letter-spacing:-.045em;margin:
   .top{flex-direction:column;align-items:flex-start;gap:10px}
   main{padding:0 16px 60px}
   .tr{grid-template-columns:22px 44px 1fr;row-gap:8px}
+  .tr.norank{grid-template-columns:44px 1fr}
   .cov img{width:44px;height:44px}
   .lk{grid-column:1/-1;justify-content:flex-start}
   .hero{padding:40px 0 28px}
