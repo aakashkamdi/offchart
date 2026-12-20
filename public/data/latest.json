@@ -1,85 +1,85 @@
 {
- "generated": "2026-12-20T16:04:20+00:00",
+ "generated": "2026-12-20T16:15:30+00:00",
  "countries": [
   {
    "code": "us",
    "name": "United States",
-   "updated": "Sun, 20 Dec 2026 16:04:21 +0000"
+   "updated": "Sun, 20 Dec 2026 16:15:30 +0000"
   },
   {
    "code": "gb",
    "name": "United Kingdom",
-   "updated": "Sun, 20 Dec 2026 16:04:21 +0000"
+   "updated": "Sun, 20 Dec 2026 16:15:31 +0000"
   },
   {
    "code": "ca",
    "name": "Canada",
-   "updated": "Sun, 20 Dec 2026 16:04:21 +0000"
+   "updated": "Sun, 20 Dec 2026 16:15:30 +0000"
   },
   {
    "code": "au",
    "name": "Australia",
-   "updated": "Sun, 20 Dec 2026 16:04:21 +0000"
+   "updated": "Sun, 20 Dec 2026 16:15:30 +0000"
   },
   {
    "code": "de",
    "name": "Germany",
-   "updated": "Sun, 20 Dec 2026 16:04:21 +0000"
+   "updated": "Sun, 20 Dec 2026 16:15:31 +0000"
   },
   {
    "code": "fr",
    "name": "France",
-   "updated": "Sun, 20 Dec 2026 16:04:21 +0000"
+   "updated": "Sun, 20 Dec 2026 16:15:30 +0000"
   },
   {
    "code": "es",
    "name": "Spain",
-   "updated": "Sun, 20 Dec 2026 16:04:22 +0000"
+   "updated": "Sun, 20 Dec 2026 16:15:31 +0000"
   },
   {
    "code": "it",
    "name": "Italy",
-   "updated": "Sun, 20 Dec 2026 16:04:22 +0000"
+   "updated": "Sun, 20 Dec 2026 16:15:31 +0000"
   },
   {
    "code": "br",
    "name": "Brazil",
-   "updated": "Sun, 20 Dec 2026 16:04:22 +0000"
+   "updated": "Sun, 20 Dec 2026 16:15:31 +0000"
   },
   {
    "code": "mx",
    "name": "Mexico",
-   "updated": "Sun, 20 Dec 2026 16:04:22 +0000"
+   "updated": "Sun, 20 Dec 2026 16:15:31 +0000"
   },
   {
    "code": "jp",
    "name": "Japan",
-   "updated": "Sun, 20 Dec 2026 16:04:22 +0000"
+   "updated": "Sun, 20 Dec 2026 16:15:31 +0000"
   },
   {
    "code": "kr",
    "name": "South Korea",
-   "updated": "Sun, 20 Dec 2026 16:04:22 +0000"
+   "updated": "Sun, 20 Dec 2026 16:15:31 +0000"
   },
   {
    "code": "id",
    "name": "Indonesia",
-   "updated": "Sun, 20 Dec 2026 16:04:22 +0000"
+   "updated": "Sun, 20 Dec 2026 16:15:31 +0000"
   },
   {
    "code": "ng",
    "name": "Nigeria",
-   "updated": "Sun, 20 Dec 2026 16:04:22 +0000"
+   "updated": "Sun, 20 Dec 2026 16:15:31 +0000"
   },
   {
    "code": "za",
    "name": "South Africa",
-   "updated": "Sun, 20 Dec 2026 16:04:22 +0000"
+   "updated": "Sun, 20 Dec 2026 16:15:31 +0000"
   },
   {
    "code": "in",
    "name": "India",
-   "updated": "Sun, 20 Dec 2026 16:04:23 +0000"
+   "updated": "Sun, 20 Dec 2026 16:15:32 +0000"
   }
  ],
  "missing": [],
@@ -116,7 +116,7 @@
      "genre": "Holiday",
      "released": "1984-12-01",
      "album": "",
-     "n_countries": 8,
+     "n_countries": 9,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Wham%21%20Last%20Christmas%20%28Single%20Version%29"
@@ -135,6 +135,21 @@
      "isrc": "FR6P12602660",
      "deezer": "https://www.deezer.com/track/4342358342",
      "spotify": "https://open.spotify.com/search/Justice%2C%20SZA%2C%20King%20Gizzard%20%26%20The%20Lizard%20Wizard%20%26%20Tame%20Impala%20Flower%20In%20A%20Hurricane"
+    },
+    {
+     "rank": 2,
+     "title": "Jingle Bell Rock",
+     "artist": "Bobby Helms",
+     "apple_id": "1358462132",
+     "apple_url": "https://music.apple.com/us/album/jingle-bell-rock/1358462130?i=1358462132",
+     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/e8/18/6b/e8186bf9-5696-e721-b273-a5f173caf8c1/18UMGIM07062.rgb.jpg/200x200bb.jpg",
+     "genre": "Holiday",
+     "released": "1957-12-02",
+     "album": "Glee: The Music, The Christmas Album Vol. 3",
+     "n_countries": 7,
+     "isrc": "USQX91202128",
+     "deezer": "https://www.deezer.com/track/62470888",
+     "spotify": "https://open.spotify.com/search/Bobby%20Helms%20Jingle%20Bell%20Rock"
     },
     {
      "rank": 12,
@@ -182,21 +197,6 @@
      "spotify": "https://open.spotify.com/search/Kelly%20Clarkson%20Underneath%20the%20Tree"
     },
     {
-     "rank": 2,
-     "title": "Jingle Bell Rock",
-     "artist": "Bobby Helms",
-     "apple_id": "1358462132",
-     "apple_url": "https://music.apple.com/us/album/jingle-bell-rock/1358462130?i=1358462132",
-     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/e8/18/6b/e8186bf9-5696-e721-b273-a5f173caf8c1/18UMGIM07062.rgb.jpg/200x200bb.jpg",
-     "genre": "Holiday",
-     "released": "1957-12-02",
-     "album": "Glee: The Music, The Christmas Album Vol. 3",
-     "n_countries": 6,
-     "isrc": "USQX91202128",
-     "deezer": "https://www.deezer.com/track/62470888",
-     "spotify": "https://open.spotify.com/search/Bobby%20Helms%20Jingle%20Bell%20Rock"
-    },
-    {
      "rank": 47,
      "title": "Snowman",
      "artist": "Sia",
@@ -240,6 +240,21 @@
      "isrc": "USSM16300086",
      "deezer": "https://www.deezer.com/track/585967",
      "spotify": "https://open.spotify.com/search/Andy%20Williams%20It%27s%20the%20Most%20Wonderful%20Time%20of%20the%20Year"
+    },
+    {
+     "rank": 43,
+     "title": "Merry Christmas",
+     "artist": "Ed Sheeran & Elton John",
+     "apple_id": "1597450885",
+     "apple_url": "https://music.apple.com/us/album/merry-christmas/1597450880?i=1597450885",
+     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/f4/22/23/f42223bc-9636-239d-83ba-95313f0c3f8a/190296347870.jpg/200x200bb.jpg",
+     "genre": "Holiday",
+     "released": "2021-12-03",
+     "album": "Merry Christmas",
+     "n_countries": 6,
+     "isrc": "GBAHS2101360",
+     "deezer": "https://www.deezer.com/track/1568002692",
+     "spotify": "https://open.spotify.com/search/Ed%20Sheeran%20%26%20Elton%20John%20Merry%20Christmas"
     },
     {
      "rank": 33,
@@ -332,21 +347,6 @@
      "spotify": "https://open.spotify.com/search/Tate%20McRae%20Housewife"
     },
     {
-     "rank": 40,
-     "title": "Merry Christmas",
-     "artist": "Ed Sheeran & Elton John",
-     "apple_id": "1597450885",
-     "apple_url": "https://music.apple.com/us/album/merry-christmas/1597450880?i=1597450885",
-     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/f4/22/23/f42223bc-9636-239d-83ba-95313f0c3f8a/190296347870.jpg/200x200bb.jpg",
-     "genre": "Holiday",
-     "released": "2021-12-03",
-     "album": "Merry Christmas",
-     "n_countries": 5,
-     "isrc": "GBAHS2101360",
-     "deezer": "https://www.deezer.com/track/1568002692",
-     "spotify": "https://open.spotify.com/search/Ed%20Sheeran%20%26%20Elton%20John%20Merry%20Christmas"
-    },
-    {
      "rank": 5,
      "title": "Rockin' Around the Christmas Tree (Single)",
      "artist": "Brenda Lee",
@@ -375,6 +375,21 @@
      "isrc": "GBUM72503089",
      "deezer": "https://www.deezer.com/track/3503857201",
      "spotify": "https://open.spotify.com/search/Olivia%20Dean%20Man%20I%20Need"
+    },
+    {
+     "rank": 28,
+     "title": "Holly Jolly Christmas",
+     "artist": "Michael Bublé",
+     "apple_id": "1831874220",
+     "apple_url": "https://music.apple.com/gb/album/holly-jolly-christmas/1831874210?i=1831874220",
+     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b5/64/30/b56430c1-aafb-4af5-0f29-f278c02d2093/093624826903.jpg/200x200bb.jpg",
+     "genre": "Music",
+     "released": "2011-10-14",
+     "album": "Witte Kerst",
+     "n_countries": 4,
+     "isrc": "USRE11100705",
+     "deezer": "https://www.deezer.com/track/2502270181",
+     "spotify": "https://open.spotify.com/search/Michael%20Bubl%C3%A9%20Holly%20Jolly%20Christmas"
     },
     {
      "rank": 17,
@@ -437,7 +452,7 @@
      "spotify": "https://open.spotify.com/search/Ella%20Langley%20Choosin%27%20Texas"
     },
     {
-     "rank": 21,
+     "rank": 22,
      "title": "Last Christmas",
      "artist": "Wham!",
      "apple_id": "282658482",
@@ -510,21 +525,6 @@
      "isrc": "USUG11903894",
      "deezer": "https://www.deezer.com/track/796276052",
      "spotify": "https://open.spotify.com/search/Jonas%20Brothers%20Like%20It%27s%20Christmas"
-    },
-    {
-     "rank": 28,
-     "title": "Holly Jolly Christmas",
-     "artist": "Michael Bublé",
-     "apple_id": "1831874220",
-     "apple_url": "https://music.apple.com/gb/album/holly-jolly-christmas/1831874210?i=1831874220",
-     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b5/64/30/b56430c1-aafb-4af5-0f29-f278c02d2093/093624826903.jpg/200x200bb.jpg",
-     "genre": "Music",
-     "released": "2011-10-14",
-     "album": "Witte Kerst",
-     "n_countries": 3,
-     "isrc": "USRE11100705",
-     "deezer": "https://www.deezer.com/track/2502270181",
-     "spotify": "https://open.spotify.com/search/Michael%20Bubl%C3%A9%20Holly%20Jolly%20Christmas"
     },
     {
      "rank": 16,
@@ -617,7 +617,7 @@
      "spotify": "https://open.spotify.com/search/Olivia%20Dean%20So%20Easy%20%28To%20Fall%20In%20Love%29"
     },
     {
-     "rank": 45,
+     "rank": 49,
      "title": "Wonderful Christmastime (Edited Version)",
      "artist": "Paul McCartney",
      "apple_id": "1440953981",
@@ -677,7 +677,7 @@
      "spotify": "https://open.spotify.com/search/HUGEL%2C%20Imael%20Angel%20%26%20Ultra%20Nat%C3%A9%20Movin%27%20To%20The%20Sun"
     },
     {
-     "rank": 31,
+     "rank": 30,
      "title": "Janice STFU",
      "artist": "Drake",
      "apple_id": "6769568596",
@@ -820,10 +820,10 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f4/e5/61/f4e561f5-3e73-68c7-7ca4-295ac5a063ed/26UMGIM51351.rgb.jpg/200x200bb.jpg",
      "genre": "Pop",
      "released": "2026-07-02",
-     "album": "",
+     "album": "Visitor (Deluxe)",
      "n_countries": 2,
-     "isrc": "",
-     "deezer": "",
+     "isrc": "USUG12603505",
+     "deezer": "https://www.deezer.com/track/4115963491",
      "spotify": "https://open.spotify.com/search/SIENNA%20SPIRO%20Great%20Expectation"
     },
     {
@@ -835,10 +835,10 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bc/14/3a/bc143ad5-9d57-bfaa-ec92-961bdb757984/4050538465952_Cover.jpg/200x200bb.jpg",
      "genre": "Rock",
      "released": "1973-12-07",
-     "album": "",
+     "album": "Merry Xmas Everybody",
      "n_countries": 2,
-     "isrc": "",
-     "deezer": "",
+     "isrc": "GBAKW7301006",
+     "deezer": "https://www.deezer.com/track/4093543081",
      "spotify": "https://open.spotify.com/search/Slade%20Merry%20Xmas%20Everybody"
     }
    ],
@@ -962,10 +962,10 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/6d/78/f76d78c5-cc9c-f2d6-8603-ba690eaa5c7d/5064089826918_cover.jpg/200x200bb.jpg",
      "genre": "Hip-Hop/Rap",
      "released": "2026-09-25",
-     "album": "",
+     "album": "AUJLA SZN 1",
      "n_countries": 1,
-     "isrc": "",
-     "deezer": "",
+     "isrc": "GXLEL2633343",
+     "deezer": "https://www.deezer.com/track/4300751422",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20MXRCI%20Ashke"
     },
     {
@@ -1147,7 +1147,7 @@
      "latest": null,
      "fans": null,
      "deezer": "",
-     "place": "Puerto Rico"
+     "place": ""
     },
     {
      "name": "Band Aid",
@@ -1198,6 +1198,13 @@
      "link": "https://lrclib.net/search?q=Justice%2C+SZA%2C+King+Gizzard+%26+The+Lizard+Wizard+%26+Tame+Impala+Flower+In+A+Hurricane"
     },
     {
+     "line": "Jingle bell, jingle bell, jingle bell rock",
+     "track": "Jingle Bell Rock",
+     "artist": "Bobby Helms",
+     "apple_url": "https://music.apple.com/us/album/jingle-bell-rock/1358462130?i=1358462132",
+     "link": "https://lrclib.net/search?q=Bobby+Helms+Jingle+Bell+Rock"
+    },
+    {
      "line": "Santa, tell me if you're really there",
      "track": "Santa Tell Me",
      "artist": "Ariana Grande",
@@ -1210,13 +1217,6 @@
      "artist": "Michael Bublé",
      "apple_url": "https://music.apple.com/us/album/its-beginning-to-look-a-lot-like-christmas/669854820?i=669854831",
      "link": "https://lrclib.net/search?q=Michael+Bubl%C3%A9+It%27s+Beginning+To+Look+a+Lot+Like+Christmas"
-    },
-    {
-     "line": "You're here where you should be",
-     "track": "Underneath the Tree",
-     "artist": "Kelly Clarkson",
-     "apple_url": "https://music.apple.com/us/album/underneath-the-tree/1537216364?i=1537216368",
-     "link": "https://lrclib.net/search?q=Kelly+Clarkson+Underneath+the+Tree"
     }
    ]
   },
@@ -1236,10 +1236,10 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/6d/78/f76d78c5-cc9c-f2d6-8603-ba690eaa5c7d/5064089826918_cover.jpg/200x200bb.jpg",
      "genre": "Hip-Hop/Rap",
      "released": "2026-09-25",
-     "album": "",
+     "album": "AUJLA SZN 1",
      "n_countries": 1,
-     "isrc": "",
-     "deezer": "",
+     "isrc": "GXLEL2633343",
+     "deezer": "https://www.deezer.com/track/4300751422",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20MXRCI%20Ashke"
     },
     {
@@ -1988,10 +1988,10 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/6d/78/f76d78c5-cc9c-f2d6-8603-ba690eaa5c7d/5064089826918_cover.jpg/200x200bb.jpg",
      "genre": "Hip-Hop/Rap",
      "released": "2026-09-25",
-     "album": "",
+     "album": "AUJLA SZN 1",
      "n_countries": 1,
-     "isrc": "",
-     "deezer": "",
+     "isrc": "GXLEL2633343",
+     "deezer": "https://www.deezer.com/track/4300751422",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20MXRCI%20Ashke"
     },
     {
@@ -2315,7 +2315,7 @@
      "latest": null,
      "fans": null,
      "deezer": "",
-     "place": "Punjab"
+     "place": ""
     },
     {
      "name": "ARJN, KDS, FIFTY4 & Shreya Ghoshal",
@@ -2444,10 +2444,10 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/6d/78/f76d78c5-cc9c-f2d6-8603-ba690eaa5c7d/5064089826918_cover.jpg/200x200bb.jpg",
      "genre": "Hip-Hop/Rap",
      "released": "2026-09-25",
-     "album": "",
+     "album": "AUJLA SZN 1",
      "n_countries": 1,
-     "isrc": "",
-     "deezer": "",
+     "isrc": "GXLEL2633343",
+     "deezer": "https://www.deezer.com/track/4300751422",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20MXRCI%20Ashke"
     },
     {
@@ -3196,10 +3196,10 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/6d/78/f76d78c5-cc9c-f2d6-8603-ba690eaa5c7d/5064089826918_cover.jpg/200x200bb.jpg",
      "genre": "Hip-Hop/Rap",
      "released": "2026-09-25",
-     "album": "",
+     "album": "AUJLA SZN 1",
      "n_countries": 1,
-     "isrc": "",
-     "deezer": "",
+     "isrc": "GXLEL2633343",
+     "deezer": "https://www.deezer.com/track/4300751422",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20MXRCI%20Ashke"
     },
     {
@@ -3476,10 +3476,10 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/6d/78/f76d78c5-cc9c-f2d6-8603-ba690eaa5c7d/5064089826918_cover.jpg/200x200bb.jpg",
      "genre": "Hip-Hop/Rap",
      "released": "2026-09-25",
-     "album": "",
+     "album": "AUJLA SZN 1",
      "n_countries": 1,
-     "isrc": "",
-     "deezer": "",
+     "isrc": "GXLEL2633343",
+     "deezer": "https://www.deezer.com/track/4300751422",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20MXRCI%20Ashke"
     },
     {
@@ -4228,10 +4228,10 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/6d/78/f76d78c5-cc9c-f2d6-8603-ba690eaa5c7d/5064089826918_cover.jpg/200x200bb.jpg",
      "genre": "Hip-Hop/Rap",
      "released": "2026-09-25",
-     "album": "",
+     "album": "AUJLA SZN 1",
      "n_countries": 1,
-     "isrc": "",
-     "deezer": "",
+     "isrc": "GXLEL2633343",
+     "deezer": "https://www.deezer.com/track/4300751422",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20MXRCI%20Ashke"
     },
     {
@@ -4404,6 +4404,34 @@
      }
     },
     {
+     "id": "7bbe50a3-110d-4a65-8823-b7d1d9f242ed",
+     "name": "AKASA",
+     "type": "Person",
+     "dis": "Punjabi Singer Akasa Singh",
+     "fans": 1922,
+     "albums": 56,
+     "deezer": "https://www.deezer.com/artist/126631",
+     "latest": {
+      "title": "MTV Splitsvilla X5",
+      "date": "2024-03-01",
+      "type": "Single"
+     }
+    },
+    {
+     "id": "0af2082b-731b-43df-be37-433d947bfd79",
+     "name": "BELIEVER",
+     "type": "Person",
+     "dis": "Artist from Mumbai, INDIA",
+     "fans": 7666,
+     "albums": 102,
+     "deezer": "https://www.deezer.com/artist/428469",
+     "latest": {
+      "title": "CHASE DOWN",
+      "date": "2022-08",
+      "type": "EP"
+     }
+    },
+    {
      "id": "2b14cc57-c2fb-4443-b4e5-df324b878d11",
      "name": "Albatross",
      "type": "Group",
@@ -4414,20 +4442,6 @@
      "latest": {
       "title": "Fear From the Skies",
       "date": "2015-05-20",
-      "type": "Album"
-     }
-    },
-    {
-     "id": "d9bb0f7b-3f20-4951-8b20-3c6f5b3cab0d",
-     "name": "Kishori Amonkar",
-     "type": "Person",
-     "dis": "",
-     "fans": 470,
-     "albums": 53,
-     "deezer": "https://www.deezer.com/artist/103821",
-     "latest": {
-      "title": "Vocal Recital - Vol. 2",
-      "date": "2012",
       "type": "Album"
      }
     }
@@ -4494,10 +4508,10 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/6d/78/f76d78c5-cc9c-f2d6-8603-ba690eaa5c7d/5064089826918_cover.jpg/200x200bb.jpg",
      "genre": "Hip-Hop/Rap",
      "released": "2026-09-25",
-     "album": "",
+     "album": "AUJLA SZN 1",
      "n_countries": 1,
-     "isrc": "",
-     "deezer": "",
+     "isrc": "GXLEL2633343",
+     "deezer": "https://www.deezer.com/track/4300751422",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20MXRCI%20Ashke"
     },
     {
@@ -5246,10 +5260,10 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/6d/78/f76d78c5-cc9c-f2d6-8603-ba690eaa5c7d/5064089826918_cover.jpg/200x200bb.jpg",
      "genre": "Hip-Hop/Rap",
      "released": "2026-09-25",
-     "album": "",
+     "album": "AUJLA SZN 1",
      "n_countries": 1,
-     "isrc": "",
-     "deezer": "",
+     "isrc": "GXLEL2633343",
+     "deezer": "https://www.deezer.com/track/4300751422",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20MXRCI%20Ashke"
     },
     {
@@ -5440,7 +5454,7 @@
      "name": "Bloodywood",
      "type": "Group",
      "dis": "Indian folk metal band from New Delhi",
-     "fans": 30264,
+     "fans": 30265,
      "albums": 14,
      "deezer": "https://www.deezer.com/artist/11562565",
      "latest": {
