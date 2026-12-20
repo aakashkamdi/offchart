@@ -2156,7 +2156,7 @@
    ],
    "only_total": 50,
    "chart_total": 50,
-   "only_label": "On the India chart, absent from the world list",
+   "only_label": "On the India chart, and on no other country's chart we read",
    "artists": [
     {
      "name": "Cheema Y & Gur Sidhu",
@@ -3153,7 +3153,7 @@
    ],
    "only_total": 50,
    "chart_total": 50,
-   "only_label": "On the India chart, absent from the world list",
+   "only_label": "On the India chart, and on no other country's chart we read (no city-level chart exists, so this is the India-level version of the same idea)",
    "artists": [
     {
      "id": "005b1c3f-6606-4aa6-aca9-fee2dbaf62eb",
@@ -4132,7 +4132,7 @@
    ],
    "only_total": 50,
    "chart_total": 50,
-   "only_label": "On the India chart, absent from the world list",
+   "only_label": "On the India chart, and on no other country's chart we read (no city-level chart exists, so this is the India-level version of the same idea)",
    "artists": [
     {
      "id": "27edb505-8564-493b-96b5-b8b205af61da",
@@ -5137,7 +5137,7 @@
    ],
    "only_total": 50,
    "chart_total": 50,
-   "only_label": "On the India chart, absent from the world list",
+   "only_label": "On the India chart, and on no other country's chart we read (no city-level chart exists, so this is the India-level version of the same idea)",
    "artists": [
     {
      "id": "612232b6-85c0-48c7-a28e-456e1e6cdfd7",
