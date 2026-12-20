@@ -61,6 +61,7 @@ PLACES = [
 ]
 
 NOW = datetime.now(timezone.utc)
+FAILED = []  # urls given up on this run, so nothing built on a failed fetch is remembered
 
 
 # ---------------------------------------------------------------- fetching
@@ -100,6 +101,7 @@ def get_json(url, headers=None, tries=4, timeout=35, polite=0.0, parse=json.load
             last = e
             time.sleep(min(12, 2.5 * (attempt + 1)))
     log("  ! failed: %s (%s)" % (url, last))
+    FAILED.append(url)
     return None
 
 
@@ -346,6 +348,22 @@ def credit_gender(credit, lookup=mb_artist_place):
     return " + ".join(known) if len(known) > 1 or found == set(known) else ""
 
 
+GENDER = os.path.join(DATA, "gender.json")
+
+
+def load_gender():
+    """Credit -> [tag, day it was looked up], from earlier runs."""
+    if not os.path.exists(GENDER):
+        return {}
+    with open(GENDER, encoding="utf-8") as f:
+        return json.load(f)
+
+
+def gender_due(credits, known, stale):
+    """Credits with no stored answer, or an empty one from before the day `stale`."""
+    return [c for c in credits if c not in known or (not known[c][0] and known[c][1] < stale)]
+
+
 def gender_block(songs):
     """Is a chart credited to male artists, female artists or both: a verdict, a split
     bar and the count behind every segment. Empty when no song carries a tag."""
@@ -467,12 +485,27 @@ def build():
             s["album"] = dz["album"]
         s["spotify"] = spotify_search(s["artist"], s["title"])
 
-    # ---- artist gender per credit; one at a time, MusicBrainz allows one call a second
-    # shortcut: every run looks every credit up again, a few minutes of calls; commit a
-    # name -> gender file under data/ if the daily build gets too slow
-    log("artist gender for %d credits" % len(keys))
+    # ---- artist gender per credit; one at a time, MusicBrainz allows one call a second.
+    # Answers are kept between runs, or this alone takes the build from 6 minutes to 30.
+    # An empty answer is asked again after a week, in case MusicBrainz has learned more;
+    # to correct a wrong tag, delete its line from data/gender.json.
+    known = load_gender()
+    today = NOW.strftime("%Y-%m-%d")
+    stale = (NOW - timedelta(days=7)).strftime("%Y-%m-%d")
+    credits = sorted({pool[k]["artist"] for k in keys})
+    ask = gender_due(credits, known, stale)
+    log("artist gender: %d credits, %d to look up" % (len(credits), len(ask)))
+    for c in ask:
+        failed = len(FAILED)
+        tag = credit_gender(c)
+        if len(FAILED) == failed:
+            known[c] = [tag, today]
+        else:
+            known.setdefault(c, [tag, ""])  # this run only: a failed fetch proves nothing
     for k in keys:
-        pool[k]["gender"] = credit_gender(pool[k]["artist"])
+        pool[k]["gender"] = known[pool[k]["artist"]][0]
+    with open(GENDER, "w", encoding="utf-8") as f:
+        json.dump({c: v for c, v in sorted(known.items()) if v[1]}, f, ensure_ascii=False, indent=1)
 
     # ---- previews, and YouTube ids kept between runs so a day only looks up new songs
     itunes_previews(pool.values())

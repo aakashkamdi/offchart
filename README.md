@@ -22,6 +22,10 @@ from a name, so a credit with a band or an unknown artist on it is left untagged
 counted. This is who is on the chart, not who is listening: no free source publishes a
 listener's gender. Check the logic with `python3 test_build.py`.
 
+Answers are kept in `data/gender.json`, so a daily run only asks MusicBrainz about
+credits it has not seen, and asks again after a week where the answer was empty. To
+correct a wrong tag, delete its line from that file.
+
 ## Places
 
 World, India, Pune, Mumbai, Delhi. World is computed: songs ranked by how many of the
