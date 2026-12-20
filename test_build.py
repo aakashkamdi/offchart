@@ -30,6 +30,10 @@ assert "Leans female" in build.gender_block([{"gender": "female"}])
 assert 'class="g-f" style' not in build.gender_block([{"gender": "male"}])  # zero draws nothing
 assert "<strong>Both.</strong>" in build.gender_block([{"gender": "male"}, {"gender": "female"}])
 assert build.gender_block([{}]) == ""  # an old snapshot with no tags prints nothing
+# stored answers: only new credits and week-old empty answers are asked again
+kept = {"A": ["male", "2026-01-01"], "B": ["", "2026-12-01"], "C": ["", "2026-12-19"]}
+assert build.gender_due(["A", "B", "C", "D"], kept, "2026-12-13") == ["B", "D"]
+
 # one-click YouTube: ids come off a public search page, the list opens as one URL
 assert build.yt_first_video('x"videoRenderer":{"videoId":"Pd1yGW_g2T8","thumb') == "Pd1yGW_g2T8"
 assert build.yt_first_video("<html>captcha</html>") == ""
