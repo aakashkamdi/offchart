@@ -30,16 +30,20 @@ jobs:
         run: python build.py
 
       - name: Commit the daily snapshot
+        # A snapshot commit must never block the deploy: if the branch moved while
+        # this run was building, skip the commit and let the next run write it.
+        continue-on-error: true
         run: |
           git config user.name "offchart"
           git config user.email "offchart@users.noreply.github.com"
           git add data public
           if git diff --cached --quiet; then
             echo "no chart change today"
-          else
-            git commit -m "charts $(date -u +%Y-%m-%d)"
-            git push
+            exit 0
           fi
+          git commit -m "charts $(date -u +%Y-%m-%d)"
+          git pull --rebase --autostash origin main || true
+          git push || echo "snapshot commit skipped: branch moved during the run"
 
       - uses: actions/configure-pages@v5
 
