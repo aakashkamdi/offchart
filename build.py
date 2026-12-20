@@ -705,17 +705,25 @@ def build_playlists(payload):
 
     for slug in ("india", "pune", "mumbai", "delhi"):
         pl = places[slug]
+        city = pl["kind"] == "city"
+        if city:
+            why_only = ("No %s city chart is published anywhere free. These are songs on the "
+                        "India-wide chart that appear on no other country's chart we read: the "
+                        "nearest real data for a city." % pl["name"])
+            why_now = ("No %s city chart exists. This is the top of the India-wide chart, "
+                       "labelled for what it is." % pl["name"])
+        else:
+            why_only = ("Songs on the India chart that appear on no other country's chart "
+                        "we read.")
+            why_now = "The top of the India chart right now."
         if pl["only"]:
             out.append({
                 "slug": slug + "-only", "title": "%s only" % pl["name"], "place": pl["name"],
-                "why": "Songs on the %s chart that appear on no other country's chart we read."
-                       % pl["name"],
-                "songs": pl["only"][:15],
+                "why": why_only, "songs": pl["only"][:15],
             })
         out.append({
             "slug": slug + "-now", "title": "%s now" % pl["name"], "place": pl["name"],
-            "why": "The top of the %s chart right now." % pl["name"],
-            "songs": pl["songs"][:15],
+            "why": why_now, "songs": pl["songs"][:15],
         })
     return out
 

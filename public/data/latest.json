@@ -5614,42 +5614,42 @@
    "slug": "pune-only",
    "title": "Pune only",
    "place": "Pune",
-   "why": "Songs on the Pune chart that appear on no other country's chart we read.",
+   "why": "No Pune city chart is published anywhere free. These are songs on the India-wide chart that appear on no other country's chart we read: the nearest real data for a city.",
    "count": 10
   },
   {
    "slug": "pune-now",
    "title": "Pune now",
    "place": "Pune",
-   "why": "The top of the Pune chart right now.",
+   "why": "No Pune city chart exists. This is the top of the India-wide chart, labelled for what it is.",
    "count": 15
   },
   {
    "slug": "mumbai-only",
    "title": "Mumbai only",
    "place": "Mumbai",
-   "why": "Songs on the Mumbai chart that appear on no other country's chart we read.",
+   "why": "No Mumbai city chart is published anywhere free. These are songs on the India-wide chart that appear on no other country's chart we read: the nearest real data for a city.",
    "count": 10
   },
   {
    "slug": "mumbai-now",
    "title": "Mumbai now",
    "place": "Mumbai",
-   "why": "The top of the Mumbai chart right now.",
+   "why": "No Mumbai city chart exists. This is the top of the India-wide chart, labelled for what it is.",
    "count": 15
   },
   {
    "slug": "delhi-only",
    "title": "Delhi only",
    "place": "Delhi",
-   "why": "Songs on the Delhi chart that appear on no other country's chart we read.",
+   "why": "No Delhi city chart is published anywhere free. These are songs on the India-wide chart that appear on no other country's chart we read: the nearest real data for a city.",
    "count": 10
   },
   {
    "slug": "delhi-now",
    "title": "Delhi now",
    "place": "Delhi",
-   "why": "The top of the Delhi chart right now.",
+   "why": "No Delhi city chart exists. This is the top of the India-wide chart, labelled for what it is.",
    "count": 15
   }
  ]
