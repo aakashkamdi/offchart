@@ -30,7 +30,7 @@ DATA = os.path.join(ROOT, "data")
 CACHE = os.path.join(ROOT, ".cache")
 WEB = os.path.join(ROOT, "web")
 
-UA = "offchart/1.0 ( https://github.com/aakashkamdi/offchart )"
+UA = "offchart/1.0 (chart aggregator; offchart@users.noreply.github.com)"
 USE_CACHE = "--cache" in sys.argv
 
 # Countries we read a chart from. The world list is computed across all of them.
@@ -276,7 +276,8 @@ def mb_artists(area_id, limit=100):
         dis = (a.get("disambiguation") or "").lower()
         if any(w in dis for w in ("speaker", "philosopher", "politician", "actor")):
             continue
-        out.append({"id": a["id"], "name": a.get("name", ""), "type": a.get("type", "")})
+        out.append({"id": a["id"], "name": a.get("name", ""), "type": a.get("type", ""),
+                    "dis": a.get("disambiguation", "")})
     return out
 
 
@@ -343,8 +344,7 @@ def place_artists(slug, floor, keep=14):
         # local band called Albatross would be shown with another band's listeners.
         dz_titles = [norm(t) for t in deezer_artist_albums(a["deezer"])]
         mb_titles = [norm(x.get("title", "")) for x in groups]
-        overlap = any(m and d and (m == d or m in d or d in m)
-                      for m in mb_titles[:60] for d in dz_titles[:60])
+        overlap = any(m and m == d for m in mb_titles for d in dz_titles)
         if dz_titles and not overlap:
             log("    drop %s (no catalogue overlap)" % a["name"])
             continue
@@ -561,6 +561,11 @@ def artist_cards(artists):
         bits = []
         if a.get("place"):
             bits.append("MusicBrainz: %s" % esc(a["place"]))
+        if a.get("type") or a.get("dis"):
+            tag = a.get("type") or ""
+            if a.get("dis"):
+                tag = (tag + ": " + a["dis"]) if tag else a["dis"]
+            bits.append(esc(tag))
         if a.get("fans"):
             bits.append("{:,} Deezer listeners".format(a["fans"]))
         if a.get("songs"):
