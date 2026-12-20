@@ -1,85 +1,85 @@
 {
- "generated": "2026-12-20T15:47:11+00:00",
+ "generated": "2026-12-20T16:04:20+00:00",
  "countries": [
   {
    "code": "us",
    "name": "United States",
-   "updated": "Sun, 20 Dec 2026 15:36:23 +0000"
+   "updated": "Sun, 20 Dec 2026 16:04:21 +0000"
   },
   {
    "code": "gb",
    "name": "United Kingdom",
-   "updated": "Sun, 20 Dec 2026 15:36:23 +0000"
+   "updated": "Sun, 20 Dec 2026 16:04:21 +0000"
   },
   {
    "code": "ca",
    "name": "Canada",
-   "updated": "Sun, 20 Dec 2026 15:36:24 +0000"
+   "updated": "Sun, 20 Dec 2026 16:04:21 +0000"
   },
   {
    "code": "au",
    "name": "Australia",
-   "updated": "Sun, 20 Dec 2026 15:36:25 +0000"
+   "updated": "Sun, 20 Dec 2026 16:04:21 +0000"
   },
   {
    "code": "de",
    "name": "Germany",
-   "updated": "Sun, 20 Dec 2026 15:36:25 +0000"
+   "updated": "Sun, 20 Dec 2026 16:04:21 +0000"
   },
   {
    "code": "fr",
    "name": "France",
-   "updated": "Sun, 20 Dec 2026 15:36:26 +0000"
+   "updated": "Sun, 20 Dec 2026 16:04:21 +0000"
   },
   {
    "code": "es",
    "name": "Spain",
-   "updated": "Sun, 20 Dec 2026 15:36:26 +0000"
+   "updated": "Sun, 20 Dec 2026 16:04:22 +0000"
   },
   {
    "code": "it",
    "name": "Italy",
-   "updated": "Sun, 20 Dec 2026 15:36:27 +0000"
+   "updated": "Sun, 20 Dec 2026 16:04:22 +0000"
   },
   {
    "code": "br",
    "name": "Brazil",
-   "updated": "Sun, 20 Dec 2026 15:36:27 +0000"
+   "updated": "Sun, 20 Dec 2026 16:04:22 +0000"
   },
   {
    "code": "mx",
    "name": "Mexico",
-   "updated": "Sun, 20 Dec 2026 15:36:27 +0000"
+   "updated": "Sun, 20 Dec 2026 16:04:22 +0000"
   },
   {
    "code": "jp",
    "name": "Japan",
-   "updated": "Sun, 20 Dec 2026 15:36:28 +0000"
+   "updated": "Sun, 20 Dec 2026 16:04:22 +0000"
   },
   {
    "code": "kr",
    "name": "South Korea",
-   "updated": "Sun, 20 Dec 2026 15:36:28 +0000"
+   "updated": "Sun, 20 Dec 2026 16:04:22 +0000"
   },
   {
    "code": "id",
    "name": "Indonesia",
-   "updated": "Sun, 20 Dec 2026 15:36:28 +0000"
+   "updated": "Sun, 20 Dec 2026 16:04:22 +0000"
   },
   {
    "code": "ng",
    "name": "Nigeria",
-   "updated": "Sun, 20 Dec 2026 15:36:29 +0000"
+   "updated": "Sun, 20 Dec 2026 16:04:22 +0000"
   },
   {
    "code": "za",
    "name": "South Africa",
-   "updated": "Sun, 20 Dec 2026 15:36:29 +0000"
+   "updated": "Sun, 20 Dec 2026 16:04:22 +0000"
   },
   {
    "code": "in",
    "name": "India",
-   "updated": "Sun, 20 Dec 2026 15:36:30 +0000"
+   "updated": "Sun, 20 Dec 2026 16:04:23 +0000"
   }
  ],
  "missing": [],
@@ -101,6 +101,7 @@
      "genre": "Music",
      "released": "1994-10-28",
      "album": "Merry Christmas",
+     "n_countries": 9,
      "isrc": "USSM19400325",
      "deezer": "https://www.deezer.com/track/62710442",
      "spotify": "https://open.spotify.com/search/Mariah%20Carey%20All%20I%20Want%20for%20Christmas%20Is%20You"
@@ -115,9 +116,25 @@
      "genre": "Holiday",
      "released": "1984-12-01",
      "album": "",
+     "n_countries": 8,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Wham%21%20Last%20Christmas%20%28Single%20Version%29"
+    },
+    {
+     "rank": 35,
+     "title": "Flower In A Hurricane",
+     "artist": "Justice, SZA, King Gizzard & The Lizard Wizard & Tame Impala",
+     "apple_id": "6812477273",
+     "apple_url": "https://music.apple.com/gb/album/flower-in-a-hurricane/6812476961?i=6812477273",
+     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/200x200bb.jpg",
+     "genre": "Alternative",
+     "released": "2026-11-20",
+     "album": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]",
+     "n_countries": 8,
+     "isrc": "FR6P12602660",
+     "deezer": "https://www.deezer.com/track/4342358342",
+     "spotify": "https://open.spotify.com/search/Justice%2C%20SZA%2C%20King%20Gizzard%20%26%20The%20Lizard%20Wizard%20%26%20Tame%20Impala%20Flower%20In%20A%20Hurricane"
     },
     {
      "rank": 12,
@@ -129,6 +146,7 @@
      "genre": "Holiday",
      "released": "2013-12-13",
      "album": "Santa Tell Me",
+     "n_countries": 7,
      "isrc": "USUM71417401",
      "deezer": "https://www.deezer.com/track/90728983",
      "spotify": "https://open.spotify.com/search/Ariana%20Grande%20Santa%20Tell%20Me"
@@ -143,6 +161,7 @@
      "genre": "Holiday",
      "released": "2011-10-14",
      "album": "100 Greatest Christmas Songs Ever",
+     "n_countries": 7,
      "isrc": "USRE11100700",
      "deezer": "https://www.deezer.com/track/1934770197",
      "spotify": "https://open.spotify.com/search/Michael%20Bubl%C3%A9%20It%27s%20Beginning%20To%20Look%20a%20Lot%20Like%20Christmas"
@@ -157,23 +176,10 @@
      "genre": "Holiday",
      "released": "2013-10-25",
      "album": "Wrapped In Red",
+     "n_countries": 7,
      "isrc": "GBCTA1300103",
      "deezer": "https://www.deezer.com/track/71785634",
      "spotify": "https://open.spotify.com/search/Kelly%20Clarkson%20Underneath%20the%20Tree"
-    },
-    {
-     "rank": 35,
-     "title": "Flower In A Hurricane",
-     "artist": "Justice, SZA, King Gizzard & The Lizard Wizard & Tame Impala",
-     "apple_id": "6812477273",
-     "apple_url": "https://music.apple.com/gb/album/flower-in-a-hurricane/6812476961?i=6812477273",
-     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/200x200bb.jpg",
-     "genre": "Alternative",
-     "released": "2026-11-20",
-     "album": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]",
-     "isrc": "FR6P12602660",
-     "deezer": "https://www.deezer.com/track/4342358342",
-     "spotify": "https://open.spotify.com/search/Justice%2C%20SZA%2C%20King%20Gizzard%20%26%20The%20Lizard%20Wizard%20%26%20Tame%20Impala%20Flower%20In%20A%20Hurricane"
     },
     {
      "rank": 2,
@@ -185,6 +191,7 @@
      "genre": "Holiday",
      "released": "1957-12-02",
      "album": "Glee: The Music, The Christmas Album Vol. 3",
+     "n_countries": 6,
      "isrc": "USQX91202128",
      "deezer": "https://www.deezer.com/track/62470888",
      "spotify": "https://open.spotify.com/search/Bobby%20Helms%20Jingle%20Bell%20Rock"
@@ -199,6 +206,7 @@
      "genre": "Holiday",
      "released": "2017-11-09",
      "album": "",
+     "n_countries": 6,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Sia%20Snowman"
@@ -213,6 +221,7 @@
      "genre": "Music",
      "released": "1959-11-16",
      "album": "A Winter Romance",
+     "n_countries": 6,
      "isrc": "USCA25900140",
      "deezer": "https://www.deezer.com/track/4304510",
      "spotify": "https://open.spotify.com/search/Dean%20Martin%20Let%20It%20Snow%21%20Let%20It%20Snow%21%20Let%20It%20Snow%21"
@@ -227,6 +236,7 @@
      "genre": "Music",
      "released": "1963-10-14",
      "album": "The Andy Williams Christmas Album",
+     "n_countries": 6,
      "isrc": "USSM16300086",
      "deezer": "https://www.deezer.com/track/585967",
      "spotify": "https://open.spotify.com/search/Andy%20Williams%20It%27s%20the%20Most%20Wonderful%20Time%20of%20the%20Year"
@@ -241,6 +251,7 @@
      "genre": "Music",
      "released": "2026-08-05",
      "album": "NO ME ARREPIENTO DE SENTIR TANTO",
+     "n_countries": 5,
      "isrc": "USUG12607940",
      "deezer": "https://www.deezer.com/track/4208859922",
      "spotify": "https://open.spotify.com/search/KAROL%20G%2C%20Judeline%20%26%20rusowsky%20BbY%20WOW"
@@ -255,6 +266,7 @@
      "genre": "Music",
      "released": "1963-11-22",
      "album": "A Christmas Gift For You From Phil Spector",
+     "n_countries": 5,
      "isrc": "USSM10905166",
      "deezer": "https://www.deezer.com/track/13072996",
      "spotify": "https://open.spotify.com/search/The%20Ronettes%20Sleigh%20Ride"
@@ -269,6 +281,7 @@
      "genre": "Pop",
      "released": "1973-10-05",
      "album": "Caribou (Remastered 1995)",
+     "n_countries": 5,
      "isrc": "GBAMB9500053",
      "deezer": "https://www.deezer.com/track/1124124",
      "spotify": "https://open.spotify.com/search/Elton%20John%20Step%20into%20Christmas"
@@ -283,6 +296,7 @@
      "genre": "Holiday",
      "released": "1970-11-01",
      "album": "Feliz Navidad",
+     "n_countries": 5,
      "isrc": "USRC17002573",
      "deezer": "https://www.deezer.com/track/991049",
      "spotify": "https://open.spotify.com/search/Jos%C3%A9%20Feliciano%20Feliz%20Navidad"
@@ -297,6 +311,7 @@
      "genre": "Holiday",
      "released": "2011-10-17",
      "album": "Under The Mistletoe (Deluxe Edition)",
+     "n_countries": 5,
      "isrc": "USUM71116290",
      "deezer": "https://www.deezer.com/track/14309710",
      "spotify": "https://open.spotify.com/search/Justin%20Bieber%20Mistletoe"
@@ -311,6 +326,7 @@
      "genre": "Pop",
      "released": "2026-10-15",
      "album": "Housewife",
+     "n_countries": 5,
      "isrc": "USRC12601916",
      "deezer": "https://www.deezer.com/track/4350411742",
      "spotify": "https://open.spotify.com/search/Tate%20McRae%20Housewife"
@@ -325,6 +341,7 @@
      "genre": "Holiday",
      "released": "2021-12-03",
      "album": "Merry Christmas",
+     "n_countries": 5,
      "isrc": "GBAHS2101360",
      "deezer": "https://www.deezer.com/track/1568002692",
      "spotify": "https://open.spotify.com/search/Ed%20Sheeran%20%26%20Elton%20John%20Merry%20Christmas"
@@ -339,6 +356,7 @@
      "genre": "Holiday",
      "released": "1958-01-01",
      "album": "",
+     "n_countries": 4,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Brenda%20Lee%20Rockin%27%20Around%20the%20Christmas%20Tree%20%28Single%29"
@@ -353,6 +371,7 @@
      "genre": "Pop",
      "released": "2025-09-26",
      "album": "Man I Need",
+     "n_countries": 4,
      "isrc": "GBUM72503089",
      "deezer": "https://www.deezer.com/track/3503857201",
      "spotify": "https://open.spotify.com/search/Olivia%20Dean%20Man%20I%20Need"
@@ -367,6 +386,7 @@
      "genre": "Holiday",
      "released": "1978-11-27",
      "album": "Please Come Home for Christmas / Funky New Year (2013 Remaster)",
+     "n_countries": 4,
      "isrc": "USEE11300376",
      "deezer": "https://www.deezer.com/track/68099545",
      "spotify": "https://open.spotify.com/search/Eagles%20Please%20Come%20Home%20for%20Christmas"
@@ -381,6 +401,7 @@
      "genre": "Holiday",
      "released": "1967-11-27",
      "album": "A Motown Christmas",
+     "n_countries": 4,
      "isrc": "USMO16782670",
      "deezer": "https://www.deezer.com/track/540195712",
      "spotify": "https://open.spotify.com/search/Stevie%20Wonder%20What%20Christmas%20Means%20To%20Me"
@@ -395,6 +416,7 @@
      "genre": "Pop",
      "released": "2019-12-06",
      "album": "Christmas Tree Farm",
+     "n_countries": 4,
      "isrc": "USUG11904285",
      "deezer": "https://www.deezer.com/track/825783572",
      "spotify": "https://open.spotify.com/search/Taylor%20Swift%20Christmas%20Tree%20Farm"
@@ -409,6 +431,7 @@
      "genre": "Country",
      "released": "2025-10-17",
      "album": "Choosin' Texas",
+     "n_countries": 3,
      "isrc": "USSM12504190",
      "deezer": "https://www.deezer.com/track/3602074142",
      "spotify": "https://open.spotify.com/search/Ella%20Langley%20Choosin%27%20Texas"
@@ -423,12 +446,13 @@
      "genre": "Pop",
      "released": "1984-01-01",
      "album": "LAST CHRISTMAS",
+     "n_countries": 3,
      "isrc": "GBBBM8400019",
      "deezer": "https://www.deezer.com/track/1036586",
      "spotify": "https://open.spotify.com/search/Wham%21%20Last%20Christmas"
     },
     {
-     "rank": 27,
+     "rank": 28,
      "title": "the cure",
      "artist": "Olivia Rodrigo",
      "apple_id": "1889992123",
@@ -437,9 +461,25 @@
      "genre": "Pop",
      "released": "2026-05-22",
      "album": "you seem pretty sad for a girl so in love",
+     "n_countries": 3,
      "isrc": "USUG12601729",
      "deezer": "https://www.deezer.com/track/4078104981",
      "spotify": "https://open.spotify.com/search/Olivia%20Rodrigo%20the%20cure"
+    },
+    {
+     "rank": 6,
+     "title": "Rudolph the Red-Nosed Reindeer",
+     "artist": "Gene Autry",
+     "apple_id": "200299291",
+     "apple_url": "https://music.apple.com/us/album/rudolph-the-red-nosed-reindeer/200299213?i=200299291",
+     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/9a/20/2a/9a202ab8-bbdd-7df5-dfd7-7157c489bfb7/mzi.jjfufjvk.jpg/200x200bb.jpg",
+     "genre": "Music",
+     "released": "1949-09-01",
+     "album": "Rudolph The Red Nosed Reindeer And Other Christmas Classics",
+     "n_countries": 3,
+     "isrc": "USSM10309761",
+     "deezer": "https://www.deezer.com/track/609537",
+     "spotify": "https://open.spotify.com/search/Gene%20Autry%20Rudolph%20the%20Red-Nosed%20Reindeer"
     },
     {
      "rank": 7,
@@ -451,6 +491,7 @@
      "genre": "Holiday",
      "released": "1955-11-15",
      "album": "The Christmas Song",
+     "n_countries": 3,
      "isrc": "USCA29900551",
      "deezer": "https://www.deezer.com/track/4228126",
      "spotify": "https://open.spotify.com/search/Nat%20%22King%22%20Cole%20The%20Christmas%20Song%20%28Merry%20Christmas%20to%20You%29"
@@ -465,6 +506,7 @@
      "genre": "Holiday",
      "released": "2019-11-08",
      "album": "Like It's Christmas",
+     "n_countries": 3,
      "isrc": "USUG11903894",
      "deezer": "https://www.deezer.com/track/796276052",
      "spotify": "https://open.spotify.com/search/Jonas%20Brothers%20Like%20It%27s%20Christmas"
@@ -479,6 +521,7 @@
      "genre": "Music",
      "released": "2011-10-14",
      "album": "Witte Kerst",
+     "n_countries": 3,
      "isrc": "USRE11100705",
      "deezer": "https://www.deezer.com/track/2502270181",
      "spotify": "https://open.spotify.com/search/Michael%20Bubl%C3%A9%20Holly%20Jolly%20Christmas"
@@ -493,23 +536,10 @@
      "genre": "Music",
      "released": "1963-11-22",
      "album": "A Christmas Gift For You From Phil Spector",
+     "n_countries": 3,
      "isrc": "USSM10905172",
      "deezer": "https://www.deezer.com/track/13073002",
      "spotify": "https://open.spotify.com/search/Darlene%20Love%20Christmas%20%28Baby%20Please%20Come%20Home%29"
-    },
-    {
-     "rank": 27,
-     "title": "Stop The Wedding!",
-     "artist": "Ashe",
-     "apple_id": "6795697687",
-     "apple_url": "https://music.apple.com/gb/album/stop-the-wedding/6795697684?i=6795697687",
-     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b7/55/7a/b7557aef-bb0a-cc57-25bf-979eee194f16/075679571403.jpg/200x200bb.jpg",
-     "genre": "Pop",
-     "released": "2026-08-07",
-     "album": "Stop The Wedding!",
-     "isrc": "USAT22604492",
-     "deezer": "https://www.deezer.com/track/4209416002",
-     "spotify": "https://open.spotify.com/search/Ashe%20Stop%20The%20Wedding%21"
     },
     {
      "rank": 44,
@@ -521,6 +551,7 @@
      "genre": "Holiday",
      "released": "2021-10-15",
      "album": "When Christmas Comes Around...",
+     "n_countries": 3,
      "isrc": "USAT22104760",
      "deezer": "https://www.deezer.com/track/1519413812",
      "spotify": "https://open.spotify.com/search/Kelly%20Clarkson%20%26%20Ariana%20Grande%20Santa%2C%20Can%27t%20You%20Hear%20Me"
@@ -535,26 +566,28 @@
      "genre": "Pop",
      "released": "2026-08-07",
      "album": "Babydoll",
+     "n_countries": 3,
      "isrc": "USUM72606531",
      "deezer": "https://www.deezer.com/track/4192901122",
      "spotify": "https://open.spotify.com/search/Jamie%20Miller%20Babydoll"
     },
     {
-     "rank": 20,
-     "title": "So Easy (To Fall In Love)",
-     "artist": "Olivia Dean",
-     "apple_id": "1817609507",
-     "apple_url": "https://music.apple.com/au/album/so-easy-to-fall-in-love/1817609404?i=1817609507",
-     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/08/e2/21/08e22164-7c0b-1522-818f-e0e74f62dc49/25UMGIM69703.rgb.jpg/200x200bb.jpg",
+     "rank": 27,
+     "title": "Stop The Wedding!",
+     "artist": "Ashe",
+     "apple_id": "6795697687",
+     "apple_url": "https://music.apple.com/gb/album/stop-the-wedding/6795697684?i=6795697687",
+     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b7/55/7a/b7557aef-bb0a-cc57-25bf-979eee194f16/075679571403.jpg/200x200bb.jpg",
      "genre": "Pop",
-     "released": "2025-09-25",
-     "album": "The Art of Loving",
-     "isrc": "GBUM72503087",
-     "deezer": "https://www.deezer.com/track/3562948071",
-     "spotify": "https://open.spotify.com/search/Olivia%20Dean%20So%20Easy%20%28To%20Fall%20In%20Love%29"
+     "released": "2026-08-07",
+     "album": "Stop The Wedding!",
+     "n_countries": 3,
+     "isrc": "USAT22604492",
+     "deezer": "https://www.deezer.com/track/4209416002",
+     "spotify": "https://open.spotify.com/search/Ashe%20Stop%20The%20Wedding%21"
     },
     {
-     "rank": 23,
+     "rank": 26,
      "title": "stupid song",
      "artist": "Olivia Rodrigo",
      "apple_id": "1889992115",
@@ -563,9 +596,25 @@
      "genre": "Pop",
      "released": "2026-06-12",
      "album": "you seem pretty sad for a girl so in love",
+     "n_countries": 3,
      "isrc": "USUG12601723",
      "deezer": "https://www.deezer.com/track/4078104881",
      "spotify": "https://open.spotify.com/search/Olivia%20Rodrigo%20stupid%20song"
+    },
+    {
+     "rank": 24,
+     "title": "So Easy (To Fall In Love)",
+     "artist": "Olivia Dean",
+     "apple_id": "1817609507",
+     "apple_url": "https://music.apple.com/au/album/so-easy-to-fall-in-love/1817609404?i=1817609507",
+     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/08/e2/21/08e22164-7c0b-1522-818f-e0e74f62dc49/25UMGIM69703.rgb.jpg/200x200bb.jpg",
+     "genre": "Pop",
+     "released": "2025-09-25",
+     "album": "The Art of Loving",
+     "n_countries": 3,
+     "isrc": "GBUM72503087",
+     "deezer": "https://www.deezer.com/track/3562948071",
+     "spotify": "https://open.spotify.com/search/Olivia%20Dean%20So%20Easy%20%28To%20Fall%20In%20Love%29"
     },
     {
      "rank": 45,
@@ -577,23 +626,25 @@
      "genre": "Rock",
      "released": "1980-05-16",
      "album": "",
+     "n_countries": 3,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Paul%20McCartney%20Wonderful%20Christmastime%20%28Edited%20Version%29"
     },
     {
-     "rank": 46,
-     "title": "Movin' To The Sun",
-     "artist": "HUGEL, Imael Angel & Ultra Naté",
-     "apple_id": "6769070199",
-     "apple_url": "https://music.apple.com/gb/album/movin-to-the-sun/6769069923?i=6769070199",
-     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/96/61/7a/96617ab5-51da-7cfc-97e5-c5a6a893c210/1087654.jpg/200x200bb.jpg",
-     "genre": "Electronic",
-     "released": "2026-05-22",
-     "album": "Movin' To The Sun",
-     "isrc": "QT4K42627327",
-     "deezer": "https://www.deezer.com/track/4019797791",
-     "spotify": "https://open.spotify.com/search/HUGEL%2C%20Imael%20Angel%20%26%20Ultra%20Nat%C3%A9%20Movin%27%20To%20The%20Sun"
+     "rank": 28,
+     "title": "Here Comes Santa Claus (Down Santa Claus Lane)",
+     "artist": "Doris Day",
+     "apple_id": "186748283",
+     "apple_url": "https://music.apple.com/us/album/here-comes-santa-claus-down-santa-claus-lane/186748057?i=186748283",
+     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/80/fb/0a/mzi.xfsqwzrx.jpg/200x200bb.jpg",
+     "genre": "Music",
+     "released": "1949-01-01",
+     "album": "Personal Christmas Collection",
+     "n_countries": 3,
+     "isrc": "USSM10018214",
+     "deezer": "https://www.deezer.com/track/1029920",
+     "spotify": "https://open.spotify.com/search/Doris%20Day%20Here%20Comes%20Santa%20Claus%20%28Down%20Santa%20Claus%20Lane%29"
     },
     {
      "rank": 29,
@@ -605,9 +656,55 @@
      "genre": "Holiday",
      "released": "1970-10-01",
      "album": "Ultimate Christmas Collection",
+     "n_countries": 3,
      "isrc": "USMO17082641",
      "deezer": "https://www.deezer.com/track/4601779",
      "spotify": "https://open.spotify.com/search/Jackson%205%20Santa%20Claus%20Is%20Coming%20To%20Town"
+    },
+    {
+     "rank": 44,
+     "title": "Movin' To The Sun",
+     "artist": "HUGEL, Imael Angel & Ultra Naté",
+     "apple_id": "6769070199",
+     "apple_url": "https://music.apple.com/gb/album/movin-to-the-sun/6769069923?i=6769070199",
+     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/96/61/7a/96617ab5-51da-7cfc-97e5-c5a6a893c210/1087654.jpg/200x200bb.jpg",
+     "genre": "Electronic",
+     "released": "2026-05-22",
+     "album": "Movin' To The Sun",
+     "n_countries": 3,
+     "isrc": "QT4K42627327",
+     "deezer": "https://www.deezer.com/track/4019797791",
+     "spotify": "https://open.spotify.com/search/HUGEL%2C%20Imael%20Angel%20%26%20Ultra%20Nat%C3%A9%20Movin%27%20To%20The%20Sun"
+    },
+    {
+     "rank": 31,
+     "title": "Janice STFU",
+     "artist": "Drake",
+     "apple_id": "6769568596",
+     "apple_url": "https://music.apple.com/us/album/janice-stfu/6769568449?i=6769568596",
+     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/35/b9/06/35b90629-a873-14f8-4789-ffc324960038/26UMGIM63614.rgb.jpg/200x200bb.jpg",
+     "genre": "Hip-Hop/Rap",
+     "released": "2026-05-15",
+     "album": "ICEMAN",
+     "n_countries": 3,
+     "isrc": "USUG12604763",
+     "deezer": "https://www.deezer.com/track/4022917771",
+     "spotify": "https://open.spotify.com/search/Drake%20Janice%20STFU"
+    },
+    {
+     "rank": 22,
+     "title": "クリスマス・イブ",
+     "artist": "山下達郎",
+     "apple_id": "1300670407",
+     "apple_url": "https://music.apple.com/jp/album/%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9-%E3%82%A4%E3%83%96/1300669892?i=1300670407",
+     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/b9/e6/bd/b9e6bd41-c0ab-7647-f4ca-816e26aa3012/825646350612.jpg/200x200bb.jpg",
+     "genre": "J-Pop",
+     "released": "2013-11-20",
+     "album": "",
+     "n_countries": 2,
+     "isrc": "",
+     "deezer": "",
+     "spotify": "https://open.spotify.com/search/%E5%B1%B1%E4%B8%8B%E9%81%94%E9%83%8E%20%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9%E3%83%BB%E3%82%A4%E3%83%96"
     },
     {
      "rank": 3,
@@ -619,6 +716,7 @@
      "genre": "Music",
      "released": "1985-11-25",
      "album": "Merry Christmas Everyone",
+     "n_countries": 2,
      "isrc": "GBARL0801716",
      "deezer": "https://www.deezer.com/track/1132604282",
      "spotify": "https://open.spotify.com/search/Shakin%27%20Stevens%20Merry%20Christmas%20Everyone"
@@ -633,23 +731,10 @@
      "genre": "Música",
      "released": "2026-04-23",
      "album": "EL BAIFO",
+     "n_countries": 2,
      "isrc": "ES03H2600033",
      "deezer": "https://www.deezer.com/track/3981853831",
      "spotify": "https://open.spotify.com/search/Quevedo%20%26%20Elvis%20Crespo%20LA%20GRACIOSA"
-    },
-    {
-     "rank": 23,
-     "title": "クリスマス・イブ",
-     "artist": "山下達郎",
-     "apple_id": "1300670407",
-     "apple_url": "https://music.apple.com/jp/album/%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9-%E3%82%A4%E3%83%96/1300669892?i=1300670407",
-     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/b9/e6/bd/b9e6bd41-c0ab-7647-f4ca-816e26aa3012/825646350612.jpg/200x200bb.jpg",
-     "genre": "J-Pop",
-     "released": "2013-11-20",
-     "album": "",
-     "isrc": "",
-     "deezer": "",
-     "spotify": "https://open.spotify.com/search/%E5%B1%B1%E4%B8%8B%E9%81%94%E9%83%8E%20%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9%E3%83%BB%E3%82%A4%E3%83%96"
     },
     {
      "rank": 5,
@@ -661,26 +746,13 @@
      "genre": "Music",
      "released": "1987-11-23",
      "album": "If I Should Fall from Grace with God (Expanded Edition)",
+     "n_countries": 2,
      "isrc": "GBAHT8703085",
      "deezer": "https://www.deezer.com/track/674162",
      "spotify": "https://open.spotify.com/search/The%20Pogues%20Fairytale%20of%20New%20York%20%28feat.%20Kirsty%20MacColl%29"
     },
     {
-     "rank": 6,
-     "title": "Rudolph the Red-Nosed Reindeer",
-     "artist": "Gene Autry",
-     "apple_id": "200299291",
-     "apple_url": "https://music.apple.com/us/album/rudolph-the-red-nosed-reindeer/200299213?i=200299291",
-     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/9a/20/2a/9a202ab8-bbdd-7df5-dfd7-7157c489bfb7/mzi.jjfufjvk.jpg/200x200bb.jpg",
-     "genre": "Music",
-     "released": "1949-09-01",
-     "album": "Rudolph The Red Nosed Reindeer And Other Christmas Classics",
-     "isrc": "USSM10309761",
-     "deezer": "https://www.deezer.com/track/609537",
-     "spotify": "https://open.spotify.com/search/Gene%20Autry%20Rudolph%20the%20Red-Nosed%20Reindeer"
-    },
-    {
-     "rank": 16,
+     "rank": 21,
      "title": "Vuelve",
      "artist": "Anuel AA",
      "apple_id": "6818353346",
@@ -689,6 +761,7 @@
      "genre": "Música",
      "released": "2026-10-09",
      "album": "Real Hasta La Muerte II",
+     "n_countries": 2,
      "isrc": "QMFME2696666",
      "deezer": "https://www.deezer.com/track/4439953081",
      "spotify": "https://open.spotify.com/search/Anuel%20AA%20Vuelve"
@@ -703,6 +776,7 @@
      "genre": "Pop",
      "released": "1986-01-01",
      "album": "The Works",
+     "n_countries": 2,
      "isrc": "GBAHS9904091",
      "deezer": "https://www.deezer.com/track/425956912",
      "spotify": "https://open.spotify.com/search/Chris%20Rea%20Driving%20Home%20for%20Christmas"
@@ -717,6 +791,7 @@
      "genre": "Música",
      "released": "2021-06-04",
      "album": "Yonaguni",
+     "n_countries": 2,
      "isrc": "QM6P42169803",
      "deezer": "https://www.deezer.com/track/1390823292",
      "spotify": "https://open.spotify.com/search/Bad%20Bunny%20Yonaguni"
@@ -731,12 +806,13 @@
      "genre": "Rock",
      "released": "1984-12-03",
      "album": "Do They Know It's Christmas?",
+     "n_countries": 2,
      "isrc": "GBF088400001",
      "deezer": "https://www.deezer.com/track/2261797",
      "spotify": "https://open.spotify.com/search/Band%20Aid%20Do%20They%20Know%20It%27s%20Christmas%3F%20%281984%20Version%29"
     },
     {
-     "rank": 45,
+     "rank": 46,
      "title": "Great Expectation",
      "artist": "SIENNA SPIRO",
      "apple_id": "6769552411",
@@ -744,9 +820,10 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f4/e5/61/f4e561f5-3e73-68c7-7ca4-295ac5a063ed/26UMGIM51351.rgb.jpg/200x200bb.jpg",
      "genre": "Pop",
      "released": "2026-07-02",
-     "album": "Visitor (Deluxe)",
-     "isrc": "USUG12603505",
-     "deezer": "https://www.deezer.com/track/4115963491",
+     "album": "",
+     "n_countries": 2,
+     "isrc": "",
+     "deezer": "",
      "spotify": "https://open.spotify.com/search/SIENNA%20SPIRO%20Great%20Expectation"
     },
     {
@@ -758,38 +835,11 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bc/14/3a/bc143ad5-9d57-bfaa-ec92-961bdb757984/4050538465952_Cover.jpg/200x200bb.jpg",
      "genre": "Rock",
      "released": "1973-12-07",
-     "album": "Merry Xmas Everybody",
-     "isrc": "GBAKW7301006",
-     "deezer": "https://www.deezer.com/track/4093543081",
-     "spotify": "https://open.spotify.com/search/Slade%20Merry%20Xmas%20Everybody"
-    },
-    {
-     "rank": 44,
-     "title": "Santa Claus Is Comin' to Town (Live at C.W. Post College, Greenvale, NY - December 1975)",
-     "artist": "Bruce Springsteen",
-     "apple_id": "299701862",
-     "apple_url": "https://music.apple.com/gb/album/santa-claus-is-comin-to-town-live-at-c-w-post-college/299701857?i=299701862",
-     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Features124/v4/75/3e/0a/753e0a5e-888d-fca1-2e62-e4916c3cfc01/dj.jmpfisia.jpg/200x200bb.jpg",
-     "genre": "Music",
-     "released": "1985-01-01",
-     "album": "Christmas Hits",
-     "isrc": "USSM17500461",
-     "deezer": "https://www.deezer.com/track/571386662",
-     "spotify": "https://open.spotify.com/search/Bruce%20Springsteen%20Santa%20Claus%20Is%20Comin%27%20to%20Town%20%28Live%20at%20C.W.%20Post%20College%2C%20Greenvale%2C%20NY%20-%20December%201975%29"
-    },
-    {
-     "rank": 19,
-     "title": "A Holly Jolly Christmas (Single Version)",
-     "artist": "Burl Ives",
-     "apple_id": "1444213351",
-     "apple_url": "https://music.apple.com/us/album/a-holly-jolly-christmas-single-version/1444213347?i=1444213351",
-     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/56/af/6a/56af6a9b-6c5c-5ce2-ca5e-76ea29bb5feb/06UMGIM17860.rgb.jpg/200x200bb.jpg",
-     "genre": "Music",
-     "released": "1964-11-01",
      "album": "",
+     "n_countries": 2,
      "isrc": "",
      "deezer": "",
-     "spotify": "https://open.spotify.com/search/Burl%20Ives%20A%20Holly%20Jolly%20Christmas%20%28Single%20Version%29"
+     "spotify": "https://open.spotify.com/search/Slade%20Merry%20Xmas%20Everybody"
     }
    ],
    "only": [
@@ -912,9 +962,10 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/6d/78/f76d78c5-cc9c-f2d6-8603-ba690eaa5c7d/5064089826918_cover.jpg/200x200bb.jpg",
      "genre": "Hip-Hop/Rap",
      "released": "2026-09-25",
-     "album": "AUJLA SZN 1",
-     "isrc": "GXLEL2633343",
-     "deezer": "https://www.deezer.com/track/4300751422",
+     "album": "",
+     "n_countries": 1,
+     "isrc": "",
+     "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20MXRCI%20Ashke"
     },
     {
@@ -974,17 +1025,6 @@
     },
     {
      "rank": 2,
-     "title": "Love is Blind",
-     "artist": "코드 쿤스트 & 정국",
-     "apple_id": "6841269754",
-     "apple_url": "https://music.apple.com/kr/album/love-is-blind/6841269747?i=6841269754",
-     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5b/7d/f8/5b7df8d8-091e-748c-f992-5994f9650738/FrontCoverImage_1.jpg/200x200bb.jpg",
-     "genre": "K-Pop",
-     "released": "2026-12-03",
-     "album": ""
-    },
-    {
-     "rank": 2,
      "title": "Hong Kong (feat. 王菲季候風)",
      "artist": "The Weeknd",
      "apple_id": "6829122414",
@@ -1015,10 +1055,26 @@
      "genre": "Dance",
      "released": "2026-05-22",
      "album": ""
+    },
+    {
+     "rank": 2,
+     "title": "Luxury",
+     "artist": "Cheema Y & Gur Sidhu",
+     "apple_id": "6838298913",
+     "apple_url": "https://music.apple.com/in/album/luxury/6838298907?i=6838298913",
+     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ef/ae/bf/efaebf53-7d70-74af-86ef-6937ddee4c58/711641361428.jpg/200x200bb.jpg",
+     "genre": "Music",
+     "released": "2026-11-27",
+     "album": "",
+     "n_countries": 1,
+     "isrc": "",
+     "deezer": "",
+     "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20Luxury"
     }
    ],
    "only_total": 20,
    "chart_total": 50,
+   "multi_country": 50,
    "only_label": "Charting in exactly one of the 16 countries we read",
    "artists": [
     {
@@ -1135,6 +1191,13 @@
      "link": "https://lrclib.net/search?q=Wham%21+Last+Christmas+%28Single+Version%29"
     },
     {
+     "line": "We see the sun rise into another day",
+     "track": "Flower In A Hurricane",
+     "artist": "Justice, SZA, King Gizzard & The Lizard Wizard & Tame Impala",
+     "apple_url": "https://music.apple.com/gb/album/flower-in-a-hurricane/6812476961?i=6812477273",
+     "link": "https://lrclib.net/search?q=Justice%2C+SZA%2C+King+Gizzard+%26+The+Lizard+Wizard+%26+Tame+Impala+Flower+In+A+Hurricane"
+    },
+    {
      "line": "Santa, tell me if you're really there",
      "track": "Santa Tell Me",
      "artist": "Ariana Grande",
@@ -1154,13 +1217,6 @@
      "artist": "Kelly Clarkson",
      "apple_url": "https://music.apple.com/us/album/underneath-the-tree/1537216364?i=1537216368",
      "link": "https://lrclib.net/search?q=Kelly+Clarkson+Underneath+the+Tree"
-    },
-    {
-     "line": "We see the sun rise into another day",
-     "track": "Flower In A Hurricane",
-     "artist": "Justice, SZA, King Gizzard & The Lizard Wizard & Tame Impala",
-     "apple_url": "https://music.apple.com/gb/album/flower-in-a-hurricane/6812476961?i=6812477273",
-     "link": "https://lrclib.net/search?q=Justice%2C+SZA%2C+King+Gizzard+%26+The+Lizard+Wizard+%26+Tame+Impala+Flower+In+A+Hurricane"
     }
    ]
   },
@@ -1180,9 +1236,10 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/6d/78/f76d78c5-cc9c-f2d6-8603-ba690eaa5c7d/5064089826918_cover.jpg/200x200bb.jpg",
      "genre": "Hip-Hop/Rap",
      "released": "2026-09-25",
-     "album": "AUJLA SZN 1",
-     "isrc": "GXLEL2633343",
-     "deezer": "https://www.deezer.com/track/4300751422",
+     "album": "",
+     "n_countries": 1,
+     "isrc": "",
+     "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20MXRCI%20Ashke"
     },
     {
@@ -1195,6 +1252,7 @@
      "genre": "Music",
      "released": "2026-11-27",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20Luxury"
@@ -1208,9 +1266,10 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/6d/78/f76d78c5-cc9c-f2d6-8603-ba690eaa5c7d/5064089826918_cover.jpg/200x200bb.jpg",
      "genre": "Hip-Hop/Rap",
      "released": "2026-09-25",
-     "album": "AUJLA SZN 1",
-     "isrc": "GXLEL2633345",
-     "deezer": "https://www.deezer.com/track/4300751442",
+     "album": "",
+     "n_countries": 1,
+     "isrc": "",
+     "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20MXRCI%20Straight%20Up"
     },
     {
@@ -1223,6 +1282,7 @@
      "genre": "Bollywood",
      "released": "2025-12-05",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Shashwat%20Sachdev%2C%20Arijit%20Singh%2C%20Irshad%20Kamil%20%26%20Armaan%20Khan%20Gehra%20Hua"
@@ -1237,6 +1297,7 @@
      "genre": "Indian Pop",
      "released": "2022-11-24",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20On%20Top"
@@ -1251,6 +1312,7 @@
      "genre": "Bollywood",
      "released": "2026-11-03",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Sachin-Jigar%2C%20Arijit%20Singh%2C%20Ed%20Sheeran%2C%20Madhubanti%20Bagchi%20%26%20Kumaar%20Tu%20Mil%20Jaaye%20%28From%20%22KING%22%29"
@@ -1265,6 +1327,7 @@
      "genre": "Music",
      "released": "2024-06-26",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20Antidote"
@@ -1278,9 +1341,10 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8d/25/b0/8d25b043-c49f-d459-cda4-7d4a6bddff19/cover.jpg/200x200bb.jpg",
      "genre": "Tamil",
      "released": "2026-10-24",
-     "album": "Aeroplane (From \"Think Indie\")",
-     "isrc": "INT202607447",
-     "deezer": "https://www.deezer.com/track/4356614042",
+     "album": "",
+     "n_countries": 1,
+     "isrc": "",
+     "deezer": "",
      "spotify": "https://open.spotify.com/search/Paal%20Dabba%20Aeroplane%20%28From%20%22Think%20Indie%22%29"
     },
     {
@@ -1293,6 +1357,7 @@
      "genre": "Tamil",
      "released": "2026-10-19",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Sai%20Abhyankkar%2C%20Tippu%20%26%20Arun%20Srinivasan%20Veezha%20Veera%20%28From%20%22OM%20Chapter%201%3A%20Udhiram%20%20-%20The%20Blood%20Wood%22%29%20%5BTamil%5D"
@@ -1307,6 +1372,7 @@
      "genre": "Music",
      "released": "2026-11-27",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20Brownie"
@@ -1320,27 +1386,14 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a5/61/9c/a5619ce1-804e-f099-26d0-43df477ff378/823375513346_Cover.jpg/200x200bb.jpg",
      "genre": "Music",
      "released": "2026-10-16",
-     "album": "Dilfek",
-     "isrc": "USA2P2673547",
-     "deezer": "https://www.deezer.com/track/4329040102",
+     "album": "",
+     "n_countries": 1,
+     "isrc": "",
+     "deezer": "",
      "spotify": "https://open.spotify.com/search/Rito%20Riba%20%26%20Siddhant%20Kaushal%20Dilruba%20Dilnasheen"
     },
     {
      "rank": 12,
-     "title": "Radhimaa (feat. Sai Smriti) [From \"Think Indie\"]",
-     "artist": "Sai Abhyankkar, Nargis Teji, Asma Teji & Vivek",
-     "apple_id": "6804643315",
-     "apple_url": "https://music.apple.com/in/album/radhimaa-feat-sai-smriti-from-think-indie/6804643156?i=6804643315",
-     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a5/4b/00/a54b0013-fcd4-4178-8daf-12846b05061b/cover.jpg/200x200bb.jpg",
-     "genre": "Tamil",
-     "released": "2026-08-24",
-     "album": "",
-     "isrc": "",
-     "deezer": "",
-     "spotify": "https://open.spotify.com/search/Sai%20Abhyankkar%2C%20Nargis%20Teji%2C%20Asma%20Teji%20%26%20Vivek%20Radhimaa%20%28feat.%20Sai%20Smriti%29%20%5BFrom%20%22Think%20Indie%22%5D"
-    },
-    {
-     "rank": 13,
      "title": "Louie V (feat. Gurlez Akhtar)",
      "artist": "Cheema Y & Gur Sidhu",
      "apple_id": "6838299173",
@@ -1349,9 +1402,25 @@
      "genre": "Music",
      "released": "2026-11-27",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20Louie%20V%20%28feat.%20Gurlez%20Akhtar%29"
+    },
+    {
+     "rank": 13,
+     "title": "Radhimaa (feat. Sai Smriti) [From \"Think Indie\"]",
+     "artist": "Sai Abhyankkar, Nargis Teji, Asma Teji & Vivek",
+     "apple_id": "6804643315",
+     "apple_url": "https://music.apple.com/in/album/radhimaa-feat-sai-smriti-from-think-indie/6804643156?i=6804643315",
+     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a5/4b/00/a54b0013-fcd4-4178-8daf-12846b05061b/cover.jpg/200x200bb.jpg",
+     "genre": "Tamil",
+     "released": "2026-08-24",
+     "album": "",
+     "n_countries": 1,
+     "isrc": "",
+     "deezer": "",
+     "spotify": "https://open.spotify.com/search/Sai%20Abhyankkar%2C%20Nargis%20Teji%2C%20Asma%20Teji%20%26%20Vivek%20Radhimaa%20%28feat.%20Sai%20Smriti%29%20%5BFrom%20%22Think%20Indie%22%5D"
     },
     {
      "rank": 14,
@@ -1362,9 +1431,10 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f0/d3/90/f0d390bf-d444-902c-90c0-2d4c3c8aa391/1200220458684.jpg/200x200bb.jpg",
      "genre": "Tamil",
      "released": "2026-11-08",
-     "album": "FA FA FA (From \"O.M: Operation Mole\")",
-     "isrc": "IND292514769",
-     "deezer": "https://www.deezer.com/track/4400433381",
+     "album": "",
+     "n_countries": 1,
+     "isrc": "",
+     "deezer": "",
      "spotify": "https://open.spotify.com/search/Sai%20Abhyankkar%20%26%20Thamizh%20Aadhavan%20FA%20FA%20FA%20%28From%20%22O.M%3A%20Operation%20Mole%22%29"
     },
     {
@@ -1377,6 +1447,7 @@
      "genre": "Pop",
      "released": "2025-08-22",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20Ikky%20For%20A%20Reason"
@@ -1390,9 +1461,10 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/02/e7/77/02e77709-a5f6-5470-9e5b-70a0d6ff45ed/25UM1IM13936.rgb.jpg/200x200bb.jpg",
      "genre": "Pop",
      "released": "2025-08-20",
-     "album": "Arz Kiya Hai | Coke Studio Bharat",
-     "isrc": "INUM72500914",
-     "deezer": "https://www.deezer.com/track/3505907491",
+     "album": "",
+     "n_countries": 1,
+     "isrc": "",
+     "deezer": "",
      "spotify": "https://open.spotify.com/search/Anuv%20Jain%20Arz%20Kiya%20Hai%20%20Coke%20Studio%20Bharat"
     },
     {
@@ -1404,9 +1476,10 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ef/ae/bf/efaebf53-7d70-74af-86ef-6937ddee4c58/711641361428.jpg/200x200bb.jpg",
      "genre": "Music",
      "released": "2026-11-27",
-     "album": "Area 51",
-     "isrc": "QMFMG2667291",
-     "deezer": "https://www.deezer.com/track/4433238511",
+     "album": "",
+     "n_countries": 1,
+     "isrc": "",
+     "deezer": "",
      "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20Baba%20Marley"
     },
     {
@@ -1419,23 +1492,25 @@
      "genre": "Regional Indian",
      "released": "2026-11-11",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Bintu%20Pabra%20%26%20Manisha%20Sharma%20Kya%20Baat%20Hai%20%28feat.%20Pranjal%20Dahiya%29"
     },
     {
      "rank": 19,
-     "title": "One Name",
-     "artist": "Anirudh Ravichander & Super Subu",
-     "apple_id": "6817733637",
-     "apple_url": "https://music.apple.com/in/album/one-name/6817733404?i=6817733637",
-     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/47/61/88/476188e2-5cd5-2320-8f0b-f9cd978560fd/885288695823.jpg/200x200bb.jpg",
-     "genre": "Tamil",
-     "released": "2026-09-29",
-     "album": "Jailer 2 (Original Motion Picture Soundtrack)",
-     "isrc": "QMFME2664386",
-     "deezer": "https://www.deezer.com/track/4319474642",
-     "spotify": "https://open.spotify.com/search/Anirudh%20Ravichander%20%26%20Super%20Subu%20One%20Name"
+     "title": "I Really Do...",
+     "artist": "Karan Aujla & Ikky",
+     "apple_id": "1829591922",
+     "apple_url": "https://music.apple.com/in/album/i-really-do/1829591921?i=1829591922",
+     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/06/bd/e1/06bde161-335b-87fa-650a-f0d04bd9f55d/5021732889621.jpg/200x200bb.jpg",
+     "genre": "Pop",
+     "released": "2025-08-22",
+     "album": "",
+     "n_countries": 1,
+     "isrc": "",
+     "deezer": "",
+     "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20Ikky%20I%20Really%20Do..."
     },
     {
      "rank": 20,
@@ -1447,26 +1522,13 @@
      "genre": "Music",
      "released": "2023-08-17",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20Ikky%20Softly"
     },
     {
      "rank": 21,
-     "title": "I Really Do...",
-     "artist": "Karan Aujla & Ikky",
-     "apple_id": "1829591922",
-     "apple_url": "https://music.apple.com/in/album/i-really-do/1829591921?i=1829591922",
-     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/06/bd/e1/06bde161-335b-87fa-650a-f0d04bd9f55d/5021732889621.jpg/200x200bb.jpg",
-     "genre": "Pop",
-     "released": "2025-08-22",
-     "album": "",
-     "isrc": "",
-     "deezer": "",
-     "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20Ikky%20I%20Really%20Do..."
-    },
-    {
-     "rank": 22,
      "title": "Tum Se Tum Tak",
      "artist": "Niyam",
      "apple_id": "6816387183",
@@ -1475,9 +1537,25 @@
      "genre": "Music",
      "released": "2026-10-15",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Niyam%20Tum%20Se%20Tum%20Tak"
+    },
+    {
+     "rank": 22,
+     "title": "One Name",
+     "artist": "Anirudh Ravichander & Super Subu",
+     "apple_id": "6817733637",
+     "apple_url": "https://music.apple.com/in/album/one-name/6817733404?i=6817733637",
+     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/47/61/88/476188e2-5cd5-2320-8f0b-f9cd978560fd/885288695823.jpg/200x200bb.jpg",
+     "genre": "Tamil",
+     "released": "2026-09-29",
+     "album": "",
+     "n_countries": 1,
+     "isrc": "",
+     "deezer": "",
+     "spotify": "https://open.spotify.com/search/Anirudh%20Ravichander%20%26%20Super%20Subu%20One%20Name"
     },
     {
      "rank": 23,
@@ -1489,6 +1567,7 @@
      "genre": "Bollywood",
      "released": "2024-06-01",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Sachin-Jigar%2C%20Arijit%20Singh%20%26%20Amitabh%20Bhattacharya%20Tainu%20Khabar%20Nahi"
@@ -1503,26 +1582,13 @@
      "genre": "Pop",
      "released": "2024-05-17",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20MXRCI%20Winning%20Speech"
     },
     {
      "rank": 25,
-     "title": "Shree Hanuman Chalisa",
-     "artist": "Hariharan",
-     "apple_id": "1275543935",
-     "apple_url": "https://music.apple.com/in/album/shree-hanuman-chalisa/1275543934?i=1275543935",
-     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/c5/3a/8d/c53a8d9b-23d8-5cc1-ec14-6ed0ce7920a0/8902894137256_cover.jpg/200x200bb.jpg",
-     "genre": "Devotional & Spiritual",
-     "released": "1992-01-01",
-     "album": "",
-     "isrc": "",
-     "deezer": "",
-     "spotify": "https://open.spotify.com/search/Hariharan%20Shree%20Hanuman%20Chalisa"
-    },
-    {
-     "rank": 26,
      "title": "Jaiye Sajana",
      "artist": "Shashwat Sachdev, Jasmine Sandlas & Satinder Sartaaj",
      "apple_id": "1885907881",
@@ -1530,13 +1596,14 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/89/74/08/897408d1-39d9-5d32-06a8-256ea77e4158/8902894362900_cover.jpg/200x200bb.jpg",
      "genre": "Bollywood",
      "released": "2026-03-17",
-     "album": "Dhurandhar The Revenge",
-     "isrc": "INS182601343",
-     "deezer": "https://www.deezer.com/track/3908139981",
+     "album": "",
+     "n_countries": 1,
+     "isrc": "",
+     "deezer": "",
      "spotify": "https://open.spotify.com/search/Shashwat%20Sachdev%2C%20Jasmine%20Sandlas%20%26%20Satinder%20Sartaaj%20Jaiye%20Sajana"
     },
     {
-     "rank": 27,
+     "rank": 26,
      "title": "Low Fade",
      "artist": "Karan Aujla & MXRCI",
      "apple_id": "6782573111",
@@ -1545,12 +1612,13 @@
      "genre": "Music",
      "released": "2026-06-21",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20MXRCI%20Low%20Fade"
     },
     {
-     "rank": 28,
+     "rank": 27,
      "title": "At Peace",
      "artist": "Karan Aujla & Ikky",
      "apple_id": "1819981707",
@@ -1559,9 +1627,25 @@
      "genre": "Hip-Hop/Rap",
      "released": "2025-06-17",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20Ikky%20At%20Peace"
+    },
+    {
+     "rank": 28,
+     "title": "Ghost",
+     "artist": "Cheema Y & Gur Sidhu",
+     "apple_id": "6838299163",
+     "apple_url": "https://music.apple.com/in/album/ghost/6838298907?i=6838299163",
+     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ef/ae/bf/efaebf53-7d70-74af-86ef-6937ddee4c58/711641361428.jpg/200x200bb.jpg",
+     "genre": "Music",
+     "released": "2026-11-27",
+     "album": "",
+     "n_countries": 1,
+     "isrc": "",
+     "deezer": "",
+     "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20Ghost"
     },
     {
      "rank": 29,
@@ -1573,6 +1657,7 @@
      "genre": "Indian Pop",
      "released": "2025-12-03",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Navjot%20Ahuja%20Khat"
@@ -1587,6 +1672,7 @@
      "genre": "Bollywood",
      "released": "2022-11-05",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Arijit%20Singh%2C%20Sachin-Jigar%20%26%20Amitabh%20Bhattacharya%20Apna%20Bana%20Le%20%28From%20%22Bhediya%22%29"
@@ -1601,23 +1687,25 @@
      "genre": "Bollywood",
      "released": "2019-05-31",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Arijit%20Singh%20Tujhe%20Kitna%20Chahne%20Lage"
     },
     {
      "rank": 32,
-     "title": "Ghost",
-     "artist": "Cheema Y & Gur Sidhu",
-     "apple_id": "6838299163",
-     "apple_url": "https://music.apple.com/in/album/ghost/6838298907?i=6838299163",
-     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ef/ae/bf/efaebf53-7d70-74af-86ef-6937ddee4c58/711641361428.jpg/200x200bb.jpg",
+     "title": "Wavy",
+     "artist": "Karan Aujla & Jay Trak",
+     "apple_id": "1779786209",
+     "apple_url": "https://music.apple.com/in/album/wavy/1779786205?i=1779786209",
+     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cd/df/5a/cddf5a8c-464e-3958-cf4a-7fac9e490aa5/5063616597178_cover.jpg/200x200bb.jpg",
      "genre": "Music",
-     "released": "2026-11-27",
+     "released": "2024-11-15",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
-     "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20Ghost"
+     "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20Jay%20Trak%20Wavy"
     },
     {
      "rank": 33,
@@ -1629,6 +1717,7 @@
      "genre": "Indian Pop",
      "released": "2026-07-09",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Banjaare%20%26%20Roni%20Barsaat"
@@ -1643,6 +1732,7 @@
      "genre": "Bollywood",
      "released": "2008-07-05",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Vishal%20%26%20Shekhar%2C%20KK%20%26%20Shilpa%20Rao%20Khuda%20Jaane"
@@ -1656,27 +1746,14 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5f/f8/a5/5ff8a59a-5b12-b177-9fe0-295345e93765/26UMGIM78044.rgb.jpg/200x200bb.jpg",
      "genre": "Pop",
      "released": "2026-07-01",
-     "album": "KALYANI (Remix)",
-     "isrc": "INUM72600833",
-     "deezer": "https://www.deezer.com/track/4099201901",
+     "album": "",
+     "n_countries": 1,
+     "isrc": "",
+     "deezer": "",
      "spotify": "https://open.spotify.com/search/ARJN%2C%20KDS%2C%20FIFTY4%20%26%20Shreya%20Ghoshal%20KALYANI%20%28Remix%29"
     },
     {
      "rank": 36,
-     "title": "Wavy",
-     "artist": "Karan Aujla & Jay Trak",
-     "apple_id": "1779786209",
-     "apple_url": "https://music.apple.com/in/album/wavy/1779786205?i=1779786209",
-     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cd/df/5a/cddf5a8c-464e-3958-cf4a-7fac9e490aa5/5063616597178_cover.jpg/200x200bb.jpg",
-     "genre": "Music",
-     "released": "2024-11-15",
-     "album": "",
-     "isrc": "",
-     "deezer": "",
-     "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20Jay%20Trak%20Wavy"
-    },
-    {
-     "rank": 37,
      "title": "Dooriyan",
      "artist": "Pritam & Mohit Chauhan",
      "apple_id": "1842069636",
@@ -1685,12 +1762,43 @@
      "genre": "Bollywood",
      "released": "2009-07-31",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Pritam%20%26%20Mohit%20Chauhan%20Dooriyan"
     },
     {
+     "rank": 37,
+     "title": "Shree Hanuman Chalisa",
+     "artist": "Hariharan",
+     "apple_id": "1275543935",
+     "apple_url": "https://music.apple.com/in/album/shree-hanuman-chalisa/1275543934?i=1275543935",
+     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/c5/3a/8d/c53a8d9b-23d8-5cc1-ec14-6ed0ce7920a0/8902894137256_cover.jpg/200x200bb.jpg",
+     "genre": "Devotional & Spiritual",
+     "released": "1992-01-01",
+     "album": "",
+     "n_countries": 1,
+     "isrc": "",
+     "deezer": "",
+     "spotify": "https://open.spotify.com/search/Hariharan%20Shree%20Hanuman%20Chalisa"
+    },
+    {
      "rank": 38,
+     "title": "Lover",
+     "artist": "Diljit Dosanjh",
+     "apple_id": "1581006912",
+     "apple_url": "https://music.apple.com/in/album/lover/1581006360?i=1581006912",
+     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/8a/89/e4/8a89e445-d2c6-f8ac-a828-27818b0c1afe/859749638209_cover.jpg/200x200bb.jpg",
+     "genre": "Indian Pop",
+     "released": "2021-08-21",
+     "album": "",
+     "n_countries": 1,
+     "isrc": "",
+     "deezer": "",
+     "spotify": "https://open.spotify.com/search/Diljit%20Dosanjh%20Lover"
+    },
+    {
+     "rank": 39,
      "title": "Darkhaast (feat. Arijit Singh, Sunidhi Chauhan)",
      "artist": "Mithoon",
      "apple_id": "1167416565",
@@ -1699,37 +1807,25 @@
      "genre": "Bollywood",
      "released": "2016-09-13",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Mithoon%20Darkhaast%20%28feat.%20Arijit%20Singh%2C%20Sunidhi%20Chauhan%29"
     },
     {
-     "rank": 39,
-     "title": "Hawayein",
-     "artist": "Pritam & Arijit Singh",
-     "apple_id": "1267390213",
-     "apple_url": "https://music.apple.com/in/album/hawayein/1267389757?i=1267390213",
-     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/41/aa/e3/41aae321-0a81-2762-e0eb-c60844109fe7/886446683584.jpg/200x200bb.jpg",
-     "genre": "Bollywood",
-     "released": "2017-07-26",
+     "rank": 40,
+     "title": "G-Star",
+     "artist": "Cheema Y & Gur Sidhu",
+     "apple_id": "6838299185",
+     "apple_url": "https://music.apple.com/in/album/g-star/6838298907?i=6838299185",
+     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ef/ae/bf/efaebf53-7d70-74af-86ef-6937ddee4c58/711641361428.jpg/200x200bb.jpg",
+     "genre": "Music",
+     "released": "2026-11-27",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
-     "spotify": "https://open.spotify.com/search/Pritam%20%26%20Arijit%20Singh%20Hawayein"
-    },
-    {
-     "rank": 40,
-     "title": "Pavazha Malli (From \"Think Indie\")",
-     "artist": "Sai Abhyankkar, Shruti Haasan & Vivek",
-     "apple_id": "1881837853",
-     "apple_url": "https://music.apple.com/in/album/pavazha-malli-from-think-indie/1881837850?i=1881837853",
-     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/41/c3/e8/41c3e832-58d1-9b4f-5465-c4294a519e4f/cover.jpg/200x200bb.jpg",
-     "genre": "Tamil",
-     "released": "2026-03-05",
-     "album": "Pavazha Malli (From \"Think Indie\")",
-     "isrc": "INT202606774",
-     "deezer": "https://www.deezer.com/track/3877841361",
-     "spotify": "https://open.spotify.com/search/Sai%20Abhyankkar%2C%20Shruti%20Haasan%20%26%20Vivek%20Pavazha%20Malli%20%28From%20%22Think%20Indie%22%29"
+     "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20G-Star"
     },
     {
      "rank": 41,
@@ -1741,26 +1837,13 @@
      "genre": "Music",
      "released": "2026-08-20",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Jxggi%2C%20Dishant%20%26%20Sickboi%20IYKYK"
     },
     {
      "rank": 42,
-     "title": "Alaakaa Loova (From \"OM Chapter 1: Udhiram  - The Blood Wood\") [Tamil]",
-     "artist": "Sai Abhyankkar & Rokesh",
-     "apple_id": "6795543551",
-     "apple_url": "https://music.apple.com/in/album/alaakaa-loova-from-om-chapter-1-udhiram-the-blood-wood-tamil/6795543541?i=6795543551",
-     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3d/08/1d/3d081d2f-e61a-49a6-3677-40f508f5856a/1200214714024.jpg/200x200bb.jpg",
-     "genre": "Tamil",
-     "released": "2026-07-28",
-     "album": "",
-     "isrc": "",
-     "deezer": "",
-     "spotify": "https://open.spotify.com/search/Sai%20Abhyankkar%20%26%20Rokesh%20Alaakaa%20Loova%20%28From%20%22OM%20Chapter%201%3A%20Udhiram%20%20-%20The%20Blood%20Wood%22%29%20%5BTamil%5D"
-    },
-    {
-     "rank": 43,
      "title": "Bairan",
      "artist": "Banjaare",
      "apple_id": "1879493592",
@@ -1769,9 +1852,25 @@
      "genre": "Indian Pop",
      "released": "2026-01-23",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Banjaare%20Bairan"
+    },
+    {
+     "rank": 43,
+     "title": "Hawayein",
+     "artist": "Pritam & Arijit Singh",
+     "apple_id": "1267390213",
+     "apple_url": "https://music.apple.com/in/album/hawayein/1267389757?i=1267390213",
+     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/41/aa/e3/41aae321-0a81-2762-e0eb-c60844109fe7/886446683584.jpg/200x200bb.jpg",
+     "genre": "Bollywood",
+     "released": "2017-07-26",
+     "album": "",
+     "n_countries": 1,
+     "isrc": "",
+     "deezer": "",
+     "spotify": "https://open.spotify.com/search/Pritam%20%26%20Arijit%20Singh%20Hawayein"
     },
     {
      "rank": 44,
@@ -1783,23 +1882,25 @@
      "genre": "Bollywood",
      "released": "2025-12-05",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Shashwat%20Sachdev%2C%20Afsana%20Khan%2C%20Irshad%20Kamil%20%26%20Reble%20Naal%20Nachna"
     },
     {
      "rank": 45,
-     "title": "G-Star",
-     "artist": "Cheema Y & Gur Sidhu",
-     "apple_id": "6838299185",
-     "apple_url": "https://music.apple.com/in/album/g-star/6838298907?i=6838299185",
-     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ef/ae/bf/efaebf53-7d70-74af-86ef-6937ddee4c58/711641361428.jpg/200x200bb.jpg",
-     "genre": "Music",
-     "released": "2026-11-27",
+     "title": "Pavazha Malli (From \"Think Indie\")",
+     "artist": "Sai Abhyankkar, Shruti Haasan & Vivek",
+     "apple_id": "1881837853",
+     "apple_url": "https://music.apple.com/in/album/pavazha-malli-from-think-indie/1881837850?i=1881837853",
+     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/41/c3/e8/41c3e832-58d1-9b4f-5465-c4294a519e4f/cover.jpg/200x200bb.jpg",
+     "genre": "Tamil",
+     "released": "2026-03-05",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
-     "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20G-Star"
+     "spotify": "https://open.spotify.com/search/Sai%20Abhyankkar%2C%20Shruti%20Haasan%20%26%20Vivek%20Pavazha%20Malli%20%28From%20%22Think%20Indie%22%29"
     },
     {
      "rank": 46,
@@ -1811,26 +1912,13 @@
      "genre": "Indian Pop",
      "released": "2025-09-19",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Navaan%20Sandhu%20Deewane%20%28feat.%20BIR%29"
     },
     {
      "rank": 47,
-     "title": "Jaan Se Guzarte Hain",
-     "artist": "Shashwat Sachdev & Khan Saab",
-     "apple_id": "1885907879",
-     "apple_url": "https://music.apple.com/in/album/jaan-se-guzarte-hain/1885907871?i=1885907879",
-     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/89/74/08/897408d1-39d9-5d32-06a8-256ea77e4158/8902894362900_cover.jpg/200x200bb.jpg",
-     "genre": "Bollywood",
-     "released": "2026-03-17",
-     "album": "",
-     "isrc": "",
-     "deezer": "",
-     "spotify": "https://open.spotify.com/search/Shashwat%20Sachdev%20%26%20Khan%20Saab%20Jaan%20Se%20Guzarte%20Hain"
-    },
-    {
-     "rank": 48,
      "title": "Jackpot",
      "artist": "Cheema Y & Gur Sidhu",
      "apple_id": "6769094197",
@@ -1839,37 +1927,55 @@
      "genre": "Hip-Hop/Rap",
      "released": "2026-05-21",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20Jackpot"
     },
     {
-     "rank": 49,
-     "title": "Bindaas",
-     "artist": "Deepthi Suresh, Anirudh Ravichander & Super Subu",
-     "apple_id": "6817733628",
-     "apple_url": "https://music.apple.com/in/album/bindaas/6817733404?i=6817733628",
-     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/47/61/88/476188e2-5cd5-2320-8f0b-f9cd978560fd/885288695823.jpg/200x200bb.jpg",
+     "rank": 48,
+     "title": "Alaakaa Loova (From \"OM Chapter 1: Udhiram  - The Blood Wood\") [Tamil]",
+     "artist": "Sai Abhyankkar & Rokesh",
+     "apple_id": "6795543551",
+     "apple_url": "https://music.apple.com/in/album/alaakaa-loova-from-om-chapter-1-udhiram-the-blood-wood-tamil/6795543541?i=6795543551",
+     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3d/08/1d/3d081d2f-e61a-49a6-3677-40f508f5856a/1200214714024.jpg/200x200bb.jpg",
      "genre": "Tamil",
-     "released": "2026-09-30",
-     "album": "Jailer 2 (Original Motion Picture Soundtrack)",
-     "isrc": "QMFME2668992",
-     "deezer": "https://www.deezer.com/track/4319474532",
-     "spotify": "https://open.spotify.com/search/Deepthi%20Suresh%2C%20Anirudh%20Ravichander%20%26%20Super%20Subu%20Bindaas"
+     "released": "2026-07-28",
+     "album": "",
+     "n_countries": 1,
+     "isrc": "",
+     "deezer": "",
+     "spotify": "https://open.spotify.com/search/Sai%20Abhyankkar%20%26%20Rokesh%20Alaakaa%20Loova%20%28From%20%22OM%20Chapter%201%3A%20Udhiram%20%20-%20The%20Blood%20Wood%22%29%20%5BTamil%5D"
+    },
+    {
+     "rank": 49,
+     "title": "Jaan Se Guzarte Hain",
+     "artist": "Shashwat Sachdev & Khan Saab",
+     "apple_id": "1885907879",
+     "apple_url": "https://music.apple.com/in/album/jaan-se-guzarte-hain/1885907871?i=1885907879",
+     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/89/74/08/897408d1-39d9-5d32-06a8-256ea77e4158/8902894362900_cover.jpg/200x200bb.jpg",
+     "genre": "Bollywood",
+     "released": "2026-03-17",
+     "album": "",
+     "n_countries": 1,
+     "isrc": "",
+     "deezer": "",
+     "spotify": "https://open.spotify.com/search/Shashwat%20Sachdev%20%26%20Khan%20Saab%20Jaan%20Se%20Guzarte%20Hain"
     },
     {
      "rank": 50,
-     "title": "Tum Se Hi",
-     "artist": "Pritam & Mohit Chauhan",
-     "apple_id": "1134725347",
-     "apple_url": "https://music.apple.com/in/album/tum-se-hi/1134725343?i=1134725347",
-     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/3d/c7/43/3dc74387-e7f4-2342-397c-4cf2037c69a5/8902894623223_cover.jpg/200x200bb.jpg",
-     "genre": "Bollywood",
-     "released": "2007-09-18",
+     "title": "LOA",
+     "artist": "Cheema Y & Gur Sidhu",
+     "apple_id": "6838299283",
+     "apple_url": "https://music.apple.com/in/album/loa/6838298907?i=6838299283",
+     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ef/ae/bf/efaebf53-7d70-74af-86ef-6937ddee4c58/711641361428.jpg/200x200bb.jpg",
+     "genre": "Music",
+     "released": "2026-11-27",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
-     "spotify": "https://open.spotify.com/search/Pritam%20%26%20Mohit%20Chauhan%20Tum%20Se%20Hi"
+     "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20LOA"
     }
    ],
    "only": [
@@ -1882,9 +1988,10 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/6d/78/f76d78c5-cc9c-f2d6-8603-ba690eaa5c7d/5064089826918_cover.jpg/200x200bb.jpg",
      "genre": "Hip-Hop/Rap",
      "released": "2026-09-25",
-     "album": "AUJLA SZN 1",
-     "isrc": "GXLEL2633343",
-     "deezer": "https://www.deezer.com/track/4300751422",
+     "album": "",
+     "n_countries": 1,
+     "isrc": "",
+     "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20MXRCI%20Ashke"
     },
     {
@@ -1897,6 +2004,7 @@
      "genre": "Music",
      "released": "2026-11-27",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20Luxury"
@@ -1910,9 +2018,10 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/6d/78/f76d78c5-cc9c-f2d6-8603-ba690eaa5c7d/5064089826918_cover.jpg/200x200bb.jpg",
      "genre": "Hip-Hop/Rap",
      "released": "2026-09-25",
-     "album": "AUJLA SZN 1",
-     "isrc": "GXLEL2633345",
-     "deezer": "https://www.deezer.com/track/4300751442",
+     "album": "",
+     "n_countries": 1,
+     "isrc": "",
+     "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20MXRCI%20Straight%20Up"
     },
     {
@@ -1925,6 +2034,7 @@
      "genre": "Bollywood",
      "released": "2025-12-05",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Shashwat%20Sachdev%2C%20Arijit%20Singh%2C%20Irshad%20Kamil%20%26%20Armaan%20Khan%20Gehra%20Hua"
@@ -1939,6 +2049,7 @@
      "genre": "Indian Pop",
      "released": "2022-11-24",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20On%20Top"
@@ -1953,6 +2064,7 @@
      "genre": "Bollywood",
      "released": "2026-11-03",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Sachin-Jigar%2C%20Arijit%20Singh%2C%20Ed%20Sheeran%2C%20Madhubanti%20Bagchi%20%26%20Kumaar%20Tu%20Mil%20Jaaye%20%28From%20%22KING%22%29"
@@ -1967,6 +2079,7 @@
      "genre": "Music",
      "released": "2024-06-26",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20Antidote"
@@ -1980,9 +2093,10 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8d/25/b0/8d25b043-c49f-d459-cda4-7d4a6bddff19/cover.jpg/200x200bb.jpg",
      "genre": "Tamil",
      "released": "2026-10-24",
-     "album": "Aeroplane (From \"Think Indie\")",
-     "isrc": "INT202607447",
-     "deezer": "https://www.deezer.com/track/4356614042",
+     "album": "",
+     "n_countries": 1,
+     "isrc": "",
+     "deezer": "",
      "spotify": "https://open.spotify.com/search/Paal%20Dabba%20Aeroplane%20%28From%20%22Think%20Indie%22%29"
     },
     {
@@ -1995,6 +2109,7 @@
      "genre": "Tamil",
      "released": "2026-10-19",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Sai%20Abhyankkar%2C%20Tippu%20%26%20Arun%20Srinivasan%20Veezha%20Veera%20%28From%20%22OM%20Chapter%201%3A%20Udhiram%20%20-%20The%20Blood%20Wood%22%29%20%5BTamil%5D"
@@ -2009,6 +2124,7 @@
      "genre": "Music",
      "released": "2026-11-27",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20Brownie"
@@ -2022,27 +2138,14 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a5/61/9c/a5619ce1-804e-f099-26d0-43df477ff378/823375513346_Cover.jpg/200x200bb.jpg",
      "genre": "Music",
      "released": "2026-10-16",
-     "album": "Dilfek",
-     "isrc": "USA2P2673547",
-     "deezer": "https://www.deezer.com/track/4329040102",
+     "album": "",
+     "n_countries": 1,
+     "isrc": "",
+     "deezer": "",
      "spotify": "https://open.spotify.com/search/Rito%20Riba%20%26%20Siddhant%20Kaushal%20Dilruba%20Dilnasheen"
     },
     {
      "rank": 12,
-     "title": "Radhimaa (feat. Sai Smriti) [From \"Think Indie\"]",
-     "artist": "Sai Abhyankkar, Nargis Teji, Asma Teji & Vivek",
-     "apple_id": "6804643315",
-     "apple_url": "https://music.apple.com/in/album/radhimaa-feat-sai-smriti-from-think-indie/6804643156?i=6804643315",
-     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a5/4b/00/a54b0013-fcd4-4178-8daf-12846b05061b/cover.jpg/200x200bb.jpg",
-     "genre": "Tamil",
-     "released": "2026-08-24",
-     "album": "",
-     "isrc": "",
-     "deezer": "",
-     "spotify": "https://open.spotify.com/search/Sai%20Abhyankkar%2C%20Nargis%20Teji%2C%20Asma%20Teji%20%26%20Vivek%20Radhimaa%20%28feat.%20Sai%20Smriti%29%20%5BFrom%20%22Think%20Indie%22%5D"
-    },
-    {
-     "rank": 13,
      "title": "Louie V (feat. Gurlez Akhtar)",
      "artist": "Cheema Y & Gur Sidhu",
      "apple_id": "6838299173",
@@ -2051,9 +2154,25 @@
      "genre": "Music",
      "released": "2026-11-27",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20Louie%20V%20%28feat.%20Gurlez%20Akhtar%29"
+    },
+    {
+     "rank": 13,
+     "title": "Radhimaa (feat. Sai Smriti) [From \"Think Indie\"]",
+     "artist": "Sai Abhyankkar, Nargis Teji, Asma Teji & Vivek",
+     "apple_id": "6804643315",
+     "apple_url": "https://music.apple.com/in/album/radhimaa-feat-sai-smriti-from-think-indie/6804643156?i=6804643315",
+     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a5/4b/00/a54b0013-fcd4-4178-8daf-12846b05061b/cover.jpg/200x200bb.jpg",
+     "genre": "Tamil",
+     "released": "2026-08-24",
+     "album": "",
+     "n_countries": 1,
+     "isrc": "",
+     "deezer": "",
+     "spotify": "https://open.spotify.com/search/Sai%20Abhyankkar%2C%20Nargis%20Teji%2C%20Asma%20Teji%20%26%20Vivek%20Radhimaa%20%28feat.%20Sai%20Smriti%29%20%5BFrom%20%22Think%20Indie%22%5D"
     },
     {
      "rank": 14,
@@ -2064,9 +2183,10 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f0/d3/90/f0d390bf-d444-902c-90c0-2d4c3c8aa391/1200220458684.jpg/200x200bb.jpg",
      "genre": "Tamil",
      "released": "2026-11-08",
-     "album": "FA FA FA (From \"O.M: Operation Mole\")",
-     "isrc": "IND292514769",
-     "deezer": "https://www.deezer.com/track/4400433381",
+     "album": "",
+     "n_countries": 1,
+     "isrc": "",
+     "deezer": "",
      "spotify": "https://open.spotify.com/search/Sai%20Abhyankkar%20%26%20Thamizh%20Aadhavan%20FA%20FA%20FA%20%28From%20%22O.M%3A%20Operation%20Mole%22%29"
     },
     {
@@ -2079,6 +2199,7 @@
      "genre": "Pop",
      "released": "2025-08-22",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20Ikky%20For%20A%20Reason"
@@ -2092,9 +2213,10 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/02/e7/77/02e77709-a5f6-5470-9e5b-70a0d6ff45ed/25UM1IM13936.rgb.jpg/200x200bb.jpg",
      "genre": "Pop",
      "released": "2025-08-20",
-     "album": "Arz Kiya Hai | Coke Studio Bharat",
-     "isrc": "INUM72500914",
-     "deezer": "https://www.deezer.com/track/3505907491",
+     "album": "",
+     "n_countries": 1,
+     "isrc": "",
+     "deezer": "",
      "spotify": "https://open.spotify.com/search/Anuv%20Jain%20Arz%20Kiya%20Hai%20%20Coke%20Studio%20Bharat"
     },
     {
@@ -2106,9 +2228,10 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ef/ae/bf/efaebf53-7d70-74af-86ef-6937ddee4c58/711641361428.jpg/200x200bb.jpg",
      "genre": "Music",
      "released": "2026-11-27",
-     "album": "Area 51",
-     "isrc": "QMFMG2667291",
-     "deezer": "https://www.deezer.com/track/4433238511",
+     "album": "",
+     "n_countries": 1,
+     "isrc": "",
+     "deezer": "",
      "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20Baba%20Marley"
     },
     {
@@ -2121,23 +2244,25 @@
      "genre": "Regional Indian",
      "released": "2026-11-11",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Bintu%20Pabra%20%26%20Manisha%20Sharma%20Kya%20Baat%20Hai%20%28feat.%20Pranjal%20Dahiya%29"
     },
     {
      "rank": 19,
-     "title": "One Name",
-     "artist": "Anirudh Ravichander & Super Subu",
-     "apple_id": "6817733637",
-     "apple_url": "https://music.apple.com/in/album/one-name/6817733404?i=6817733637",
-     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/47/61/88/476188e2-5cd5-2320-8f0b-f9cd978560fd/885288695823.jpg/200x200bb.jpg",
-     "genre": "Tamil",
-     "released": "2026-09-29",
-     "album": "Jailer 2 (Original Motion Picture Soundtrack)",
-     "isrc": "QMFME2664386",
-     "deezer": "https://www.deezer.com/track/4319474642",
-     "spotify": "https://open.spotify.com/search/Anirudh%20Ravichander%20%26%20Super%20Subu%20One%20Name"
+     "title": "I Really Do...",
+     "artist": "Karan Aujla & Ikky",
+     "apple_id": "1829591922",
+     "apple_url": "https://music.apple.com/in/album/i-really-do/1829591921?i=1829591922",
+     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/06/bd/e1/06bde161-335b-87fa-650a-f0d04bd9f55d/5021732889621.jpg/200x200bb.jpg",
+     "genre": "Pop",
+     "released": "2025-08-22",
+     "album": "",
+     "n_countries": 1,
+     "isrc": "",
+     "deezer": "",
+     "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20Ikky%20I%20Really%20Do..."
     },
     {
      "rank": 20,
@@ -2149,6 +2274,7 @@
      "genre": "Music",
      "released": "2023-08-17",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20Ikky%20Softly"
@@ -2156,11 +2282,12 @@
    ],
    "only_total": 50,
    "chart_total": 50,
+   "multi_country": 0,
    "only_label": "On the India chart, and on no other country's chart we read",
    "artists": [
     {
      "name": "Cheema Y & Gur Sidhu",
-     "songs": 7,
+     "songs": 8,
      "latest": null,
      "fans": null,
      "deezer": "",
@@ -2189,14 +2316,6 @@
      "fans": null,
      "deezer": "",
      "place": "Punjab"
-    },
-    {
-     "name": "Pritam & Mohit Chauhan",
-     "songs": 2,
-     "latest": null,
-     "fans": null,
-     "deezer": "",
-     "place": ""
     },
     {
      "name": "ARJN, KDS, FIFTY4 & Shreya Ghoshal",
@@ -2248,6 +2367,14 @@
     },
     {
      "name": "Banjaare & Roni",
+     "songs": 1,
+     "latest": null,
+     "fans": null,
+     "deezer": "",
+     "place": ""
+    },
+    {
+     "name": "Bintu Pabra & Manisha Sharma",
      "songs": 1,
      "latest": null,
      "fans": null,
@@ -2317,9 +2444,10 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/6d/78/f76d78c5-cc9c-f2d6-8603-ba690eaa5c7d/5064089826918_cover.jpg/200x200bb.jpg",
      "genre": "Hip-Hop/Rap",
      "released": "2026-09-25",
-     "album": "AUJLA SZN 1",
-     "isrc": "GXLEL2633343",
-     "deezer": "https://www.deezer.com/track/4300751422",
+     "album": "",
+     "n_countries": 1,
+     "isrc": "",
+     "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20MXRCI%20Ashke"
     },
     {
@@ -2332,6 +2460,7 @@
      "genre": "Music",
      "released": "2026-11-27",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20Luxury"
@@ -2345,9 +2474,10 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/6d/78/f76d78c5-cc9c-f2d6-8603-ba690eaa5c7d/5064089826918_cover.jpg/200x200bb.jpg",
      "genre": "Hip-Hop/Rap",
      "released": "2026-09-25",
-     "album": "AUJLA SZN 1",
-     "isrc": "GXLEL2633345",
-     "deezer": "https://www.deezer.com/track/4300751442",
+     "album": "",
+     "n_countries": 1,
+     "isrc": "",
+     "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20MXRCI%20Straight%20Up"
     },
     {
@@ -2360,6 +2490,7 @@
      "genre": "Bollywood",
      "released": "2025-12-05",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Shashwat%20Sachdev%2C%20Arijit%20Singh%2C%20Irshad%20Kamil%20%26%20Armaan%20Khan%20Gehra%20Hua"
@@ -2374,6 +2505,7 @@
      "genre": "Indian Pop",
      "released": "2022-11-24",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20On%20Top"
@@ -2388,6 +2520,7 @@
      "genre": "Bollywood",
      "released": "2026-11-03",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Sachin-Jigar%2C%20Arijit%20Singh%2C%20Ed%20Sheeran%2C%20Madhubanti%20Bagchi%20%26%20Kumaar%20Tu%20Mil%20Jaaye%20%28From%20%22KING%22%29"
@@ -2402,6 +2535,7 @@
      "genre": "Music",
      "released": "2024-06-26",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20Antidote"
@@ -2415,9 +2549,10 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8d/25/b0/8d25b043-c49f-d459-cda4-7d4a6bddff19/cover.jpg/200x200bb.jpg",
      "genre": "Tamil",
      "released": "2026-10-24",
-     "album": "Aeroplane (From \"Think Indie\")",
-     "isrc": "INT202607447",
-     "deezer": "https://www.deezer.com/track/4356614042",
+     "album": "",
+     "n_countries": 1,
+     "isrc": "",
+     "deezer": "",
      "spotify": "https://open.spotify.com/search/Paal%20Dabba%20Aeroplane%20%28From%20%22Think%20Indie%22%29"
     },
     {
@@ -2430,6 +2565,7 @@
      "genre": "Tamil",
      "released": "2026-10-19",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Sai%20Abhyankkar%2C%20Tippu%20%26%20Arun%20Srinivasan%20Veezha%20Veera%20%28From%20%22OM%20Chapter%201%3A%20Udhiram%20%20-%20The%20Blood%20Wood%22%29%20%5BTamil%5D"
@@ -2444,6 +2580,7 @@
      "genre": "Music",
      "released": "2026-11-27",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20Brownie"
@@ -2457,27 +2594,14 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a5/61/9c/a5619ce1-804e-f099-26d0-43df477ff378/823375513346_Cover.jpg/200x200bb.jpg",
      "genre": "Music",
      "released": "2026-10-16",
-     "album": "Dilfek",
-     "isrc": "USA2P2673547",
-     "deezer": "https://www.deezer.com/track/4329040102",
+     "album": "",
+     "n_countries": 1,
+     "isrc": "",
+     "deezer": "",
      "spotify": "https://open.spotify.com/search/Rito%20Riba%20%26%20Siddhant%20Kaushal%20Dilruba%20Dilnasheen"
     },
     {
      "rank": 12,
-     "title": "Radhimaa (feat. Sai Smriti) [From \"Think Indie\"]",
-     "artist": "Sai Abhyankkar, Nargis Teji, Asma Teji & Vivek",
-     "apple_id": "6804643315",
-     "apple_url": "https://music.apple.com/in/album/radhimaa-feat-sai-smriti-from-think-indie/6804643156?i=6804643315",
-     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a5/4b/00/a54b0013-fcd4-4178-8daf-12846b05061b/cover.jpg/200x200bb.jpg",
-     "genre": "Tamil",
-     "released": "2026-08-24",
-     "album": "",
-     "isrc": "",
-     "deezer": "",
-     "spotify": "https://open.spotify.com/search/Sai%20Abhyankkar%2C%20Nargis%20Teji%2C%20Asma%20Teji%20%26%20Vivek%20Radhimaa%20%28feat.%20Sai%20Smriti%29%20%5BFrom%20%22Think%20Indie%22%5D"
-    },
-    {
-     "rank": 13,
      "title": "Louie V (feat. Gurlez Akhtar)",
      "artist": "Cheema Y & Gur Sidhu",
      "apple_id": "6838299173",
@@ -2486,9 +2610,25 @@
      "genre": "Music",
      "released": "2026-11-27",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20Louie%20V%20%28feat.%20Gurlez%20Akhtar%29"
+    },
+    {
+     "rank": 13,
+     "title": "Radhimaa (feat. Sai Smriti) [From \"Think Indie\"]",
+     "artist": "Sai Abhyankkar, Nargis Teji, Asma Teji & Vivek",
+     "apple_id": "6804643315",
+     "apple_url": "https://music.apple.com/in/album/radhimaa-feat-sai-smriti-from-think-indie/6804643156?i=6804643315",
+     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a5/4b/00/a54b0013-fcd4-4178-8daf-12846b05061b/cover.jpg/200x200bb.jpg",
+     "genre": "Tamil",
+     "released": "2026-08-24",
+     "album": "",
+     "n_countries": 1,
+     "isrc": "",
+     "deezer": "",
+     "spotify": "https://open.spotify.com/search/Sai%20Abhyankkar%2C%20Nargis%20Teji%2C%20Asma%20Teji%20%26%20Vivek%20Radhimaa%20%28feat.%20Sai%20Smriti%29%20%5BFrom%20%22Think%20Indie%22%5D"
     },
     {
      "rank": 14,
@@ -2499,9 +2639,10 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f0/d3/90/f0d390bf-d444-902c-90c0-2d4c3c8aa391/1200220458684.jpg/200x200bb.jpg",
      "genre": "Tamil",
      "released": "2026-11-08",
-     "album": "FA FA FA (From \"O.M: Operation Mole\")",
-     "isrc": "IND292514769",
-     "deezer": "https://www.deezer.com/track/4400433381",
+     "album": "",
+     "n_countries": 1,
+     "isrc": "",
+     "deezer": "",
      "spotify": "https://open.spotify.com/search/Sai%20Abhyankkar%20%26%20Thamizh%20Aadhavan%20FA%20FA%20FA%20%28From%20%22O.M%3A%20Operation%20Mole%22%29"
     },
     {
@@ -2514,6 +2655,7 @@
      "genre": "Pop",
      "released": "2025-08-22",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20Ikky%20For%20A%20Reason"
@@ -2527,9 +2669,10 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/02/e7/77/02e77709-a5f6-5470-9e5b-70a0d6ff45ed/25UM1IM13936.rgb.jpg/200x200bb.jpg",
      "genre": "Pop",
      "released": "2025-08-20",
-     "album": "Arz Kiya Hai | Coke Studio Bharat",
-     "isrc": "INUM72500914",
-     "deezer": "https://www.deezer.com/track/3505907491",
+     "album": "",
+     "n_countries": 1,
+     "isrc": "",
+     "deezer": "",
      "spotify": "https://open.spotify.com/search/Anuv%20Jain%20Arz%20Kiya%20Hai%20%20Coke%20Studio%20Bharat"
     },
     {
@@ -2541,9 +2684,10 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ef/ae/bf/efaebf53-7d70-74af-86ef-6937ddee4c58/711641361428.jpg/200x200bb.jpg",
      "genre": "Music",
      "released": "2026-11-27",
-     "album": "Area 51",
-     "isrc": "QMFMG2667291",
-     "deezer": "https://www.deezer.com/track/4433238511",
+     "album": "",
+     "n_countries": 1,
+     "isrc": "",
+     "deezer": "",
      "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20Baba%20Marley"
     },
     {
@@ -2556,23 +2700,25 @@
      "genre": "Regional Indian",
      "released": "2026-11-11",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Bintu%20Pabra%20%26%20Manisha%20Sharma%20Kya%20Baat%20Hai%20%28feat.%20Pranjal%20Dahiya%29"
     },
     {
      "rank": 19,
-     "title": "One Name",
-     "artist": "Anirudh Ravichander & Super Subu",
-     "apple_id": "6817733637",
-     "apple_url": "https://music.apple.com/in/album/one-name/6817733404?i=6817733637",
-     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/47/61/88/476188e2-5cd5-2320-8f0b-f9cd978560fd/885288695823.jpg/200x200bb.jpg",
-     "genre": "Tamil",
-     "released": "2026-09-29",
-     "album": "Jailer 2 (Original Motion Picture Soundtrack)",
-     "isrc": "QMFME2664386",
-     "deezer": "https://www.deezer.com/track/4319474642",
-     "spotify": "https://open.spotify.com/search/Anirudh%20Ravichander%20%26%20Super%20Subu%20One%20Name"
+     "title": "I Really Do...",
+     "artist": "Karan Aujla & Ikky",
+     "apple_id": "1829591922",
+     "apple_url": "https://music.apple.com/in/album/i-really-do/1829591921?i=1829591922",
+     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/06/bd/e1/06bde161-335b-87fa-650a-f0d04bd9f55d/5021732889621.jpg/200x200bb.jpg",
+     "genre": "Pop",
+     "released": "2025-08-22",
+     "album": "",
+     "n_countries": 1,
+     "isrc": "",
+     "deezer": "",
+     "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20Ikky%20I%20Really%20Do..."
     },
     {
      "rank": 20,
@@ -2584,26 +2730,13 @@
      "genre": "Music",
      "released": "2023-08-17",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20Ikky%20Softly"
     },
     {
      "rank": 21,
-     "title": "I Really Do...",
-     "artist": "Karan Aujla & Ikky",
-     "apple_id": "1829591922",
-     "apple_url": "https://music.apple.com/in/album/i-really-do/1829591921?i=1829591922",
-     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/06/bd/e1/06bde161-335b-87fa-650a-f0d04bd9f55d/5021732889621.jpg/200x200bb.jpg",
-     "genre": "Pop",
-     "released": "2025-08-22",
-     "album": "",
-     "isrc": "",
-     "deezer": "",
-     "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20Ikky%20I%20Really%20Do..."
-    },
-    {
-     "rank": 22,
      "title": "Tum Se Tum Tak",
      "artist": "Niyam",
      "apple_id": "6816387183",
@@ -2612,9 +2745,25 @@
      "genre": "Music",
      "released": "2026-10-15",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Niyam%20Tum%20Se%20Tum%20Tak"
+    },
+    {
+     "rank": 22,
+     "title": "One Name",
+     "artist": "Anirudh Ravichander & Super Subu",
+     "apple_id": "6817733637",
+     "apple_url": "https://music.apple.com/in/album/one-name/6817733404?i=6817733637",
+     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/47/61/88/476188e2-5cd5-2320-8f0b-f9cd978560fd/885288695823.jpg/200x200bb.jpg",
+     "genre": "Tamil",
+     "released": "2026-09-29",
+     "album": "",
+     "n_countries": 1,
+     "isrc": "",
+     "deezer": "",
+     "spotify": "https://open.spotify.com/search/Anirudh%20Ravichander%20%26%20Super%20Subu%20One%20Name"
     },
     {
      "rank": 23,
@@ -2626,6 +2775,7 @@
      "genre": "Bollywood",
      "released": "2024-06-01",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Sachin-Jigar%2C%20Arijit%20Singh%20%26%20Amitabh%20Bhattacharya%20Tainu%20Khabar%20Nahi"
@@ -2640,26 +2790,13 @@
      "genre": "Pop",
      "released": "2024-05-17",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20MXRCI%20Winning%20Speech"
     },
     {
      "rank": 25,
-     "title": "Shree Hanuman Chalisa",
-     "artist": "Hariharan",
-     "apple_id": "1275543935",
-     "apple_url": "https://music.apple.com/in/album/shree-hanuman-chalisa/1275543934?i=1275543935",
-     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/c5/3a/8d/c53a8d9b-23d8-5cc1-ec14-6ed0ce7920a0/8902894137256_cover.jpg/200x200bb.jpg",
-     "genre": "Devotional & Spiritual",
-     "released": "1992-01-01",
-     "album": "",
-     "isrc": "",
-     "deezer": "",
-     "spotify": "https://open.spotify.com/search/Hariharan%20Shree%20Hanuman%20Chalisa"
-    },
-    {
-     "rank": 26,
      "title": "Jaiye Sajana",
      "artist": "Shashwat Sachdev, Jasmine Sandlas & Satinder Sartaaj",
      "apple_id": "1885907881",
@@ -2667,13 +2804,14 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/89/74/08/897408d1-39d9-5d32-06a8-256ea77e4158/8902894362900_cover.jpg/200x200bb.jpg",
      "genre": "Bollywood",
      "released": "2026-03-17",
-     "album": "Dhurandhar The Revenge",
-     "isrc": "INS182601343",
-     "deezer": "https://www.deezer.com/track/3908139981",
+     "album": "",
+     "n_countries": 1,
+     "isrc": "",
+     "deezer": "",
      "spotify": "https://open.spotify.com/search/Shashwat%20Sachdev%2C%20Jasmine%20Sandlas%20%26%20Satinder%20Sartaaj%20Jaiye%20Sajana"
     },
     {
-     "rank": 27,
+     "rank": 26,
      "title": "Low Fade",
      "artist": "Karan Aujla & MXRCI",
      "apple_id": "6782573111",
@@ -2682,12 +2820,13 @@
      "genre": "Music",
      "released": "2026-06-21",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20MXRCI%20Low%20Fade"
     },
     {
-     "rank": 28,
+     "rank": 27,
      "title": "At Peace",
      "artist": "Karan Aujla & Ikky",
      "apple_id": "1819981707",
@@ -2696,9 +2835,25 @@
      "genre": "Hip-Hop/Rap",
      "released": "2025-06-17",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20Ikky%20At%20Peace"
+    },
+    {
+     "rank": 28,
+     "title": "Ghost",
+     "artist": "Cheema Y & Gur Sidhu",
+     "apple_id": "6838299163",
+     "apple_url": "https://music.apple.com/in/album/ghost/6838298907?i=6838299163",
+     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ef/ae/bf/efaebf53-7d70-74af-86ef-6937ddee4c58/711641361428.jpg/200x200bb.jpg",
+     "genre": "Music",
+     "released": "2026-11-27",
+     "album": "",
+     "n_countries": 1,
+     "isrc": "",
+     "deezer": "",
+     "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20Ghost"
     },
     {
      "rank": 29,
@@ -2710,6 +2865,7 @@
      "genre": "Indian Pop",
      "released": "2025-12-03",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Navjot%20Ahuja%20Khat"
@@ -2724,6 +2880,7 @@
      "genre": "Bollywood",
      "released": "2022-11-05",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Arijit%20Singh%2C%20Sachin-Jigar%20%26%20Amitabh%20Bhattacharya%20Apna%20Bana%20Le%20%28From%20%22Bhediya%22%29"
@@ -2738,23 +2895,25 @@
      "genre": "Bollywood",
      "released": "2019-05-31",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Arijit%20Singh%20Tujhe%20Kitna%20Chahne%20Lage"
     },
     {
      "rank": 32,
-     "title": "Ghost",
-     "artist": "Cheema Y & Gur Sidhu",
-     "apple_id": "6838299163",
-     "apple_url": "https://music.apple.com/in/album/ghost/6838298907?i=6838299163",
-     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ef/ae/bf/efaebf53-7d70-74af-86ef-6937ddee4c58/711641361428.jpg/200x200bb.jpg",
+     "title": "Wavy",
+     "artist": "Karan Aujla & Jay Trak",
+     "apple_id": "1779786209",
+     "apple_url": "https://music.apple.com/in/album/wavy/1779786205?i=1779786209",
+     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cd/df/5a/cddf5a8c-464e-3958-cf4a-7fac9e490aa5/5063616597178_cover.jpg/200x200bb.jpg",
      "genre": "Music",
-     "released": "2026-11-27",
+     "released": "2024-11-15",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
-     "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20Ghost"
+     "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20Jay%20Trak%20Wavy"
     },
     {
      "rank": 33,
@@ -2766,6 +2925,7 @@
      "genre": "Indian Pop",
      "released": "2026-07-09",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Banjaare%20%26%20Roni%20Barsaat"
@@ -2780,6 +2940,7 @@
      "genre": "Bollywood",
      "released": "2008-07-05",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Vishal%20%26%20Shekhar%2C%20KK%20%26%20Shilpa%20Rao%20Khuda%20Jaane"
@@ -2793,27 +2954,14 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5f/f8/a5/5ff8a59a-5b12-b177-9fe0-295345e93765/26UMGIM78044.rgb.jpg/200x200bb.jpg",
      "genre": "Pop",
      "released": "2026-07-01",
-     "album": "KALYANI (Remix)",
-     "isrc": "INUM72600833",
-     "deezer": "https://www.deezer.com/track/4099201901",
+     "album": "",
+     "n_countries": 1,
+     "isrc": "",
+     "deezer": "",
      "spotify": "https://open.spotify.com/search/ARJN%2C%20KDS%2C%20FIFTY4%20%26%20Shreya%20Ghoshal%20KALYANI%20%28Remix%29"
     },
     {
      "rank": 36,
-     "title": "Wavy",
-     "artist": "Karan Aujla & Jay Trak",
-     "apple_id": "1779786209",
-     "apple_url": "https://music.apple.com/in/album/wavy/1779786205?i=1779786209",
-     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cd/df/5a/cddf5a8c-464e-3958-cf4a-7fac9e490aa5/5063616597178_cover.jpg/200x200bb.jpg",
-     "genre": "Music",
-     "released": "2024-11-15",
-     "album": "",
-     "isrc": "",
-     "deezer": "",
-     "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20Jay%20Trak%20Wavy"
-    },
-    {
-     "rank": 37,
      "title": "Dooriyan",
      "artist": "Pritam & Mohit Chauhan",
      "apple_id": "1842069636",
@@ -2822,12 +2970,43 @@
      "genre": "Bollywood",
      "released": "2009-07-31",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Pritam%20%26%20Mohit%20Chauhan%20Dooriyan"
     },
     {
+     "rank": 37,
+     "title": "Shree Hanuman Chalisa",
+     "artist": "Hariharan",
+     "apple_id": "1275543935",
+     "apple_url": "https://music.apple.com/in/album/shree-hanuman-chalisa/1275543934?i=1275543935",
+     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/c5/3a/8d/c53a8d9b-23d8-5cc1-ec14-6ed0ce7920a0/8902894137256_cover.jpg/200x200bb.jpg",
+     "genre": "Devotional & Spiritual",
+     "released": "1992-01-01",
+     "album": "",
+     "n_countries": 1,
+     "isrc": "",
+     "deezer": "",
+     "spotify": "https://open.spotify.com/search/Hariharan%20Shree%20Hanuman%20Chalisa"
+    },
+    {
      "rank": 38,
+     "title": "Lover",
+     "artist": "Diljit Dosanjh",
+     "apple_id": "1581006912",
+     "apple_url": "https://music.apple.com/in/album/lover/1581006360?i=1581006912",
+     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/8a/89/e4/8a89e445-d2c6-f8ac-a828-27818b0c1afe/859749638209_cover.jpg/200x200bb.jpg",
+     "genre": "Indian Pop",
+     "released": "2021-08-21",
+     "album": "",
+     "n_countries": 1,
+     "isrc": "",
+     "deezer": "",
+     "spotify": "https://open.spotify.com/search/Diljit%20Dosanjh%20Lover"
+    },
+    {
+     "rank": 39,
      "title": "Darkhaast (feat. Arijit Singh, Sunidhi Chauhan)",
      "artist": "Mithoon",
      "apple_id": "1167416565",
@@ -2836,37 +3015,25 @@
      "genre": "Bollywood",
      "released": "2016-09-13",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Mithoon%20Darkhaast%20%28feat.%20Arijit%20Singh%2C%20Sunidhi%20Chauhan%29"
     },
     {
-     "rank": 39,
-     "title": "Hawayein",
-     "artist": "Pritam & Arijit Singh",
-     "apple_id": "1267390213",
-     "apple_url": "https://music.apple.com/in/album/hawayein/1267389757?i=1267390213",
-     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/41/aa/e3/41aae321-0a81-2762-e0eb-c60844109fe7/886446683584.jpg/200x200bb.jpg",
-     "genre": "Bollywood",
-     "released": "2017-07-26",
+     "rank": 40,
+     "title": "G-Star",
+     "artist": "Cheema Y & Gur Sidhu",
+     "apple_id": "6838299185",
+     "apple_url": "https://music.apple.com/in/album/g-star/6838298907?i=6838299185",
+     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ef/ae/bf/efaebf53-7d70-74af-86ef-6937ddee4c58/711641361428.jpg/200x200bb.jpg",
+     "genre": "Music",
+     "released": "2026-11-27",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
-     "spotify": "https://open.spotify.com/search/Pritam%20%26%20Arijit%20Singh%20Hawayein"
-    },
-    {
-     "rank": 40,
-     "title": "Pavazha Malli (From \"Think Indie\")",
-     "artist": "Sai Abhyankkar, Shruti Haasan & Vivek",
-     "apple_id": "1881837853",
-     "apple_url": "https://music.apple.com/in/album/pavazha-malli-from-think-indie/1881837850?i=1881837853",
-     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/41/c3/e8/41c3e832-58d1-9b4f-5465-c4294a519e4f/cover.jpg/200x200bb.jpg",
-     "genre": "Tamil",
-     "released": "2026-03-05",
-     "album": "Pavazha Malli (From \"Think Indie\")",
-     "isrc": "INT202606774",
-     "deezer": "https://www.deezer.com/track/3877841361",
-     "spotify": "https://open.spotify.com/search/Sai%20Abhyankkar%2C%20Shruti%20Haasan%20%26%20Vivek%20Pavazha%20Malli%20%28From%20%22Think%20Indie%22%29"
+     "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20G-Star"
     },
     {
      "rank": 41,
@@ -2878,26 +3045,13 @@
      "genre": "Music",
      "released": "2026-08-20",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Jxggi%2C%20Dishant%20%26%20Sickboi%20IYKYK"
     },
     {
      "rank": 42,
-     "title": "Alaakaa Loova (From \"OM Chapter 1: Udhiram  - The Blood Wood\") [Tamil]",
-     "artist": "Sai Abhyankkar & Rokesh",
-     "apple_id": "6795543551",
-     "apple_url": "https://music.apple.com/in/album/alaakaa-loova-from-om-chapter-1-udhiram-the-blood-wood-tamil/6795543541?i=6795543551",
-     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3d/08/1d/3d081d2f-e61a-49a6-3677-40f508f5856a/1200214714024.jpg/200x200bb.jpg",
-     "genre": "Tamil",
-     "released": "2026-07-28",
-     "album": "",
-     "isrc": "",
-     "deezer": "",
-     "spotify": "https://open.spotify.com/search/Sai%20Abhyankkar%20%26%20Rokesh%20Alaakaa%20Loova%20%28From%20%22OM%20Chapter%201%3A%20Udhiram%20%20-%20The%20Blood%20Wood%22%29%20%5BTamil%5D"
-    },
-    {
-     "rank": 43,
      "title": "Bairan",
      "artist": "Banjaare",
      "apple_id": "1879493592",
@@ -2906,9 +3060,25 @@
      "genre": "Indian Pop",
      "released": "2026-01-23",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Banjaare%20Bairan"
+    },
+    {
+     "rank": 43,
+     "title": "Hawayein",
+     "artist": "Pritam & Arijit Singh",
+     "apple_id": "1267390213",
+     "apple_url": "https://music.apple.com/in/album/hawayein/1267389757?i=1267390213",
+     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/41/aa/e3/41aae321-0a81-2762-e0eb-c60844109fe7/886446683584.jpg/200x200bb.jpg",
+     "genre": "Bollywood",
+     "released": "2017-07-26",
+     "album": "",
+     "n_countries": 1,
+     "isrc": "",
+     "deezer": "",
+     "spotify": "https://open.spotify.com/search/Pritam%20%26%20Arijit%20Singh%20Hawayein"
     },
     {
      "rank": 44,
@@ -2920,23 +3090,25 @@
      "genre": "Bollywood",
      "released": "2025-12-05",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Shashwat%20Sachdev%2C%20Afsana%20Khan%2C%20Irshad%20Kamil%20%26%20Reble%20Naal%20Nachna"
     },
     {
      "rank": 45,
-     "title": "G-Star",
-     "artist": "Cheema Y & Gur Sidhu",
-     "apple_id": "6838299185",
-     "apple_url": "https://music.apple.com/in/album/g-star/6838298907?i=6838299185",
-     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ef/ae/bf/efaebf53-7d70-74af-86ef-6937ddee4c58/711641361428.jpg/200x200bb.jpg",
-     "genre": "Music",
-     "released": "2026-11-27",
+     "title": "Pavazha Malli (From \"Think Indie\")",
+     "artist": "Sai Abhyankkar, Shruti Haasan & Vivek",
+     "apple_id": "1881837853",
+     "apple_url": "https://music.apple.com/in/album/pavazha-malli-from-think-indie/1881837850?i=1881837853",
+     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/41/c3/e8/41c3e832-58d1-9b4f-5465-c4294a519e4f/cover.jpg/200x200bb.jpg",
+     "genre": "Tamil",
+     "released": "2026-03-05",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
-     "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20G-Star"
+     "spotify": "https://open.spotify.com/search/Sai%20Abhyankkar%2C%20Shruti%20Haasan%20%26%20Vivek%20Pavazha%20Malli%20%28From%20%22Think%20Indie%22%29"
     },
     {
      "rank": 46,
@@ -2948,26 +3120,13 @@
      "genre": "Indian Pop",
      "released": "2025-09-19",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Navaan%20Sandhu%20Deewane%20%28feat.%20BIR%29"
     },
     {
      "rank": 47,
-     "title": "Jaan Se Guzarte Hain",
-     "artist": "Shashwat Sachdev & Khan Saab",
-     "apple_id": "1885907879",
-     "apple_url": "https://music.apple.com/in/album/jaan-se-guzarte-hain/1885907871?i=1885907879",
-     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/89/74/08/897408d1-39d9-5d32-06a8-256ea77e4158/8902894362900_cover.jpg/200x200bb.jpg",
-     "genre": "Bollywood",
-     "released": "2026-03-17",
-     "album": "",
-     "isrc": "",
-     "deezer": "",
-     "spotify": "https://open.spotify.com/search/Shashwat%20Sachdev%20%26%20Khan%20Saab%20Jaan%20Se%20Guzarte%20Hain"
-    },
-    {
-     "rank": 48,
      "title": "Jackpot",
      "artist": "Cheema Y & Gur Sidhu",
      "apple_id": "6769094197",
@@ -2976,37 +3135,55 @@
      "genre": "Hip-Hop/Rap",
      "released": "2026-05-21",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20Jackpot"
     },
     {
-     "rank": 49,
-     "title": "Bindaas",
-     "artist": "Deepthi Suresh, Anirudh Ravichander & Super Subu",
-     "apple_id": "6817733628",
-     "apple_url": "https://music.apple.com/in/album/bindaas/6817733404?i=6817733628",
-     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/47/61/88/476188e2-5cd5-2320-8f0b-f9cd978560fd/885288695823.jpg/200x200bb.jpg",
+     "rank": 48,
+     "title": "Alaakaa Loova (From \"OM Chapter 1: Udhiram  - The Blood Wood\") [Tamil]",
+     "artist": "Sai Abhyankkar & Rokesh",
+     "apple_id": "6795543551",
+     "apple_url": "https://music.apple.com/in/album/alaakaa-loova-from-om-chapter-1-udhiram-the-blood-wood-tamil/6795543541?i=6795543551",
+     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3d/08/1d/3d081d2f-e61a-49a6-3677-40f508f5856a/1200214714024.jpg/200x200bb.jpg",
      "genre": "Tamil",
-     "released": "2026-09-30",
-     "album": "Jailer 2 (Original Motion Picture Soundtrack)",
-     "isrc": "QMFME2668992",
-     "deezer": "https://www.deezer.com/track/4319474532",
-     "spotify": "https://open.spotify.com/search/Deepthi%20Suresh%2C%20Anirudh%20Ravichander%20%26%20Super%20Subu%20Bindaas"
+     "released": "2026-07-28",
+     "album": "",
+     "n_countries": 1,
+     "isrc": "",
+     "deezer": "",
+     "spotify": "https://open.spotify.com/search/Sai%20Abhyankkar%20%26%20Rokesh%20Alaakaa%20Loova%20%28From%20%22OM%20Chapter%201%3A%20Udhiram%20%20-%20The%20Blood%20Wood%22%29%20%5BTamil%5D"
+    },
+    {
+     "rank": 49,
+     "title": "Jaan Se Guzarte Hain",
+     "artist": "Shashwat Sachdev & Khan Saab",
+     "apple_id": "1885907879",
+     "apple_url": "https://music.apple.com/in/album/jaan-se-guzarte-hain/1885907871?i=1885907879",
+     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/89/74/08/897408d1-39d9-5d32-06a8-256ea77e4158/8902894362900_cover.jpg/200x200bb.jpg",
+     "genre": "Bollywood",
+     "released": "2026-03-17",
+     "album": "",
+     "n_countries": 1,
+     "isrc": "",
+     "deezer": "",
+     "spotify": "https://open.spotify.com/search/Shashwat%20Sachdev%20%26%20Khan%20Saab%20Jaan%20Se%20Guzarte%20Hain"
     },
     {
      "rank": 50,
-     "title": "Tum Se Hi",
-     "artist": "Pritam & Mohit Chauhan",
-     "apple_id": "1134725347",
-     "apple_url": "https://music.apple.com/in/album/tum-se-hi/1134725343?i=1134725347",
-     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/3d/c7/43/3dc74387-e7f4-2342-397c-4cf2037c69a5/8902894623223_cover.jpg/200x200bb.jpg",
-     "genre": "Bollywood",
-     "released": "2007-09-18",
+     "title": "LOA",
+     "artist": "Cheema Y & Gur Sidhu",
+     "apple_id": "6838299283",
+     "apple_url": "https://music.apple.com/in/album/loa/6838298907?i=6838299283",
+     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ef/ae/bf/efaebf53-7d70-74af-86ef-6937ddee4c58/711641361428.jpg/200x200bb.jpg",
+     "genre": "Music",
+     "released": "2026-11-27",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
-     "spotify": "https://open.spotify.com/search/Pritam%20%26%20Mohit%20Chauhan%20Tum%20Se%20Hi"
+     "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20LOA"
     }
    ],
    "only": [
@@ -3019,9 +3196,10 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/6d/78/f76d78c5-cc9c-f2d6-8603-ba690eaa5c7d/5064089826918_cover.jpg/200x200bb.jpg",
      "genre": "Hip-Hop/Rap",
      "released": "2026-09-25",
-     "album": "AUJLA SZN 1",
-     "isrc": "GXLEL2633343",
-     "deezer": "https://www.deezer.com/track/4300751422",
+     "album": "",
+     "n_countries": 1,
+     "isrc": "",
+     "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20MXRCI%20Ashke"
     },
     {
@@ -3034,6 +3212,7 @@
      "genre": "Music",
      "released": "2026-11-27",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20Luxury"
@@ -3047,9 +3226,10 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/6d/78/f76d78c5-cc9c-f2d6-8603-ba690eaa5c7d/5064089826918_cover.jpg/200x200bb.jpg",
      "genre": "Hip-Hop/Rap",
      "released": "2026-09-25",
-     "album": "AUJLA SZN 1",
-     "isrc": "GXLEL2633345",
-     "deezer": "https://www.deezer.com/track/4300751442",
+     "album": "",
+     "n_countries": 1,
+     "isrc": "",
+     "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20MXRCI%20Straight%20Up"
     },
     {
@@ -3062,6 +3242,7 @@
      "genre": "Bollywood",
      "released": "2025-12-05",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Shashwat%20Sachdev%2C%20Arijit%20Singh%2C%20Irshad%20Kamil%20%26%20Armaan%20Khan%20Gehra%20Hua"
@@ -3076,6 +3257,7 @@
      "genre": "Indian Pop",
      "released": "2022-11-24",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20On%20Top"
@@ -3090,6 +3272,7 @@
      "genre": "Bollywood",
      "released": "2026-11-03",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Sachin-Jigar%2C%20Arijit%20Singh%2C%20Ed%20Sheeran%2C%20Madhubanti%20Bagchi%20%26%20Kumaar%20Tu%20Mil%20Jaaye%20%28From%20%22KING%22%29"
@@ -3104,6 +3287,7 @@
      "genre": "Music",
      "released": "2024-06-26",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20Antidote"
@@ -3117,9 +3301,10 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8d/25/b0/8d25b043-c49f-d459-cda4-7d4a6bddff19/cover.jpg/200x200bb.jpg",
      "genre": "Tamil",
      "released": "2026-10-24",
-     "album": "Aeroplane (From \"Think Indie\")",
-     "isrc": "INT202607447",
-     "deezer": "https://www.deezer.com/track/4356614042",
+     "album": "",
+     "n_countries": 1,
+     "isrc": "",
+     "deezer": "",
      "spotify": "https://open.spotify.com/search/Paal%20Dabba%20Aeroplane%20%28From%20%22Think%20Indie%22%29"
     },
     {
@@ -3132,6 +3317,7 @@
      "genre": "Tamil",
      "released": "2026-10-19",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Sai%20Abhyankkar%2C%20Tippu%20%26%20Arun%20Srinivasan%20Veezha%20Veera%20%28From%20%22OM%20Chapter%201%3A%20Udhiram%20%20-%20The%20Blood%20Wood%22%29%20%5BTamil%5D"
@@ -3146,6 +3332,7 @@
      "genre": "Music",
      "released": "2026-11-27",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20Brownie"
@@ -3153,12 +3340,14 @@
    ],
    "only_total": 50,
    "chart_total": 50,
-   "only_label": "On the India chart, and on no other country's chart we read (no city-level chart exists, so this is the India-level version of the same idea)",
+   "multi_country": 0,
+   "only_label": "On the India chart, and on no other country's chart we read",
    "artists": [
     {
      "id": "005b1c3f-6606-4aa6-aca9-fee2dbaf62eb",
      "name": "Ritviz",
      "type": "Person",
+     "dis": "",
      "fans": 3198,
      "albums": 18,
      "deezer": "https://www.deezer.com/artist/5511765",
@@ -3172,6 +3361,7 @@
      "id": "76bd48e2-e0d9-46e8-a702-ff411b4efea7",
      "name": "MC STAN",
      "type": "Person",
+     "dis": "",
      "fans": 839,
      "albums": 34,
      "deezer": "https://www.deezer.com/artist/57267132",
@@ -3185,6 +3375,7 @@
      "id": "26368771-1c00-476e-867d-da7dad8d6a48",
      "name": "Daso",
      "type": "Person",
+     "dis": "",
      "fans": 4002,
      "albums": 42,
      "deezer": "https://www.deezer.com/artist/63775",
@@ -3198,6 +3389,7 @@
      "id": "422f39aa-498d-4daf-85b6-22f642282954",
      "name": "Agnee",
      "type": "Group",
+     "dis": "",
      "fans": 1979,
      "albums": 17,
      "deezer": "https://www.deezer.com/artist/70023",
@@ -3211,25 +3403,13 @@
      "id": "75f331df-f740-4997-9913-71c6be48594a",
      "name": "Bhimsen Joshi",
      "type": "Person",
+     "dis": "",
      "fans": 656,
      "albums": 27,
      "deezer": "https://www.deezer.com/artist/93529",
      "latest": {
       "title": "Bhajan",
       "date": "2011-05-20",
-      "type": "Album"
-     }
-    },
-    {
-     "id": "1a54b906-00d8-48ba-aecc-8d210fc437a6",
-     "name": "Osho",
-     "type": "Person",
-     "fans": 1537,
-     "albums": 167,
-     "deezer": "https://www.deezer.com/artist/464305",
-     "latest": {
-      "title": "Osho Evening Meeting Meditation",
-      "date": "2008",
       "type": "Album"
      }
     }
@@ -3296,9 +3476,10 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/6d/78/f76d78c5-cc9c-f2d6-8603-ba690eaa5c7d/5064089826918_cover.jpg/200x200bb.jpg",
      "genre": "Hip-Hop/Rap",
      "released": "2026-09-25",
-     "album": "AUJLA SZN 1",
-     "isrc": "GXLEL2633343",
-     "deezer": "https://www.deezer.com/track/4300751422",
+     "album": "",
+     "n_countries": 1,
+     "isrc": "",
+     "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20MXRCI%20Ashke"
     },
     {
@@ -3311,6 +3492,7 @@
      "genre": "Music",
      "released": "2026-11-27",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20Luxury"
@@ -3324,9 +3506,10 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/6d/78/f76d78c5-cc9c-f2d6-8603-ba690eaa5c7d/5064089826918_cover.jpg/200x200bb.jpg",
      "genre": "Hip-Hop/Rap",
      "released": "2026-09-25",
-     "album": "AUJLA SZN 1",
-     "isrc": "GXLEL2633345",
-     "deezer": "https://www.deezer.com/track/4300751442",
+     "album": "",
+     "n_countries": 1,
+     "isrc": "",
+     "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20MXRCI%20Straight%20Up"
     },
     {
@@ -3339,6 +3522,7 @@
      "genre": "Bollywood",
      "released": "2025-12-05",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Shashwat%20Sachdev%2C%20Arijit%20Singh%2C%20Irshad%20Kamil%20%26%20Armaan%20Khan%20Gehra%20Hua"
@@ -3353,6 +3537,7 @@
      "genre": "Indian Pop",
      "released": "2022-11-24",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20On%20Top"
@@ -3367,6 +3552,7 @@
      "genre": "Bollywood",
      "released": "2026-11-03",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Sachin-Jigar%2C%20Arijit%20Singh%2C%20Ed%20Sheeran%2C%20Madhubanti%20Bagchi%20%26%20Kumaar%20Tu%20Mil%20Jaaye%20%28From%20%22KING%22%29"
@@ -3381,6 +3567,7 @@
      "genre": "Music",
      "released": "2024-06-26",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20Antidote"
@@ -3394,9 +3581,10 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8d/25/b0/8d25b043-c49f-d459-cda4-7d4a6bddff19/cover.jpg/200x200bb.jpg",
      "genre": "Tamil",
      "released": "2026-10-24",
-     "album": "Aeroplane (From \"Think Indie\")",
-     "isrc": "INT202607447",
-     "deezer": "https://www.deezer.com/track/4356614042",
+     "album": "",
+     "n_countries": 1,
+     "isrc": "",
+     "deezer": "",
      "spotify": "https://open.spotify.com/search/Paal%20Dabba%20Aeroplane%20%28From%20%22Think%20Indie%22%29"
     },
     {
@@ -3409,6 +3597,7 @@
      "genre": "Tamil",
      "released": "2026-10-19",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Sai%20Abhyankkar%2C%20Tippu%20%26%20Arun%20Srinivasan%20Veezha%20Veera%20%28From%20%22OM%20Chapter%201%3A%20Udhiram%20%20-%20The%20Blood%20Wood%22%29%20%5BTamil%5D"
@@ -3423,6 +3612,7 @@
      "genre": "Music",
      "released": "2026-11-27",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20Brownie"
@@ -3436,27 +3626,14 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a5/61/9c/a5619ce1-804e-f099-26d0-43df477ff378/823375513346_Cover.jpg/200x200bb.jpg",
      "genre": "Music",
      "released": "2026-10-16",
-     "album": "Dilfek",
-     "isrc": "USA2P2673547",
-     "deezer": "https://www.deezer.com/track/4329040102",
+     "album": "",
+     "n_countries": 1,
+     "isrc": "",
+     "deezer": "",
      "spotify": "https://open.spotify.com/search/Rito%20Riba%20%26%20Siddhant%20Kaushal%20Dilruba%20Dilnasheen"
     },
     {
      "rank": 12,
-     "title": "Radhimaa (feat. Sai Smriti) [From \"Think Indie\"]",
-     "artist": "Sai Abhyankkar, Nargis Teji, Asma Teji & Vivek",
-     "apple_id": "6804643315",
-     "apple_url": "https://music.apple.com/in/album/radhimaa-feat-sai-smriti-from-think-indie/6804643156?i=6804643315",
-     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a5/4b/00/a54b0013-fcd4-4178-8daf-12846b05061b/cover.jpg/200x200bb.jpg",
-     "genre": "Tamil",
-     "released": "2026-08-24",
-     "album": "",
-     "isrc": "",
-     "deezer": "",
-     "spotify": "https://open.spotify.com/search/Sai%20Abhyankkar%2C%20Nargis%20Teji%2C%20Asma%20Teji%20%26%20Vivek%20Radhimaa%20%28feat.%20Sai%20Smriti%29%20%5BFrom%20%22Think%20Indie%22%5D"
-    },
-    {
-     "rank": 13,
      "title": "Louie V (feat. Gurlez Akhtar)",
      "artist": "Cheema Y & Gur Sidhu",
      "apple_id": "6838299173",
@@ -3465,9 +3642,25 @@
      "genre": "Music",
      "released": "2026-11-27",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20Louie%20V%20%28feat.%20Gurlez%20Akhtar%29"
+    },
+    {
+     "rank": 13,
+     "title": "Radhimaa (feat. Sai Smriti) [From \"Think Indie\"]",
+     "artist": "Sai Abhyankkar, Nargis Teji, Asma Teji & Vivek",
+     "apple_id": "6804643315",
+     "apple_url": "https://music.apple.com/in/album/radhimaa-feat-sai-smriti-from-think-indie/6804643156?i=6804643315",
+     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a5/4b/00/a54b0013-fcd4-4178-8daf-12846b05061b/cover.jpg/200x200bb.jpg",
+     "genre": "Tamil",
+     "released": "2026-08-24",
+     "album": "",
+     "n_countries": 1,
+     "isrc": "",
+     "deezer": "",
+     "spotify": "https://open.spotify.com/search/Sai%20Abhyankkar%2C%20Nargis%20Teji%2C%20Asma%20Teji%20%26%20Vivek%20Radhimaa%20%28feat.%20Sai%20Smriti%29%20%5BFrom%20%22Think%20Indie%22%5D"
     },
     {
      "rank": 14,
@@ -3478,9 +3671,10 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f0/d3/90/f0d390bf-d444-902c-90c0-2d4c3c8aa391/1200220458684.jpg/200x200bb.jpg",
      "genre": "Tamil",
      "released": "2026-11-08",
-     "album": "FA FA FA (From \"O.M: Operation Mole\")",
-     "isrc": "IND292514769",
-     "deezer": "https://www.deezer.com/track/4400433381",
+     "album": "",
+     "n_countries": 1,
+     "isrc": "",
+     "deezer": "",
      "spotify": "https://open.spotify.com/search/Sai%20Abhyankkar%20%26%20Thamizh%20Aadhavan%20FA%20FA%20FA%20%28From%20%22O.M%3A%20Operation%20Mole%22%29"
     },
     {
@@ -3493,6 +3687,7 @@
      "genre": "Pop",
      "released": "2025-08-22",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20Ikky%20For%20A%20Reason"
@@ -3506,9 +3701,10 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/02/e7/77/02e77709-a5f6-5470-9e5b-70a0d6ff45ed/25UM1IM13936.rgb.jpg/200x200bb.jpg",
      "genre": "Pop",
      "released": "2025-08-20",
-     "album": "Arz Kiya Hai | Coke Studio Bharat",
-     "isrc": "INUM72500914",
-     "deezer": "https://www.deezer.com/track/3505907491",
+     "album": "",
+     "n_countries": 1,
+     "isrc": "",
+     "deezer": "",
      "spotify": "https://open.spotify.com/search/Anuv%20Jain%20Arz%20Kiya%20Hai%20%20Coke%20Studio%20Bharat"
     },
     {
@@ -3520,9 +3716,10 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ef/ae/bf/efaebf53-7d70-74af-86ef-6937ddee4c58/711641361428.jpg/200x200bb.jpg",
      "genre": "Music",
      "released": "2026-11-27",
-     "album": "Area 51",
-     "isrc": "QMFMG2667291",
-     "deezer": "https://www.deezer.com/track/4433238511",
+     "album": "",
+     "n_countries": 1,
+     "isrc": "",
+     "deezer": "",
      "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20Baba%20Marley"
     },
     {
@@ -3535,23 +3732,25 @@
      "genre": "Regional Indian",
      "released": "2026-11-11",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Bintu%20Pabra%20%26%20Manisha%20Sharma%20Kya%20Baat%20Hai%20%28feat.%20Pranjal%20Dahiya%29"
     },
     {
      "rank": 19,
-     "title": "One Name",
-     "artist": "Anirudh Ravichander & Super Subu",
-     "apple_id": "6817733637",
-     "apple_url": "https://music.apple.com/in/album/one-name/6817733404?i=6817733637",
-     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/47/61/88/476188e2-5cd5-2320-8f0b-f9cd978560fd/885288695823.jpg/200x200bb.jpg",
-     "genre": "Tamil",
-     "released": "2026-09-29",
-     "album": "Jailer 2 (Original Motion Picture Soundtrack)",
-     "isrc": "QMFME2664386",
-     "deezer": "https://www.deezer.com/track/4319474642",
-     "spotify": "https://open.spotify.com/search/Anirudh%20Ravichander%20%26%20Super%20Subu%20One%20Name"
+     "title": "I Really Do...",
+     "artist": "Karan Aujla & Ikky",
+     "apple_id": "1829591922",
+     "apple_url": "https://music.apple.com/in/album/i-really-do/1829591921?i=1829591922",
+     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/06/bd/e1/06bde161-335b-87fa-650a-f0d04bd9f55d/5021732889621.jpg/200x200bb.jpg",
+     "genre": "Pop",
+     "released": "2025-08-22",
+     "album": "",
+     "n_countries": 1,
+     "isrc": "",
+     "deezer": "",
+     "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20Ikky%20I%20Really%20Do..."
     },
     {
      "rank": 20,
@@ -3563,26 +3762,13 @@
      "genre": "Music",
      "released": "2023-08-17",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20Ikky%20Softly"
     },
     {
      "rank": 21,
-     "title": "I Really Do...",
-     "artist": "Karan Aujla & Ikky",
-     "apple_id": "1829591922",
-     "apple_url": "https://music.apple.com/in/album/i-really-do/1829591921?i=1829591922",
-     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/06/bd/e1/06bde161-335b-87fa-650a-f0d04bd9f55d/5021732889621.jpg/200x200bb.jpg",
-     "genre": "Pop",
-     "released": "2025-08-22",
-     "album": "",
-     "isrc": "",
-     "deezer": "",
-     "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20Ikky%20I%20Really%20Do..."
-    },
-    {
-     "rank": 22,
      "title": "Tum Se Tum Tak",
      "artist": "Niyam",
      "apple_id": "6816387183",
@@ -3591,9 +3777,25 @@
      "genre": "Music",
      "released": "2026-10-15",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Niyam%20Tum%20Se%20Tum%20Tak"
+    },
+    {
+     "rank": 22,
+     "title": "One Name",
+     "artist": "Anirudh Ravichander & Super Subu",
+     "apple_id": "6817733637",
+     "apple_url": "https://music.apple.com/in/album/one-name/6817733404?i=6817733637",
+     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/47/61/88/476188e2-5cd5-2320-8f0b-f9cd978560fd/885288695823.jpg/200x200bb.jpg",
+     "genre": "Tamil",
+     "released": "2026-09-29",
+     "album": "",
+     "n_countries": 1,
+     "isrc": "",
+     "deezer": "",
+     "spotify": "https://open.spotify.com/search/Anirudh%20Ravichander%20%26%20Super%20Subu%20One%20Name"
     },
     {
      "rank": 23,
@@ -3605,6 +3807,7 @@
      "genre": "Bollywood",
      "released": "2024-06-01",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Sachin-Jigar%2C%20Arijit%20Singh%20%26%20Amitabh%20Bhattacharya%20Tainu%20Khabar%20Nahi"
@@ -3619,26 +3822,13 @@
      "genre": "Pop",
      "released": "2024-05-17",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20MXRCI%20Winning%20Speech"
     },
     {
      "rank": 25,
-     "title": "Shree Hanuman Chalisa",
-     "artist": "Hariharan",
-     "apple_id": "1275543935",
-     "apple_url": "https://music.apple.com/in/album/shree-hanuman-chalisa/1275543934?i=1275543935",
-     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/c5/3a/8d/c53a8d9b-23d8-5cc1-ec14-6ed0ce7920a0/8902894137256_cover.jpg/200x200bb.jpg",
-     "genre": "Devotional & Spiritual",
-     "released": "1992-01-01",
-     "album": "",
-     "isrc": "",
-     "deezer": "",
-     "spotify": "https://open.spotify.com/search/Hariharan%20Shree%20Hanuman%20Chalisa"
-    },
-    {
-     "rank": 26,
      "title": "Jaiye Sajana",
      "artist": "Shashwat Sachdev, Jasmine Sandlas & Satinder Sartaaj",
      "apple_id": "1885907881",
@@ -3646,13 +3836,14 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/89/74/08/897408d1-39d9-5d32-06a8-256ea77e4158/8902894362900_cover.jpg/200x200bb.jpg",
      "genre": "Bollywood",
      "released": "2026-03-17",
-     "album": "Dhurandhar The Revenge",
-     "isrc": "INS182601343",
-     "deezer": "https://www.deezer.com/track/3908139981",
+     "album": "",
+     "n_countries": 1,
+     "isrc": "",
+     "deezer": "",
      "spotify": "https://open.spotify.com/search/Shashwat%20Sachdev%2C%20Jasmine%20Sandlas%20%26%20Satinder%20Sartaaj%20Jaiye%20Sajana"
     },
     {
-     "rank": 27,
+     "rank": 26,
      "title": "Low Fade",
      "artist": "Karan Aujla & MXRCI",
      "apple_id": "6782573111",
@@ -3661,12 +3852,13 @@
      "genre": "Music",
      "released": "2026-06-21",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20MXRCI%20Low%20Fade"
     },
     {
-     "rank": 28,
+     "rank": 27,
      "title": "At Peace",
      "artist": "Karan Aujla & Ikky",
      "apple_id": "1819981707",
@@ -3675,9 +3867,25 @@
      "genre": "Hip-Hop/Rap",
      "released": "2025-06-17",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20Ikky%20At%20Peace"
+    },
+    {
+     "rank": 28,
+     "title": "Ghost",
+     "artist": "Cheema Y & Gur Sidhu",
+     "apple_id": "6838299163",
+     "apple_url": "https://music.apple.com/in/album/ghost/6838298907?i=6838299163",
+     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ef/ae/bf/efaebf53-7d70-74af-86ef-6937ddee4c58/711641361428.jpg/200x200bb.jpg",
+     "genre": "Music",
+     "released": "2026-11-27",
+     "album": "",
+     "n_countries": 1,
+     "isrc": "",
+     "deezer": "",
+     "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20Ghost"
     },
     {
      "rank": 29,
@@ -3689,6 +3897,7 @@
      "genre": "Indian Pop",
      "released": "2025-12-03",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Navjot%20Ahuja%20Khat"
@@ -3703,6 +3912,7 @@
      "genre": "Bollywood",
      "released": "2022-11-05",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Arijit%20Singh%2C%20Sachin-Jigar%20%26%20Amitabh%20Bhattacharya%20Apna%20Bana%20Le%20%28From%20%22Bhediya%22%29"
@@ -3717,23 +3927,25 @@
      "genre": "Bollywood",
      "released": "2019-05-31",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Arijit%20Singh%20Tujhe%20Kitna%20Chahne%20Lage"
     },
     {
      "rank": 32,
-     "title": "Ghost",
-     "artist": "Cheema Y & Gur Sidhu",
-     "apple_id": "6838299163",
-     "apple_url": "https://music.apple.com/in/album/ghost/6838298907?i=6838299163",
-     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ef/ae/bf/efaebf53-7d70-74af-86ef-6937ddee4c58/711641361428.jpg/200x200bb.jpg",
+     "title": "Wavy",
+     "artist": "Karan Aujla & Jay Trak",
+     "apple_id": "1779786209",
+     "apple_url": "https://music.apple.com/in/album/wavy/1779786205?i=1779786209",
+     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cd/df/5a/cddf5a8c-464e-3958-cf4a-7fac9e490aa5/5063616597178_cover.jpg/200x200bb.jpg",
      "genre": "Music",
-     "released": "2026-11-27",
+     "released": "2024-11-15",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
-     "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20Ghost"
+     "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20Jay%20Trak%20Wavy"
     },
     {
      "rank": 33,
@@ -3745,6 +3957,7 @@
      "genre": "Indian Pop",
      "released": "2026-07-09",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Banjaare%20%26%20Roni%20Barsaat"
@@ -3759,6 +3972,7 @@
      "genre": "Bollywood",
      "released": "2008-07-05",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Vishal%20%26%20Shekhar%2C%20KK%20%26%20Shilpa%20Rao%20Khuda%20Jaane"
@@ -3772,27 +3986,14 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5f/f8/a5/5ff8a59a-5b12-b177-9fe0-295345e93765/26UMGIM78044.rgb.jpg/200x200bb.jpg",
      "genre": "Pop",
      "released": "2026-07-01",
-     "album": "KALYANI (Remix)",
-     "isrc": "INUM72600833",
-     "deezer": "https://www.deezer.com/track/4099201901",
+     "album": "",
+     "n_countries": 1,
+     "isrc": "",
+     "deezer": "",
      "spotify": "https://open.spotify.com/search/ARJN%2C%20KDS%2C%20FIFTY4%20%26%20Shreya%20Ghoshal%20KALYANI%20%28Remix%29"
     },
     {
      "rank": 36,
-     "title": "Wavy",
-     "artist": "Karan Aujla & Jay Trak",
-     "apple_id": "1779786209",
-     "apple_url": "https://music.apple.com/in/album/wavy/1779786205?i=1779786209",
-     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cd/df/5a/cddf5a8c-464e-3958-cf4a-7fac9e490aa5/5063616597178_cover.jpg/200x200bb.jpg",
-     "genre": "Music",
-     "released": "2024-11-15",
-     "album": "",
-     "isrc": "",
-     "deezer": "",
-     "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20Jay%20Trak%20Wavy"
-    },
-    {
-     "rank": 37,
      "title": "Dooriyan",
      "artist": "Pritam & Mohit Chauhan",
      "apple_id": "1842069636",
@@ -3801,12 +4002,43 @@
      "genre": "Bollywood",
      "released": "2009-07-31",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Pritam%20%26%20Mohit%20Chauhan%20Dooriyan"
     },
     {
+     "rank": 37,
+     "title": "Shree Hanuman Chalisa",
+     "artist": "Hariharan",
+     "apple_id": "1275543935",
+     "apple_url": "https://music.apple.com/in/album/shree-hanuman-chalisa/1275543934?i=1275543935",
+     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/c5/3a/8d/c53a8d9b-23d8-5cc1-ec14-6ed0ce7920a0/8902894137256_cover.jpg/200x200bb.jpg",
+     "genre": "Devotional & Spiritual",
+     "released": "1992-01-01",
+     "album": "",
+     "n_countries": 1,
+     "isrc": "",
+     "deezer": "",
+     "spotify": "https://open.spotify.com/search/Hariharan%20Shree%20Hanuman%20Chalisa"
+    },
+    {
      "rank": 38,
+     "title": "Lover",
+     "artist": "Diljit Dosanjh",
+     "apple_id": "1581006912",
+     "apple_url": "https://music.apple.com/in/album/lover/1581006360?i=1581006912",
+     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/8a/89/e4/8a89e445-d2c6-f8ac-a828-27818b0c1afe/859749638209_cover.jpg/200x200bb.jpg",
+     "genre": "Indian Pop",
+     "released": "2021-08-21",
+     "album": "",
+     "n_countries": 1,
+     "isrc": "",
+     "deezer": "",
+     "spotify": "https://open.spotify.com/search/Diljit%20Dosanjh%20Lover"
+    },
+    {
+     "rank": 39,
      "title": "Darkhaast (feat. Arijit Singh, Sunidhi Chauhan)",
      "artist": "Mithoon",
      "apple_id": "1167416565",
@@ -3815,37 +4047,25 @@
      "genre": "Bollywood",
      "released": "2016-09-13",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Mithoon%20Darkhaast%20%28feat.%20Arijit%20Singh%2C%20Sunidhi%20Chauhan%29"
     },
     {
-     "rank": 39,
-     "title": "Hawayein",
-     "artist": "Pritam & Arijit Singh",
-     "apple_id": "1267390213",
-     "apple_url": "https://music.apple.com/in/album/hawayein/1267389757?i=1267390213",
-     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/41/aa/e3/41aae321-0a81-2762-e0eb-c60844109fe7/886446683584.jpg/200x200bb.jpg",
-     "genre": "Bollywood",
-     "released": "2017-07-26",
+     "rank": 40,
+     "title": "G-Star",
+     "artist": "Cheema Y & Gur Sidhu",
+     "apple_id": "6838299185",
+     "apple_url": "https://music.apple.com/in/album/g-star/6838298907?i=6838299185",
+     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ef/ae/bf/efaebf53-7d70-74af-86ef-6937ddee4c58/711641361428.jpg/200x200bb.jpg",
+     "genre": "Music",
+     "released": "2026-11-27",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
-     "spotify": "https://open.spotify.com/search/Pritam%20%26%20Arijit%20Singh%20Hawayein"
-    },
-    {
-     "rank": 40,
-     "title": "Pavazha Malli (From \"Think Indie\")",
-     "artist": "Sai Abhyankkar, Shruti Haasan & Vivek",
-     "apple_id": "1881837853",
-     "apple_url": "https://music.apple.com/in/album/pavazha-malli-from-think-indie/1881837850?i=1881837853",
-     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/41/c3/e8/41c3e832-58d1-9b4f-5465-c4294a519e4f/cover.jpg/200x200bb.jpg",
-     "genre": "Tamil",
-     "released": "2026-03-05",
-     "album": "Pavazha Malli (From \"Think Indie\")",
-     "isrc": "INT202606774",
-     "deezer": "https://www.deezer.com/track/3877841361",
-     "spotify": "https://open.spotify.com/search/Sai%20Abhyankkar%2C%20Shruti%20Haasan%20%26%20Vivek%20Pavazha%20Malli%20%28From%20%22Think%20Indie%22%29"
+     "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20G-Star"
     },
     {
      "rank": 41,
@@ -3857,26 +4077,13 @@
      "genre": "Music",
      "released": "2026-08-20",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Jxggi%2C%20Dishant%20%26%20Sickboi%20IYKYK"
     },
     {
      "rank": 42,
-     "title": "Alaakaa Loova (From \"OM Chapter 1: Udhiram  - The Blood Wood\") [Tamil]",
-     "artist": "Sai Abhyankkar & Rokesh",
-     "apple_id": "6795543551",
-     "apple_url": "https://music.apple.com/in/album/alaakaa-loova-from-om-chapter-1-udhiram-the-blood-wood-tamil/6795543541?i=6795543551",
-     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3d/08/1d/3d081d2f-e61a-49a6-3677-40f508f5856a/1200214714024.jpg/200x200bb.jpg",
-     "genre": "Tamil",
-     "released": "2026-07-28",
-     "album": "",
-     "isrc": "",
-     "deezer": "",
-     "spotify": "https://open.spotify.com/search/Sai%20Abhyankkar%20%26%20Rokesh%20Alaakaa%20Loova%20%28From%20%22OM%20Chapter%201%3A%20Udhiram%20%20-%20The%20Blood%20Wood%22%29%20%5BTamil%5D"
-    },
-    {
-     "rank": 43,
      "title": "Bairan",
      "artist": "Banjaare",
      "apple_id": "1879493592",
@@ -3885,9 +4092,25 @@
      "genre": "Indian Pop",
      "released": "2026-01-23",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Banjaare%20Bairan"
+    },
+    {
+     "rank": 43,
+     "title": "Hawayein",
+     "artist": "Pritam & Arijit Singh",
+     "apple_id": "1267390213",
+     "apple_url": "https://music.apple.com/in/album/hawayein/1267389757?i=1267390213",
+     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/41/aa/e3/41aae321-0a81-2762-e0eb-c60844109fe7/886446683584.jpg/200x200bb.jpg",
+     "genre": "Bollywood",
+     "released": "2017-07-26",
+     "album": "",
+     "n_countries": 1,
+     "isrc": "",
+     "deezer": "",
+     "spotify": "https://open.spotify.com/search/Pritam%20%26%20Arijit%20Singh%20Hawayein"
     },
     {
      "rank": 44,
@@ -3899,23 +4122,25 @@
      "genre": "Bollywood",
      "released": "2025-12-05",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Shashwat%20Sachdev%2C%20Afsana%20Khan%2C%20Irshad%20Kamil%20%26%20Reble%20Naal%20Nachna"
     },
     {
      "rank": 45,
-     "title": "G-Star",
-     "artist": "Cheema Y & Gur Sidhu",
-     "apple_id": "6838299185",
-     "apple_url": "https://music.apple.com/in/album/g-star/6838298907?i=6838299185",
-     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ef/ae/bf/efaebf53-7d70-74af-86ef-6937ddee4c58/711641361428.jpg/200x200bb.jpg",
-     "genre": "Music",
-     "released": "2026-11-27",
+     "title": "Pavazha Malli (From \"Think Indie\")",
+     "artist": "Sai Abhyankkar, Shruti Haasan & Vivek",
+     "apple_id": "1881837853",
+     "apple_url": "https://music.apple.com/in/album/pavazha-malli-from-think-indie/1881837850?i=1881837853",
+     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/41/c3/e8/41c3e832-58d1-9b4f-5465-c4294a519e4f/cover.jpg/200x200bb.jpg",
+     "genre": "Tamil",
+     "released": "2026-03-05",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
-     "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20G-Star"
+     "spotify": "https://open.spotify.com/search/Sai%20Abhyankkar%2C%20Shruti%20Haasan%20%26%20Vivek%20Pavazha%20Malli%20%28From%20%22Think%20Indie%22%29"
     },
     {
      "rank": 46,
@@ -3927,26 +4152,13 @@
      "genre": "Indian Pop",
      "released": "2025-09-19",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Navaan%20Sandhu%20Deewane%20%28feat.%20BIR%29"
     },
     {
      "rank": 47,
-     "title": "Jaan Se Guzarte Hain",
-     "artist": "Shashwat Sachdev & Khan Saab",
-     "apple_id": "1885907879",
-     "apple_url": "https://music.apple.com/in/album/jaan-se-guzarte-hain/1885907871?i=1885907879",
-     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/89/74/08/897408d1-39d9-5d32-06a8-256ea77e4158/8902894362900_cover.jpg/200x200bb.jpg",
-     "genre": "Bollywood",
-     "released": "2026-03-17",
-     "album": "",
-     "isrc": "",
-     "deezer": "",
-     "spotify": "https://open.spotify.com/search/Shashwat%20Sachdev%20%26%20Khan%20Saab%20Jaan%20Se%20Guzarte%20Hain"
-    },
-    {
-     "rank": 48,
      "title": "Jackpot",
      "artist": "Cheema Y & Gur Sidhu",
      "apple_id": "6769094197",
@@ -3955,37 +4167,55 @@
      "genre": "Hip-Hop/Rap",
      "released": "2026-05-21",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20Jackpot"
     },
     {
-     "rank": 49,
-     "title": "Bindaas",
-     "artist": "Deepthi Suresh, Anirudh Ravichander & Super Subu",
-     "apple_id": "6817733628",
-     "apple_url": "https://music.apple.com/in/album/bindaas/6817733404?i=6817733628",
-     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/47/61/88/476188e2-5cd5-2320-8f0b-f9cd978560fd/885288695823.jpg/200x200bb.jpg",
+     "rank": 48,
+     "title": "Alaakaa Loova (From \"OM Chapter 1: Udhiram  - The Blood Wood\") [Tamil]",
+     "artist": "Sai Abhyankkar & Rokesh",
+     "apple_id": "6795543551",
+     "apple_url": "https://music.apple.com/in/album/alaakaa-loova-from-om-chapter-1-udhiram-the-blood-wood-tamil/6795543541?i=6795543551",
+     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3d/08/1d/3d081d2f-e61a-49a6-3677-40f508f5856a/1200214714024.jpg/200x200bb.jpg",
      "genre": "Tamil",
-     "released": "2026-09-30",
-     "album": "Jailer 2 (Original Motion Picture Soundtrack)",
-     "isrc": "QMFME2668992",
-     "deezer": "https://www.deezer.com/track/4319474532",
-     "spotify": "https://open.spotify.com/search/Deepthi%20Suresh%2C%20Anirudh%20Ravichander%20%26%20Super%20Subu%20Bindaas"
+     "released": "2026-07-28",
+     "album": "",
+     "n_countries": 1,
+     "isrc": "",
+     "deezer": "",
+     "spotify": "https://open.spotify.com/search/Sai%20Abhyankkar%20%26%20Rokesh%20Alaakaa%20Loova%20%28From%20%22OM%20Chapter%201%3A%20Udhiram%20%20-%20The%20Blood%20Wood%22%29%20%5BTamil%5D"
+    },
+    {
+     "rank": 49,
+     "title": "Jaan Se Guzarte Hain",
+     "artist": "Shashwat Sachdev & Khan Saab",
+     "apple_id": "1885907879",
+     "apple_url": "https://music.apple.com/in/album/jaan-se-guzarte-hain/1885907871?i=1885907879",
+     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/89/74/08/897408d1-39d9-5d32-06a8-256ea77e4158/8902894362900_cover.jpg/200x200bb.jpg",
+     "genre": "Bollywood",
+     "released": "2026-03-17",
+     "album": "",
+     "n_countries": 1,
+     "isrc": "",
+     "deezer": "",
+     "spotify": "https://open.spotify.com/search/Shashwat%20Sachdev%20%26%20Khan%20Saab%20Jaan%20Se%20Guzarte%20Hain"
     },
     {
      "rank": 50,
-     "title": "Tum Se Hi",
-     "artist": "Pritam & Mohit Chauhan",
-     "apple_id": "1134725347",
-     "apple_url": "https://music.apple.com/in/album/tum-se-hi/1134725343?i=1134725347",
-     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/3d/c7/43/3dc74387-e7f4-2342-397c-4cf2037c69a5/8902894623223_cover.jpg/200x200bb.jpg",
-     "genre": "Bollywood",
-     "released": "2007-09-18",
+     "title": "LOA",
+     "artist": "Cheema Y & Gur Sidhu",
+     "apple_id": "6838299283",
+     "apple_url": "https://music.apple.com/in/album/loa/6838298907?i=6838299283",
+     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ef/ae/bf/efaebf53-7d70-74af-86ef-6937ddee4c58/711641361428.jpg/200x200bb.jpg",
+     "genre": "Music",
+     "released": "2026-11-27",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
-     "spotify": "https://open.spotify.com/search/Pritam%20%26%20Mohit%20Chauhan%20Tum%20Se%20Hi"
+     "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20LOA"
     }
    ],
    "only": [
@@ -3998,9 +4228,10 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/6d/78/f76d78c5-cc9c-f2d6-8603-ba690eaa5c7d/5064089826918_cover.jpg/200x200bb.jpg",
      "genre": "Hip-Hop/Rap",
      "released": "2026-09-25",
-     "album": "AUJLA SZN 1",
-     "isrc": "GXLEL2633343",
-     "deezer": "https://www.deezer.com/track/4300751422",
+     "album": "",
+     "n_countries": 1,
+     "isrc": "",
+     "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20MXRCI%20Ashke"
     },
     {
@@ -4013,6 +4244,7 @@
      "genre": "Music",
      "released": "2026-11-27",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20Luxury"
@@ -4026,9 +4258,10 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/6d/78/f76d78c5-cc9c-f2d6-8603-ba690eaa5c7d/5064089826918_cover.jpg/200x200bb.jpg",
      "genre": "Hip-Hop/Rap",
      "released": "2026-09-25",
-     "album": "AUJLA SZN 1",
-     "isrc": "GXLEL2633345",
-     "deezer": "https://www.deezer.com/track/4300751442",
+     "album": "",
+     "n_countries": 1,
+     "isrc": "",
+     "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20MXRCI%20Straight%20Up"
     },
     {
@@ -4041,6 +4274,7 @@
      "genre": "Bollywood",
      "released": "2025-12-05",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Shashwat%20Sachdev%2C%20Arijit%20Singh%2C%20Irshad%20Kamil%20%26%20Armaan%20Khan%20Gehra%20Hua"
@@ -4055,6 +4289,7 @@
      "genre": "Indian Pop",
      "released": "2022-11-24",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20On%20Top"
@@ -4069,6 +4304,7 @@
      "genre": "Bollywood",
      "released": "2026-11-03",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Sachin-Jigar%2C%20Arijit%20Singh%2C%20Ed%20Sheeran%2C%20Madhubanti%20Bagchi%20%26%20Kumaar%20Tu%20Mil%20Jaaye%20%28From%20%22KING%22%29"
@@ -4083,6 +4319,7 @@
      "genre": "Music",
      "released": "2024-06-26",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20Antidote"
@@ -4096,9 +4333,10 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8d/25/b0/8d25b043-c49f-d459-cda4-7d4a6bddff19/cover.jpg/200x200bb.jpg",
      "genre": "Tamil",
      "released": "2026-10-24",
-     "album": "Aeroplane (From \"Think Indie\")",
-     "isrc": "INT202607447",
-     "deezer": "https://www.deezer.com/track/4356614042",
+     "album": "",
+     "n_countries": 1,
+     "isrc": "",
+     "deezer": "",
      "spotify": "https://open.spotify.com/search/Paal%20Dabba%20Aeroplane%20%28From%20%22Think%20Indie%22%29"
     },
     {
@@ -4111,6 +4349,7 @@
      "genre": "Tamil",
      "released": "2026-10-19",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Sai%20Abhyankkar%2C%20Tippu%20%26%20Arun%20Srinivasan%20Veezha%20Veera%20%28From%20%22OM%20Chapter%201%3A%20Udhiram%20%20-%20The%20Blood%20Wood%22%29%20%5BTamil%5D"
@@ -4125,6 +4364,7 @@
      "genre": "Music",
      "released": "2026-11-27",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20Brownie"
@@ -4132,12 +4372,14 @@
    ],
    "only_total": 50,
    "chart_total": 50,
-   "only_label": "On the India chart, and on no other country's chart we read (no city-level chart exists, so this is the India-level version of the same idea)",
+   "multi_country": 0,
+   "only_label": "On the India chart, and on no other country's chart we read",
    "artists": [
     {
      "id": "27edb505-8564-493b-96b5-b8b205af61da",
      "name": "4lienetic",
      "type": "Person",
+     "dis": "",
      "fans": 489,
      "albums": 68,
      "deezer": "https://www.deezer.com/artist/5381290",
@@ -4151,6 +4393,7 @@
      "id": "06de7d6b-72fc-43a6-88b4-dc4c495e5607",
      "name": "Lucky Ali",
      "type": "Person",
+     "dis": "",
      "fans": 3853,
      "albums": 46,
      "deezer": "https://www.deezer.com/artist/71349",
@@ -4161,61 +4404,10 @@
      }
     },
     {
-     "id": "79c5547a-e098-495c-8dac-7e99546aa46b",
-     "name": "Asha Bhosle",
-     "type": "Person",
-     "fans": 29232,
-     "albums": 473,
-     "deezer": "https://www.deezer.com/artist/73805",
-     "latest": {
-      "title": "Popular Songs",
-      "date": "2025-08-01",
-      "type": "Album"
-     }
-    },
-    {
-     "id": "7bbe50a3-110d-4a65-8823-b7d1d9f242ed",
-     "name": "AKASA",
-     "type": "Person",
-     "fans": 1922,
-     "albums": 56,
-     "deezer": "https://www.deezer.com/artist/126631",
-     "latest": {
-      "title": "MTV Splitsvilla X5",
-      "date": "2024-03-01",
-      "type": "Single"
-     }
-    },
-    {
-     "id": "0af2082b-731b-43df-be37-433d947bfd79",
-     "name": "BELIEVER",
-     "type": "Person",
-     "fans": 7666,
-     "albums": 102,
-     "deezer": "https://www.deezer.com/artist/428469",
-     "latest": {
-      "title": "CHASE DOWN",
-      "date": "2022-08",
-      "type": "EP"
-     }
-    },
-    {
-     "id": "89006cdf-2a9f-4cd9-b70b-eb1d900928d7",
-     "name": "Anand Bakshi",
-     "type": "Person",
-     "fans": 1033,
-     "albums": 497,
-     "deezer": "https://www.deezer.com/artist/102931",
-     "latest": {
-      "title": "Barsaat Ki Ek Raat / Naram Garam",
-      "date": "2020-09-30",
-      "type": "Album"
-     }
-    },
-    {
      "id": "2b14cc57-c2fb-4443-b4e5-df324b878d11",
      "name": "Albatross",
      "type": "Group",
+     "dis": "metal band from India",
      "fans": 6035,
      "albums": 102,
      "deezer": "https://www.deezer.com/artist/114705",
@@ -4226,15 +4418,16 @@
      }
     },
     {
-     "id": "4098bd5d-8f96-4f6c-a3c8-3a71553fc370",
-     "name": "Ashwin Batish",
+     "id": "d9bb0f7b-3f20-4951-8b20-3c6f5b3cab0d",
+     "name": "Kishori Amonkar",
      "type": "Person",
-     "fans": 1164,
-     "albums": 5,
-     "deezer": "https://www.deezer.com/artist/877258",
+     "dis": "",
+     "fans": 470,
+     "albums": 53,
+     "deezer": "https://www.deezer.com/artist/103821",
      "latest": {
-      "title": "Sitar Power II",
-      "date": "1995",
+      "title": "Vocal Recital - Vol. 2",
+      "date": "2012",
       "type": "Album"
      }
     }
@@ -4263,18 +4456,18 @@
      "link": "https://lrclib.net/search?q=Rito+Riba+%26+Siddhant+Kaushal+Dilruba+Dilnasheen"
     },
     {
-     "line": "ரதிமா, ஏ ரதிமா, முட்டிக்கிச்சு நெஞ்சோரமா",
-     "track": "Radhimaa (feat. Sai Smriti) [From \"Think Indie\"]",
-     "artist": "Sai Abhyankkar, Nargis Teji, Asma Teji & Vivek",
-     "apple_url": "https://music.apple.com/in/album/radhimaa-feat-sai-smriti-from-think-indie/6804643156?i=6804643315",
-     "link": "https://lrclib.net/search?q=Sai+Abhyankkar%2C+Nargis+Teji%2C+Asma+Teji+%26+Vivek+Radhimaa+%28feat.+Sai+Smriti%29+%5BFrom+%22Think+Indie%22%5D"
-    },
-    {
      "line": "ਅਸਲਾ ਤੇ rifle'an ਆਂ ਪੀਰ, ਸੋਹਣੀਏ",
      "track": "Louie V (feat. Gurlez Akhtar)",
      "artist": "Cheema Y & Gur Sidhu",
      "apple_url": "https://music.apple.com/in/album/louie-v-feat-gurlez-akhtar/6838298907?i=6838299173",
      "link": "https://lrclib.net/search?q=Cheema+Y+%26+Gur+Sidhu+Louie+V+%28feat.+Gurlez+Akhtar%29"
+    },
+    {
+     "line": "ரதிமா, ஏ ரதிமா, முட்டிக்கிச்சு நெஞ்சோரமா",
+     "track": "Radhimaa (feat. Sai Smriti) [From \"Think Indie\"]",
+     "artist": "Sai Abhyankkar, Nargis Teji, Asma Teji & Vivek",
+     "apple_url": "https://music.apple.com/in/album/radhimaa-feat-sai-smriti-from-think-indie/6804643156?i=6804643315",
+     "link": "https://lrclib.net/search?q=Sai+Abhyankkar%2C+Nargis+Teji%2C+Asma+Teji+%26+Vivek+Radhimaa+%28feat.+Sai+Smriti%29+%5BFrom+%22Think+Indie%22%5D"
     },
     {
      "line": "يا ويلي rock'u-யா صاحبي سيد العرب",
@@ -4301,9 +4494,10 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/6d/78/f76d78c5-cc9c-f2d6-8603-ba690eaa5c7d/5064089826918_cover.jpg/200x200bb.jpg",
      "genre": "Hip-Hop/Rap",
      "released": "2026-09-25",
-     "album": "AUJLA SZN 1",
-     "isrc": "GXLEL2633343",
-     "deezer": "https://www.deezer.com/track/4300751422",
+     "album": "",
+     "n_countries": 1,
+     "isrc": "",
+     "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20MXRCI%20Ashke"
     },
     {
@@ -4316,6 +4510,7 @@
      "genre": "Music",
      "released": "2026-11-27",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20Luxury"
@@ -4329,9 +4524,10 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/6d/78/f76d78c5-cc9c-f2d6-8603-ba690eaa5c7d/5064089826918_cover.jpg/200x200bb.jpg",
      "genre": "Hip-Hop/Rap",
      "released": "2026-09-25",
-     "album": "AUJLA SZN 1",
-     "isrc": "GXLEL2633345",
-     "deezer": "https://www.deezer.com/track/4300751442",
+     "album": "",
+     "n_countries": 1,
+     "isrc": "",
+     "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20MXRCI%20Straight%20Up"
     },
     {
@@ -4344,6 +4540,7 @@
      "genre": "Bollywood",
      "released": "2025-12-05",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Shashwat%20Sachdev%2C%20Arijit%20Singh%2C%20Irshad%20Kamil%20%26%20Armaan%20Khan%20Gehra%20Hua"
@@ -4358,6 +4555,7 @@
      "genre": "Indian Pop",
      "released": "2022-11-24",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20On%20Top"
@@ -4372,6 +4570,7 @@
      "genre": "Bollywood",
      "released": "2026-11-03",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Sachin-Jigar%2C%20Arijit%20Singh%2C%20Ed%20Sheeran%2C%20Madhubanti%20Bagchi%20%26%20Kumaar%20Tu%20Mil%20Jaaye%20%28From%20%22KING%22%29"
@@ -4386,6 +4585,7 @@
      "genre": "Music",
      "released": "2024-06-26",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20Antidote"
@@ -4399,9 +4599,10 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8d/25/b0/8d25b043-c49f-d459-cda4-7d4a6bddff19/cover.jpg/200x200bb.jpg",
      "genre": "Tamil",
      "released": "2026-10-24",
-     "album": "Aeroplane (From \"Think Indie\")",
-     "isrc": "INT202607447",
-     "deezer": "https://www.deezer.com/track/4356614042",
+     "album": "",
+     "n_countries": 1,
+     "isrc": "",
+     "deezer": "",
      "spotify": "https://open.spotify.com/search/Paal%20Dabba%20Aeroplane%20%28From%20%22Think%20Indie%22%29"
     },
     {
@@ -4414,6 +4615,7 @@
      "genre": "Tamil",
      "released": "2026-10-19",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Sai%20Abhyankkar%2C%20Tippu%20%26%20Arun%20Srinivasan%20Veezha%20Veera%20%28From%20%22OM%20Chapter%201%3A%20Udhiram%20%20-%20The%20Blood%20Wood%22%29%20%5BTamil%5D"
@@ -4428,6 +4630,7 @@
      "genre": "Music",
      "released": "2026-11-27",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20Brownie"
@@ -4441,27 +4644,14 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a5/61/9c/a5619ce1-804e-f099-26d0-43df477ff378/823375513346_Cover.jpg/200x200bb.jpg",
      "genre": "Music",
      "released": "2026-10-16",
-     "album": "Dilfek",
-     "isrc": "USA2P2673547",
-     "deezer": "https://www.deezer.com/track/4329040102",
+     "album": "",
+     "n_countries": 1,
+     "isrc": "",
+     "deezer": "",
      "spotify": "https://open.spotify.com/search/Rito%20Riba%20%26%20Siddhant%20Kaushal%20Dilruba%20Dilnasheen"
     },
     {
      "rank": 12,
-     "title": "Radhimaa (feat. Sai Smriti) [From \"Think Indie\"]",
-     "artist": "Sai Abhyankkar, Nargis Teji, Asma Teji & Vivek",
-     "apple_id": "6804643315",
-     "apple_url": "https://music.apple.com/in/album/radhimaa-feat-sai-smriti-from-think-indie/6804643156?i=6804643315",
-     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a5/4b/00/a54b0013-fcd4-4178-8daf-12846b05061b/cover.jpg/200x200bb.jpg",
-     "genre": "Tamil",
-     "released": "2026-08-24",
-     "album": "",
-     "isrc": "",
-     "deezer": "",
-     "spotify": "https://open.spotify.com/search/Sai%20Abhyankkar%2C%20Nargis%20Teji%2C%20Asma%20Teji%20%26%20Vivek%20Radhimaa%20%28feat.%20Sai%20Smriti%29%20%5BFrom%20%22Think%20Indie%22%5D"
-    },
-    {
-     "rank": 13,
      "title": "Louie V (feat. Gurlez Akhtar)",
      "artist": "Cheema Y & Gur Sidhu",
      "apple_id": "6838299173",
@@ -4470,9 +4660,25 @@
      "genre": "Music",
      "released": "2026-11-27",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20Louie%20V%20%28feat.%20Gurlez%20Akhtar%29"
+    },
+    {
+     "rank": 13,
+     "title": "Radhimaa (feat. Sai Smriti) [From \"Think Indie\"]",
+     "artist": "Sai Abhyankkar, Nargis Teji, Asma Teji & Vivek",
+     "apple_id": "6804643315",
+     "apple_url": "https://music.apple.com/in/album/radhimaa-feat-sai-smriti-from-think-indie/6804643156?i=6804643315",
+     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a5/4b/00/a54b0013-fcd4-4178-8daf-12846b05061b/cover.jpg/200x200bb.jpg",
+     "genre": "Tamil",
+     "released": "2026-08-24",
+     "album": "",
+     "n_countries": 1,
+     "isrc": "",
+     "deezer": "",
+     "spotify": "https://open.spotify.com/search/Sai%20Abhyankkar%2C%20Nargis%20Teji%2C%20Asma%20Teji%20%26%20Vivek%20Radhimaa%20%28feat.%20Sai%20Smriti%29%20%5BFrom%20%22Think%20Indie%22%5D"
     },
     {
      "rank": 14,
@@ -4483,9 +4689,10 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f0/d3/90/f0d390bf-d444-902c-90c0-2d4c3c8aa391/1200220458684.jpg/200x200bb.jpg",
      "genre": "Tamil",
      "released": "2026-11-08",
-     "album": "FA FA FA (From \"O.M: Operation Mole\")",
-     "isrc": "IND292514769",
-     "deezer": "https://www.deezer.com/track/4400433381",
+     "album": "",
+     "n_countries": 1,
+     "isrc": "",
+     "deezer": "",
      "spotify": "https://open.spotify.com/search/Sai%20Abhyankkar%20%26%20Thamizh%20Aadhavan%20FA%20FA%20FA%20%28From%20%22O.M%3A%20Operation%20Mole%22%29"
     },
     {
@@ -4498,6 +4705,7 @@
      "genre": "Pop",
      "released": "2025-08-22",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20Ikky%20For%20A%20Reason"
@@ -4511,9 +4719,10 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/02/e7/77/02e77709-a5f6-5470-9e5b-70a0d6ff45ed/25UM1IM13936.rgb.jpg/200x200bb.jpg",
      "genre": "Pop",
      "released": "2025-08-20",
-     "album": "Arz Kiya Hai | Coke Studio Bharat",
-     "isrc": "INUM72500914",
-     "deezer": "https://www.deezer.com/track/3505907491",
+     "album": "",
+     "n_countries": 1,
+     "isrc": "",
+     "deezer": "",
      "spotify": "https://open.spotify.com/search/Anuv%20Jain%20Arz%20Kiya%20Hai%20%20Coke%20Studio%20Bharat"
     },
     {
@@ -4525,9 +4734,10 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ef/ae/bf/efaebf53-7d70-74af-86ef-6937ddee4c58/711641361428.jpg/200x200bb.jpg",
      "genre": "Music",
      "released": "2026-11-27",
-     "album": "Area 51",
-     "isrc": "QMFMG2667291",
-     "deezer": "https://www.deezer.com/track/4433238511",
+     "album": "",
+     "n_countries": 1,
+     "isrc": "",
+     "deezer": "",
      "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20Baba%20Marley"
     },
     {
@@ -4540,23 +4750,25 @@
      "genre": "Regional Indian",
      "released": "2026-11-11",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Bintu%20Pabra%20%26%20Manisha%20Sharma%20Kya%20Baat%20Hai%20%28feat.%20Pranjal%20Dahiya%29"
     },
     {
      "rank": 19,
-     "title": "One Name",
-     "artist": "Anirudh Ravichander & Super Subu",
-     "apple_id": "6817733637",
-     "apple_url": "https://music.apple.com/in/album/one-name/6817733404?i=6817733637",
-     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/47/61/88/476188e2-5cd5-2320-8f0b-f9cd978560fd/885288695823.jpg/200x200bb.jpg",
-     "genre": "Tamil",
-     "released": "2026-09-29",
-     "album": "Jailer 2 (Original Motion Picture Soundtrack)",
-     "isrc": "QMFME2664386",
-     "deezer": "https://www.deezer.com/track/4319474642",
-     "spotify": "https://open.spotify.com/search/Anirudh%20Ravichander%20%26%20Super%20Subu%20One%20Name"
+     "title": "I Really Do...",
+     "artist": "Karan Aujla & Ikky",
+     "apple_id": "1829591922",
+     "apple_url": "https://music.apple.com/in/album/i-really-do/1829591921?i=1829591922",
+     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/06/bd/e1/06bde161-335b-87fa-650a-f0d04bd9f55d/5021732889621.jpg/200x200bb.jpg",
+     "genre": "Pop",
+     "released": "2025-08-22",
+     "album": "",
+     "n_countries": 1,
+     "isrc": "",
+     "deezer": "",
+     "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20Ikky%20I%20Really%20Do..."
     },
     {
      "rank": 20,
@@ -4568,26 +4780,13 @@
      "genre": "Music",
      "released": "2023-08-17",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20Ikky%20Softly"
     },
     {
      "rank": 21,
-     "title": "I Really Do...",
-     "artist": "Karan Aujla & Ikky",
-     "apple_id": "1829591922",
-     "apple_url": "https://music.apple.com/in/album/i-really-do/1829591921?i=1829591922",
-     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/06/bd/e1/06bde161-335b-87fa-650a-f0d04bd9f55d/5021732889621.jpg/200x200bb.jpg",
-     "genre": "Pop",
-     "released": "2025-08-22",
-     "album": "",
-     "isrc": "",
-     "deezer": "",
-     "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20Ikky%20I%20Really%20Do..."
-    },
-    {
-     "rank": 22,
      "title": "Tum Se Tum Tak",
      "artist": "Niyam",
      "apple_id": "6816387183",
@@ -4596,9 +4795,25 @@
      "genre": "Music",
      "released": "2026-10-15",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Niyam%20Tum%20Se%20Tum%20Tak"
+    },
+    {
+     "rank": 22,
+     "title": "One Name",
+     "artist": "Anirudh Ravichander & Super Subu",
+     "apple_id": "6817733637",
+     "apple_url": "https://music.apple.com/in/album/one-name/6817733404?i=6817733637",
+     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/47/61/88/476188e2-5cd5-2320-8f0b-f9cd978560fd/885288695823.jpg/200x200bb.jpg",
+     "genre": "Tamil",
+     "released": "2026-09-29",
+     "album": "",
+     "n_countries": 1,
+     "isrc": "",
+     "deezer": "",
+     "spotify": "https://open.spotify.com/search/Anirudh%20Ravichander%20%26%20Super%20Subu%20One%20Name"
     },
     {
      "rank": 23,
@@ -4610,6 +4825,7 @@
      "genre": "Bollywood",
      "released": "2024-06-01",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Sachin-Jigar%2C%20Arijit%20Singh%20%26%20Amitabh%20Bhattacharya%20Tainu%20Khabar%20Nahi"
@@ -4624,26 +4840,13 @@
      "genre": "Pop",
      "released": "2024-05-17",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20MXRCI%20Winning%20Speech"
     },
     {
      "rank": 25,
-     "title": "Shree Hanuman Chalisa",
-     "artist": "Hariharan",
-     "apple_id": "1275543935",
-     "apple_url": "https://music.apple.com/in/album/shree-hanuman-chalisa/1275543934?i=1275543935",
-     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/c5/3a/8d/c53a8d9b-23d8-5cc1-ec14-6ed0ce7920a0/8902894137256_cover.jpg/200x200bb.jpg",
-     "genre": "Devotional & Spiritual",
-     "released": "1992-01-01",
-     "album": "",
-     "isrc": "",
-     "deezer": "",
-     "spotify": "https://open.spotify.com/search/Hariharan%20Shree%20Hanuman%20Chalisa"
-    },
-    {
-     "rank": 26,
      "title": "Jaiye Sajana",
      "artist": "Shashwat Sachdev, Jasmine Sandlas & Satinder Sartaaj",
      "apple_id": "1885907881",
@@ -4651,13 +4854,14 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/89/74/08/897408d1-39d9-5d32-06a8-256ea77e4158/8902894362900_cover.jpg/200x200bb.jpg",
      "genre": "Bollywood",
      "released": "2026-03-17",
-     "album": "Dhurandhar The Revenge",
-     "isrc": "INS182601343",
-     "deezer": "https://www.deezer.com/track/3908139981",
+     "album": "",
+     "n_countries": 1,
+     "isrc": "",
+     "deezer": "",
      "spotify": "https://open.spotify.com/search/Shashwat%20Sachdev%2C%20Jasmine%20Sandlas%20%26%20Satinder%20Sartaaj%20Jaiye%20Sajana"
     },
     {
-     "rank": 27,
+     "rank": 26,
      "title": "Low Fade",
      "artist": "Karan Aujla & MXRCI",
      "apple_id": "6782573111",
@@ -4666,12 +4870,13 @@
      "genre": "Music",
      "released": "2026-06-21",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20MXRCI%20Low%20Fade"
     },
     {
-     "rank": 28,
+     "rank": 27,
      "title": "At Peace",
      "artist": "Karan Aujla & Ikky",
      "apple_id": "1819981707",
@@ -4680,9 +4885,25 @@
      "genre": "Hip-Hop/Rap",
      "released": "2025-06-17",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20Ikky%20At%20Peace"
+    },
+    {
+     "rank": 28,
+     "title": "Ghost",
+     "artist": "Cheema Y & Gur Sidhu",
+     "apple_id": "6838299163",
+     "apple_url": "https://music.apple.com/in/album/ghost/6838298907?i=6838299163",
+     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ef/ae/bf/efaebf53-7d70-74af-86ef-6937ddee4c58/711641361428.jpg/200x200bb.jpg",
+     "genre": "Music",
+     "released": "2026-11-27",
+     "album": "",
+     "n_countries": 1,
+     "isrc": "",
+     "deezer": "",
+     "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20Ghost"
     },
     {
      "rank": 29,
@@ -4694,6 +4915,7 @@
      "genre": "Indian Pop",
      "released": "2025-12-03",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Navjot%20Ahuja%20Khat"
@@ -4708,6 +4930,7 @@
      "genre": "Bollywood",
      "released": "2022-11-05",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Arijit%20Singh%2C%20Sachin-Jigar%20%26%20Amitabh%20Bhattacharya%20Apna%20Bana%20Le%20%28From%20%22Bhediya%22%29"
@@ -4722,23 +4945,25 @@
      "genre": "Bollywood",
      "released": "2019-05-31",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Arijit%20Singh%20Tujhe%20Kitna%20Chahne%20Lage"
     },
     {
      "rank": 32,
-     "title": "Ghost",
-     "artist": "Cheema Y & Gur Sidhu",
-     "apple_id": "6838299163",
-     "apple_url": "https://music.apple.com/in/album/ghost/6838298907?i=6838299163",
-     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ef/ae/bf/efaebf53-7d70-74af-86ef-6937ddee4c58/711641361428.jpg/200x200bb.jpg",
+     "title": "Wavy",
+     "artist": "Karan Aujla & Jay Trak",
+     "apple_id": "1779786209",
+     "apple_url": "https://music.apple.com/in/album/wavy/1779786205?i=1779786209",
+     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cd/df/5a/cddf5a8c-464e-3958-cf4a-7fac9e490aa5/5063616597178_cover.jpg/200x200bb.jpg",
      "genre": "Music",
-     "released": "2026-11-27",
+     "released": "2024-11-15",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
-     "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20Ghost"
+     "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20Jay%20Trak%20Wavy"
     },
     {
      "rank": 33,
@@ -4750,6 +4975,7 @@
      "genre": "Indian Pop",
      "released": "2026-07-09",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Banjaare%20%26%20Roni%20Barsaat"
@@ -4764,6 +4990,7 @@
      "genre": "Bollywood",
      "released": "2008-07-05",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Vishal%20%26%20Shekhar%2C%20KK%20%26%20Shilpa%20Rao%20Khuda%20Jaane"
@@ -4777,27 +5004,14 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5f/f8/a5/5ff8a59a-5b12-b177-9fe0-295345e93765/26UMGIM78044.rgb.jpg/200x200bb.jpg",
      "genre": "Pop",
      "released": "2026-07-01",
-     "album": "KALYANI (Remix)",
-     "isrc": "INUM72600833",
-     "deezer": "https://www.deezer.com/track/4099201901",
+     "album": "",
+     "n_countries": 1,
+     "isrc": "",
+     "deezer": "",
      "spotify": "https://open.spotify.com/search/ARJN%2C%20KDS%2C%20FIFTY4%20%26%20Shreya%20Ghoshal%20KALYANI%20%28Remix%29"
     },
     {
      "rank": 36,
-     "title": "Wavy",
-     "artist": "Karan Aujla & Jay Trak",
-     "apple_id": "1779786209",
-     "apple_url": "https://music.apple.com/in/album/wavy/1779786205?i=1779786209",
-     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cd/df/5a/cddf5a8c-464e-3958-cf4a-7fac9e490aa5/5063616597178_cover.jpg/200x200bb.jpg",
-     "genre": "Music",
-     "released": "2024-11-15",
-     "album": "",
-     "isrc": "",
-     "deezer": "",
-     "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20Jay%20Trak%20Wavy"
-    },
-    {
-     "rank": 37,
      "title": "Dooriyan",
      "artist": "Pritam & Mohit Chauhan",
      "apple_id": "1842069636",
@@ -4806,12 +5020,43 @@
      "genre": "Bollywood",
      "released": "2009-07-31",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Pritam%20%26%20Mohit%20Chauhan%20Dooriyan"
     },
     {
+     "rank": 37,
+     "title": "Shree Hanuman Chalisa",
+     "artist": "Hariharan",
+     "apple_id": "1275543935",
+     "apple_url": "https://music.apple.com/in/album/shree-hanuman-chalisa/1275543934?i=1275543935",
+     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/c5/3a/8d/c53a8d9b-23d8-5cc1-ec14-6ed0ce7920a0/8902894137256_cover.jpg/200x200bb.jpg",
+     "genre": "Devotional & Spiritual",
+     "released": "1992-01-01",
+     "album": "",
+     "n_countries": 1,
+     "isrc": "",
+     "deezer": "",
+     "spotify": "https://open.spotify.com/search/Hariharan%20Shree%20Hanuman%20Chalisa"
+    },
+    {
      "rank": 38,
+     "title": "Lover",
+     "artist": "Diljit Dosanjh",
+     "apple_id": "1581006912",
+     "apple_url": "https://music.apple.com/in/album/lover/1581006360?i=1581006912",
+     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/8a/89/e4/8a89e445-d2c6-f8ac-a828-27818b0c1afe/859749638209_cover.jpg/200x200bb.jpg",
+     "genre": "Indian Pop",
+     "released": "2021-08-21",
+     "album": "",
+     "n_countries": 1,
+     "isrc": "",
+     "deezer": "",
+     "spotify": "https://open.spotify.com/search/Diljit%20Dosanjh%20Lover"
+    },
+    {
+     "rank": 39,
      "title": "Darkhaast (feat. Arijit Singh, Sunidhi Chauhan)",
      "artist": "Mithoon",
      "apple_id": "1167416565",
@@ -4820,37 +5065,25 @@
      "genre": "Bollywood",
      "released": "2016-09-13",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Mithoon%20Darkhaast%20%28feat.%20Arijit%20Singh%2C%20Sunidhi%20Chauhan%29"
     },
     {
-     "rank": 39,
-     "title": "Hawayein",
-     "artist": "Pritam & Arijit Singh",
-     "apple_id": "1267390213",
-     "apple_url": "https://music.apple.com/in/album/hawayein/1267389757?i=1267390213",
-     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/41/aa/e3/41aae321-0a81-2762-e0eb-c60844109fe7/886446683584.jpg/200x200bb.jpg",
-     "genre": "Bollywood",
-     "released": "2017-07-26",
+     "rank": 40,
+     "title": "G-Star",
+     "artist": "Cheema Y & Gur Sidhu",
+     "apple_id": "6838299185",
+     "apple_url": "https://music.apple.com/in/album/g-star/6838298907?i=6838299185",
+     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ef/ae/bf/efaebf53-7d70-74af-86ef-6937ddee4c58/711641361428.jpg/200x200bb.jpg",
+     "genre": "Music",
+     "released": "2026-11-27",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
-     "spotify": "https://open.spotify.com/search/Pritam%20%26%20Arijit%20Singh%20Hawayein"
-    },
-    {
-     "rank": 40,
-     "title": "Pavazha Malli (From \"Think Indie\")",
-     "artist": "Sai Abhyankkar, Shruti Haasan & Vivek",
-     "apple_id": "1881837853",
-     "apple_url": "https://music.apple.com/in/album/pavazha-malli-from-think-indie/1881837850?i=1881837853",
-     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/41/c3/e8/41c3e832-58d1-9b4f-5465-c4294a519e4f/cover.jpg/200x200bb.jpg",
-     "genre": "Tamil",
-     "released": "2026-03-05",
-     "album": "Pavazha Malli (From \"Think Indie\")",
-     "isrc": "INT202606774",
-     "deezer": "https://www.deezer.com/track/3877841361",
-     "spotify": "https://open.spotify.com/search/Sai%20Abhyankkar%2C%20Shruti%20Haasan%20%26%20Vivek%20Pavazha%20Malli%20%28From%20%22Think%20Indie%22%29"
+     "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20G-Star"
     },
     {
      "rank": 41,
@@ -4862,26 +5095,13 @@
      "genre": "Music",
      "released": "2026-08-20",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Jxggi%2C%20Dishant%20%26%20Sickboi%20IYKYK"
     },
     {
      "rank": 42,
-     "title": "Alaakaa Loova (From \"OM Chapter 1: Udhiram  - The Blood Wood\") [Tamil]",
-     "artist": "Sai Abhyankkar & Rokesh",
-     "apple_id": "6795543551",
-     "apple_url": "https://music.apple.com/in/album/alaakaa-loova-from-om-chapter-1-udhiram-the-blood-wood-tamil/6795543541?i=6795543551",
-     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3d/08/1d/3d081d2f-e61a-49a6-3677-40f508f5856a/1200214714024.jpg/200x200bb.jpg",
-     "genre": "Tamil",
-     "released": "2026-07-28",
-     "album": "",
-     "isrc": "",
-     "deezer": "",
-     "spotify": "https://open.spotify.com/search/Sai%20Abhyankkar%20%26%20Rokesh%20Alaakaa%20Loova%20%28From%20%22OM%20Chapter%201%3A%20Udhiram%20%20-%20The%20Blood%20Wood%22%29%20%5BTamil%5D"
-    },
-    {
-     "rank": 43,
      "title": "Bairan",
      "artist": "Banjaare",
      "apple_id": "1879493592",
@@ -4890,9 +5110,25 @@
      "genre": "Indian Pop",
      "released": "2026-01-23",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Banjaare%20Bairan"
+    },
+    {
+     "rank": 43,
+     "title": "Hawayein",
+     "artist": "Pritam & Arijit Singh",
+     "apple_id": "1267390213",
+     "apple_url": "https://music.apple.com/in/album/hawayein/1267389757?i=1267390213",
+     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/41/aa/e3/41aae321-0a81-2762-e0eb-c60844109fe7/886446683584.jpg/200x200bb.jpg",
+     "genre": "Bollywood",
+     "released": "2017-07-26",
+     "album": "",
+     "n_countries": 1,
+     "isrc": "",
+     "deezer": "",
+     "spotify": "https://open.spotify.com/search/Pritam%20%26%20Arijit%20Singh%20Hawayein"
     },
     {
      "rank": 44,
@@ -4904,23 +5140,25 @@
      "genre": "Bollywood",
      "released": "2025-12-05",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Shashwat%20Sachdev%2C%20Afsana%20Khan%2C%20Irshad%20Kamil%20%26%20Reble%20Naal%20Nachna"
     },
     {
      "rank": 45,
-     "title": "G-Star",
-     "artist": "Cheema Y & Gur Sidhu",
-     "apple_id": "6838299185",
-     "apple_url": "https://music.apple.com/in/album/g-star/6838298907?i=6838299185",
-     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ef/ae/bf/efaebf53-7d70-74af-86ef-6937ddee4c58/711641361428.jpg/200x200bb.jpg",
-     "genre": "Music",
-     "released": "2026-11-27",
+     "title": "Pavazha Malli (From \"Think Indie\")",
+     "artist": "Sai Abhyankkar, Shruti Haasan & Vivek",
+     "apple_id": "1881837853",
+     "apple_url": "https://music.apple.com/in/album/pavazha-malli-from-think-indie/1881837850?i=1881837853",
+     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/41/c3/e8/41c3e832-58d1-9b4f-5465-c4294a519e4f/cover.jpg/200x200bb.jpg",
+     "genre": "Tamil",
+     "released": "2026-03-05",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
-     "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20G-Star"
+     "spotify": "https://open.spotify.com/search/Sai%20Abhyankkar%2C%20Shruti%20Haasan%20%26%20Vivek%20Pavazha%20Malli%20%28From%20%22Think%20Indie%22%29"
     },
     {
      "rank": 46,
@@ -4932,26 +5170,13 @@
      "genre": "Indian Pop",
      "released": "2025-09-19",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Navaan%20Sandhu%20Deewane%20%28feat.%20BIR%29"
     },
     {
      "rank": 47,
-     "title": "Jaan Se Guzarte Hain",
-     "artist": "Shashwat Sachdev & Khan Saab",
-     "apple_id": "1885907879",
-     "apple_url": "https://music.apple.com/in/album/jaan-se-guzarte-hain/1885907871?i=1885907879",
-     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/89/74/08/897408d1-39d9-5d32-06a8-256ea77e4158/8902894362900_cover.jpg/200x200bb.jpg",
-     "genre": "Bollywood",
-     "released": "2026-03-17",
-     "album": "",
-     "isrc": "",
-     "deezer": "",
-     "spotify": "https://open.spotify.com/search/Shashwat%20Sachdev%20%26%20Khan%20Saab%20Jaan%20Se%20Guzarte%20Hain"
-    },
-    {
-     "rank": 48,
      "title": "Jackpot",
      "artist": "Cheema Y & Gur Sidhu",
      "apple_id": "6769094197",
@@ -4960,37 +5185,55 @@
      "genre": "Hip-Hop/Rap",
      "released": "2026-05-21",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20Jackpot"
     },
     {
-     "rank": 49,
-     "title": "Bindaas",
-     "artist": "Deepthi Suresh, Anirudh Ravichander & Super Subu",
-     "apple_id": "6817733628",
-     "apple_url": "https://music.apple.com/in/album/bindaas/6817733404?i=6817733628",
-     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/47/61/88/476188e2-5cd5-2320-8f0b-f9cd978560fd/885288695823.jpg/200x200bb.jpg",
+     "rank": 48,
+     "title": "Alaakaa Loova (From \"OM Chapter 1: Udhiram  - The Blood Wood\") [Tamil]",
+     "artist": "Sai Abhyankkar & Rokesh",
+     "apple_id": "6795543551",
+     "apple_url": "https://music.apple.com/in/album/alaakaa-loova-from-om-chapter-1-udhiram-the-blood-wood-tamil/6795543541?i=6795543551",
+     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3d/08/1d/3d081d2f-e61a-49a6-3677-40f508f5856a/1200214714024.jpg/200x200bb.jpg",
      "genre": "Tamil",
-     "released": "2026-09-30",
-     "album": "Jailer 2 (Original Motion Picture Soundtrack)",
-     "isrc": "QMFME2668992",
-     "deezer": "https://www.deezer.com/track/4319474532",
-     "spotify": "https://open.spotify.com/search/Deepthi%20Suresh%2C%20Anirudh%20Ravichander%20%26%20Super%20Subu%20Bindaas"
+     "released": "2026-07-28",
+     "album": "",
+     "n_countries": 1,
+     "isrc": "",
+     "deezer": "",
+     "spotify": "https://open.spotify.com/search/Sai%20Abhyankkar%20%26%20Rokesh%20Alaakaa%20Loova%20%28From%20%22OM%20Chapter%201%3A%20Udhiram%20%20-%20The%20Blood%20Wood%22%29%20%5BTamil%5D"
+    },
+    {
+     "rank": 49,
+     "title": "Jaan Se Guzarte Hain",
+     "artist": "Shashwat Sachdev & Khan Saab",
+     "apple_id": "1885907879",
+     "apple_url": "https://music.apple.com/in/album/jaan-se-guzarte-hain/1885907871?i=1885907879",
+     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/89/74/08/897408d1-39d9-5d32-06a8-256ea77e4158/8902894362900_cover.jpg/200x200bb.jpg",
+     "genre": "Bollywood",
+     "released": "2026-03-17",
+     "album": "",
+     "n_countries": 1,
+     "isrc": "",
+     "deezer": "",
+     "spotify": "https://open.spotify.com/search/Shashwat%20Sachdev%20%26%20Khan%20Saab%20Jaan%20Se%20Guzarte%20Hain"
     },
     {
      "rank": 50,
-     "title": "Tum Se Hi",
-     "artist": "Pritam & Mohit Chauhan",
-     "apple_id": "1134725347",
-     "apple_url": "https://music.apple.com/in/album/tum-se-hi/1134725343?i=1134725347",
-     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/3d/c7/43/3dc74387-e7f4-2342-397c-4cf2037c69a5/8902894623223_cover.jpg/200x200bb.jpg",
-     "genre": "Bollywood",
-     "released": "2007-09-18",
+     "title": "LOA",
+     "artist": "Cheema Y & Gur Sidhu",
+     "apple_id": "6838299283",
+     "apple_url": "https://music.apple.com/in/album/loa/6838298907?i=6838299283",
+     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ef/ae/bf/efaebf53-7d70-74af-86ef-6937ddee4c58/711641361428.jpg/200x200bb.jpg",
+     "genre": "Music",
+     "released": "2026-11-27",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
-     "spotify": "https://open.spotify.com/search/Pritam%20%26%20Mohit%20Chauhan%20Tum%20Se%20Hi"
+     "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20LOA"
     }
    ],
    "only": [
@@ -5003,9 +5246,10 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/6d/78/f76d78c5-cc9c-f2d6-8603-ba690eaa5c7d/5064089826918_cover.jpg/200x200bb.jpg",
      "genre": "Hip-Hop/Rap",
      "released": "2026-09-25",
-     "album": "AUJLA SZN 1",
-     "isrc": "GXLEL2633343",
-     "deezer": "https://www.deezer.com/track/4300751422",
+     "album": "",
+     "n_countries": 1,
+     "isrc": "",
+     "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20MXRCI%20Ashke"
     },
     {
@@ -5018,6 +5262,7 @@
      "genre": "Music",
      "released": "2026-11-27",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20Luxury"
@@ -5031,9 +5276,10 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/6d/78/f76d78c5-cc9c-f2d6-8603-ba690eaa5c7d/5064089826918_cover.jpg/200x200bb.jpg",
      "genre": "Hip-Hop/Rap",
      "released": "2026-09-25",
-     "album": "AUJLA SZN 1",
-     "isrc": "GXLEL2633345",
-     "deezer": "https://www.deezer.com/track/4300751442",
+     "album": "",
+     "n_countries": 1,
+     "isrc": "",
+     "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20MXRCI%20Straight%20Up"
     },
     {
@@ -5046,6 +5292,7 @@
      "genre": "Bollywood",
      "released": "2025-12-05",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Shashwat%20Sachdev%2C%20Arijit%20Singh%2C%20Irshad%20Kamil%20%26%20Armaan%20Khan%20Gehra%20Hua"
@@ -5060,6 +5307,7 @@
      "genre": "Indian Pop",
      "released": "2022-11-24",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20On%20Top"
@@ -5074,6 +5322,7 @@
      "genre": "Bollywood",
      "released": "2026-11-03",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Sachin-Jigar%2C%20Arijit%20Singh%2C%20Ed%20Sheeran%2C%20Madhubanti%20Bagchi%20%26%20Kumaar%20Tu%20Mil%20Jaaye%20%28From%20%22KING%22%29"
@@ -5088,6 +5337,7 @@
      "genre": "Music",
      "released": "2024-06-26",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20Antidote"
@@ -5101,9 +5351,10 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8d/25/b0/8d25b043-c49f-d459-cda4-7d4a6bddff19/cover.jpg/200x200bb.jpg",
      "genre": "Tamil",
      "released": "2026-10-24",
-     "album": "Aeroplane (From \"Think Indie\")",
-     "isrc": "INT202607447",
-     "deezer": "https://www.deezer.com/track/4356614042",
+     "album": "",
+     "n_countries": 1,
+     "isrc": "",
+     "deezer": "",
      "spotify": "https://open.spotify.com/search/Paal%20Dabba%20Aeroplane%20%28From%20%22Think%20Indie%22%29"
     },
     {
@@ -5116,6 +5367,7 @@
      "genre": "Tamil",
      "released": "2026-10-19",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Sai%20Abhyankkar%2C%20Tippu%20%26%20Arun%20Srinivasan%20Veezha%20Veera%20%28From%20%22OM%20Chapter%201%3A%20Udhiram%20%20-%20The%20Blood%20Wood%22%29%20%5BTamil%5D"
@@ -5130,6 +5382,7 @@
      "genre": "Music",
      "released": "2026-11-27",
      "album": "",
+     "n_countries": 1,
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20Brownie"
@@ -5137,12 +5390,14 @@
    ],
    "only_total": 50,
    "chart_total": 50,
-   "only_label": "On the India chart, and on no other country's chart we read (no city-level chart exists, so this is the India-level version of the same idea)",
+   "multi_country": 0,
+   "only_label": "On the India chart, and on no other country's chart we read",
    "artists": [
     {
      "id": "612232b6-85c0-48c7-a28e-456e1e6cdfd7",
      "name": "Chaar Diwaari",
      "type": "Person",
+     "dis": "",
      "fans": 247,
      "albums": 21,
      "deezer": "https://www.deezer.com/artist/151385162",
@@ -5156,6 +5411,7 @@
      "id": "7d933307-7a81-4afe-bff5-9473e396bd0d",
      "name": "Frappe Ash",
      "type": "Person",
+     "dis": "Indian artist",
      "fans": 73,
      "albums": 37,
      "deezer": "https://www.deezer.com/artist/10818036",
@@ -5169,6 +5425,7 @@
      "id": "7b3d1c06-5280-40b2-8787-423977a28e8e",
      "name": "The Bristles",
      "type": "Group",
+     "dis": "Indie rock band from New Delhi, India",
      "fans": 42,
      "albums": 24,
      "deezer": "https://www.deezer.com/artist/384192",
@@ -5182,6 +5439,7 @@
      "id": "4e478f4f-a1e5-4ac9-84a3-f58f5c6454ab",
      "name": "Bloodywood",
      "type": "Group",
+     "dis": "Indian folk metal band from New Delhi",
      "fans": 30264,
      "albums": 14,
      "deezer": "https://www.deezer.com/artist/11562565",
@@ -5192,22 +5450,10 @@
      }
     },
     {
-     "id": "889947a7-b337-4d74-804a-446bdb708167",
-     "name": "Vardaan Arora",
-     "type": "Person",
-     "fans": 132,
-     "albums": 31,
-     "deezer": "https://www.deezer.com/artist/10689657",
-     "latest": {
-      "title": "Pretty Please",
-      "date": "2024-09-27",
-      "type": "Single"
-     }
-    },
-    {
      "id": "6011a648-f3a2-4bb3-82da-1668f73c854e",
      "name": "Bhuvan Bam",
      "type": "Person",
+     "dis": "",
      "fans": 197,
      "albums": 20,
      "deezer": "https://www.deezer.com/artist/10962392",
@@ -5218,9 +5464,24 @@
      }
     },
     {
+     "id": "2cd0cdf4-8a57-468a-a882-7ce0322ad9be",
+     "name": "ATREOUS",
+     "type": "Person",
+     "dis": "",
+     "fans": 27,
+     "albums": 33,
+     "deezer": "https://www.deezer.com/artist/71888112",
+     "latest": {
+      "title": "We Are Legends",
+      "date": "2022-05-06",
+      "type": "Single"
+     }
+    },
+    {
      "id": "30e940d4-a5b6-45b6-81f4-3bdd411c6d26",
      "name": "Amit Bhadana",
      "type": "Person",
+     "dis": "",
      "fans": 74,
      "albums": 21,
      "deezer": "https://www.deezer.com/artist/58798892",
@@ -5231,22 +5492,10 @@
      }
     },
     {
-     "id": "250f3fd4-a7cf-4b5c-8eb2-a8c9c570613c",
-     "name": "Aceaxe",
-     "type": "Person",
-     "fans": 963,
-     "albums": 8,
-     "deezer": "https://www.deezer.com/artist/9284578",
-     "latest": {
-      "title": "Chasing Love",
-      "date": "2017-03-15",
-      "type": "Single"
-     }
-    },
-    {
      "id": "5d206b42-409b-47e5-a4eb-2527b5d0e28e",
      "name": "Wasifuddin Dagar",
      "type": "Person",
+     "dis": "",
      "fans": 44,
      "albums": 4,
      "deezer": "https://www.deezer.com/artist/110016",
@@ -5257,22 +5506,10 @@
      }
     },
     {
-     "id": "b16b4e49-5e99-446e-9bd6-212d7997c484",
-     "name": "1833 AD",
-     "type": "Group",
-     "fans": 33,
-     "albums": 1,
-     "deezer": "https://www.deezer.com/artist/5734854",
-     "latest": {
-      "title": "My Dark Symphony",
-      "date": "2012",
-      "type": "Album"
-     }
-    },
-    {
      "id": "268c7476-4287-4a72-901f-209daab3f4f4",
      "name": "Them Clones",
      "type": "Group",
+     "dis": "",
      "fans": 113,
      "albums": 1,
      "deezer": "https://www.deezer.com/artist/3614571",
@@ -5286,6 +5523,7 @@
      "id": "34ed22a5-add4-41d6-8538-f303cf277343",
      "name": "Asad Ali Khan",
      "type": "Person",
+     "dis": "Indian rudra veena player",
      "fans": 158,
      "albums": 28,
      "deezer": "https://www.deezer.com/artist/98011",
@@ -5299,11 +5537,11 @@
    "artists_label": "Artists MusicBrainz places in Delhi, ranked by Deezer listeners",
    "lines": [
     {
-     "line": "ਅਸਲਾ ਤੇ rifle'an ਆਂ ਪੀਰ, ਸੋਹਣੀਏ",
-     "track": "Louie V (feat. Gurlez Akhtar)",
-     "artist": "Cheema Y & Gur Sidhu",
-     "apple_url": "https://music.apple.com/in/album/louie-v-feat-gurlez-akhtar/6838298907?i=6838299173",
-     "link": "https://lrclib.net/search?q=Cheema+Y+%26+Gur+Sidhu+Louie+V+%28feat.+Gurlez+Akhtar%29"
+     "line": "ரதிமா, ஏ ரதிமா, முட்டிக்கிச்சு நெஞ்சோரமா",
+     "track": "Radhimaa (feat. Sai Smriti) [From \"Think Indie\"]",
+     "artist": "Sai Abhyankkar, Nargis Teji, Asma Teji & Vivek",
+     "apple_url": "https://music.apple.com/in/album/radhimaa-feat-sai-smriti-from-think-indie/6804643156?i=6804643315",
+     "link": "https://lrclib.net/search?q=Sai+Abhyankkar%2C+Nargis+Teji%2C+Asma+Teji+%26+Vivek+Radhimaa+%28feat.+Sai+Smriti%29+%5BFrom+%22Think+Indie%22%5D"
     },
     {
      "line": "يا ويلي rock'u-யா صاحبي سيد العرب",
