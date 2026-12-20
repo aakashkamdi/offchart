@@ -374,6 +374,9 @@ def build():
         pool.setdefault(r["key"], r["song"])
     for s in india_songs:
         pool.setdefault(song_key(s["artist"], s["title"]), s)
+    spread = {r["key"]: r["n"] for r in world_rows}
+    for k, song in pool.items():
+        song["n_countries"] = spread.get(k, 1)
     keys = list(pool.keys())
     log("enriching %d songs" % len(keys))
     got = pmap(lambda k: deezer_track(pool[k]["artist"], pool[k]["title"]), keys, workers=8)
@@ -413,16 +416,16 @@ def build():
                     for s in india_songs]
             chart_label = "Apple Music Top 50: India"
             chart_source = "Apple Music India chart"
-            only = [r for r in rows if r["key"] not in world_keys]
-            only_label = "On the India chart, absent from the world list"
+            only = [r for r in rows if r["song"].get("n_countries", 1) <= 1]
+            only_label = "On the India chart, and on no other country's chart we read"
         else:
             rows = [{"key": song_key(s["artist"], s["title"]), "song": s, "rank": s["rank"]}
                     for s in india_songs]
             chart_label = ("India-wide chart. No %s city chart is published anywhere "
                            "free, so this is the nearest real data" % place["name"])
             chart_source = "Apple Music India chart"
-            only = [r for r in rows if r["key"] not in world_keys]
-            only_label = "On the India chart, absent from the world list"
+            only = [r for r in rows if r["song"].get("n_countries", 1) <= 1]
+            only_label = "On the India chart, and on no other country's chart we read"
 
         off = {"world": 0, "india": 0, "pune": 4, "mumbai": 8, "delhi": 12}.get(slug, 0)
         lines = []
@@ -473,6 +476,7 @@ def build():
             "songs": [r["song"] for r in rows],
             "only": [r["song"] for r in only[:cap]],
             "only_total": len(only), "chart_total": len(rows),
+            "multi_country": sum(1 for r in rows if r["song"].get("n_countries", 1) > 1),
             "only_label": only_label,
             "artists": artists, "artists_label": artists_label,
             "lines": lines,
