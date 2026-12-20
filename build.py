@@ -10,6 +10,8 @@ Sources
   Deezer public API           ISRC + artist listener counts (free, no key)
   MusicBrainz                 artists by area, latest release (free, no key)
   LRCLIB                      one lyric line (free, no key)
+  iTunes lookup               30 second previews (free, no key)
+  YouTube search page         video ids, unofficial: a public page, not an API
 """
 
 import functools
@@ -68,7 +70,7 @@ def _cache_path(url):
     return os.path.join(CACHE, key + ".json")
 
 
-def get_json(url, headers=None, tries=4, timeout=35, polite=0.0):
+def get_json(url, headers=None, tries=4, timeout=35, polite=0.0, parse=json.loads):
     if USE_CACHE:
         p = _cache_path(url)
         if os.path.exists(p):
@@ -86,7 +88,7 @@ def get_json(url, headers=None, tries=4, timeout=35, polite=0.0):
             req = urllib.request.Request(url, headers=hdrs)
             with urllib.request.urlopen(req, timeout=timeout) as r:
                 body = r.read().decode("utf-8", "replace")
-            data = json.loads(body)
+            data = parse(body)
             if USE_CACHE:
                 os.makedirs(CACHE, exist_ok=True)
                 with open(_cache_path(url), "w", encoding="utf-8") as f:
@@ -253,6 +255,34 @@ def lrclib_line(artist, title):
                 "artist": rec.get("artistName", artist),
                 "instrumental": bool(rec.get("instrumental"))}
     return None
+
+
+def itunes_previews(songs):
+    """A 30 second preview per song: one batched iTunes lookup per storefront."""
+    by_cc = {}
+    for s in songs:
+        m = re.search(r"music\.apple\.com/(\w\w)/", s.get("apple_url", ""))
+        if m and s.get("apple_id"):
+            by_cc.setdefault(m.group(1), []).append(s)
+    for cc, group in by_cc.items():
+        d = get_json("https://itunes.apple.com/lookup?id=%s&country=%s"
+                     % (",".join(s["apple_id"] for s in group), cc), tries=2)
+        got = {str(r.get("trackId")): r for r in (d or {}).get("results", [])}
+        for s in group:
+            s["preview"] = got.get(s["apple_id"], {}).get("previewUrl", "")
+
+
+def yt_first_video(html):
+    m = re.search(r'"videoRenderer":\{"videoId":"([\w-]{11})"', html)
+    return m.group(1) if m else ""
+
+
+def youtube_id(artist, title):
+    """The first video YouTube's public search page returns for artist + title.
+    Unofficial: no key and no promise it keeps working, so an empty answer is normal."""
+    url = "https://www.youtube.com/results?" + urllib.parse.urlencode(
+        {"search_query": "%s %s" % (artist, title)})
+    return get_json(url, tries=2, polite=1.0, parse=yt_first_video) or ""
 
 
 def deezer_artist(name):
@@ -444,6 +474,21 @@ def build():
     for k in keys:
         pool[k]["gender"] = credit_gender(pool[k]["artist"])
 
+    # ---- previews, and YouTube ids kept between runs so a day only looks up new songs
+    itunes_previews(pool.values())
+    yt_path = os.path.join(DATA, "youtube.json")
+    yt = {}
+    if os.path.exists(yt_path):
+        with open(yt_path, encoding="utf-8") as f:
+            yt = json.load(f)
+    log("youtube ids: %d to look up" % sum(1 for k in keys if not yt.get(k)))
+    for k in keys:
+        if not yt.get(k):
+            yt[k] = youtube_id(pool[k]["artist"], pool[k]["title"])
+        pool[k]["youtube"] = yt[k]
+    with open(yt_path, "w", encoding="utf-8") as f:
+        json.dump({k: v for k, v in sorted(yt.items()) if v}, f, ensure_ascii=False, indent=1)
+
     # ---- one lyric line for the top of each chart, once
     targets = {}
     for r in world_rows[:12]:
@@ -585,10 +630,30 @@ def write_exports(p):
 
 # ---------------------------------------------------------------- site
 
+ROW_FIELDS = ("artist", "title", "artwork", "apple_url", "spotify", "youtube", "preview")
+
+
+def one_click(songs):
+    """The one-click buttons for a list: open it on YouTube, keep it in My playlist."""
+    # unofficial: YouTube turns this URL into a playlist of up to 50 videos, no key
+    ids = [s["youtube"] for s in songs if s.get("youtube")][:50]
+    yt = ('<a class="btn" href="https://www.youtube.com/watch_videos?video_ids=%s" '
+          'target="_blank" rel="noopener">Open as YouTube playlist</a>' % ",".join(ids)
+          if len(ids) > 1 else "")
+    return yt + '<button class="btn ghost" data-addall>Add all to my playlist</button>'
+
+
 def track_rows(songs, show_rank=True, limit=None):
     out = []
     for i, s in enumerate(songs[:limit] if limit else songs, start=1):
         art_url = s.get("artwork", "")
+        img = ('<img src="%s" alt="" loading="lazy" width="52" height="52">' % esc(art_url)
+               if art_url else '')
+        if s.get("preview"):
+            cov = ('<button class="cov" data-preview="%s" aria-label="Play a 30 second '
+                   'preview of %s">%s</button>' % (esc(s["preview"]), esc(s["title"]), img))
+        else:
+            cov = '<span class="cov">%s</span>' % img
         links = []
         if s.get("apple_url"):
             links.append('<a class="lnk" href="%s" target="_blank" rel="noopener">Apple</a>'
@@ -596,15 +661,20 @@ def track_rows(songs, show_rank=True, limit=None):
         if s.get("spotify"):
             links.append('<a class="lnk" href="%s" target="_blank" rel="noopener">Spotify</a>'
                          % esc(s["spotify"]))
+        if s.get("youtube"):
+            links.append('<a class="lnk" href="https://www.youtube.com/watch?v=%s" '
+                         'target="_blank" rel="noopener">YouTube</a>' % esc(s["youtube"]))
+        links.append('<button class="add" aria-label="Add %s to my playlist">+</button>'
+                     % esc(s["title"]))
         meta = " &middot; ".join(x for x in [esc(s.get("genre", "")),
                                              esc(s.get("released", "")[:4]),
                                              esc(s.get("gender", ""))] if x)
         out.append(
-            '<li class="tr%s">' % ('' if show_rank else ' norank')
+            '<li class="tr%s" data-s="%s">' % (
+                '' if show_rank else ' norank',
+                esc(json.dumps({k: s.get(k, "") for k in ROW_FIELDS})))
             + ('<span class="rk">%d</span>' % i if show_rank else '')
-            + '<span class="cov">%s</span>' % (
-                '<img src="%s" alt="" loading="lazy" width="52" height="52">' % esc(art_url)
-                if art_url else '')
+            + cov
             + '<span class="tx"><span class="ti">%s</span><span class="ar">%s</span>'
               '<span class="mt">%s</span></span>' % (esc(s["title"]), esc(s["artist"]), meta)
             + '<span class="lk">%s</span>' % "".join(links)
@@ -706,7 +776,9 @@ def page_shell(title, desc, body, active, root="", extra_script=""):
   free, public data, refreshed by a scheduled job, and nothing here is guessed.</p>
   <p><strong>Where it comes from.</strong> Charts: Apple Music country charts (marketing
   tools feed). Track metadata and ISRC: Deezer. Artist places, gender and releases: MusicBrainz.
-  Lyric lines: LRCLIB. No account, no key, no paid tier.</p>
+  Lyric lines: LRCLIB. Previews: iTunes lookup. YouTube links: the first result of a
+  public YouTube search, unofficial and now and then the wrong video. No account, no
+  key, no paid tier.</p>
   <p><strong>What does not exist.</strong> No city-level listening chart is published for
   any Indian city, and no state-level chart exists at all, free or paid. City pages say so
   rather than inventing a number. Spotify and Apple links are search links unless noted.</p>
@@ -910,8 +982,9 @@ def render_site(payload):
     {track_rows(p['songs'], limit=30)}
   </ul>
   <div class="ex" data-slug="{slug}">
-    <button class="btn" data-copy="txt">Copy tracklist</button>
-    <button class="btn" data-copy="csv">Copy CSV (ISRC)</button>
+    {one_click(p['songs'][:30])}
+    <button class="btn ghost" data-copy="txt">Copy tracklist</button>
+    <button class="btn ghost" data-copy="csv">Copy CSV (ISRC)</button>
     <a class="btn ghost" href="{root}export/{slug}.m3u" download>Download m3u</a>
     <a class="btn ghost" href="{root}export/{slug}.csv" download>CSV file</a>
   </div>
@@ -1002,7 +1075,22 @@ def render_playlists(playlists):
   same scheduled run. Nothing is hand-curated and nothing needs an account. Take the m3u
   or the CSV into whatever you listen on, or copy the tracklist.</p>
 </section>
-<section class="grid">{''.join(cards)}</section>
+<section class="block" id="mine">
+  <div class="bh">
+    <h2>My playlist</h2>
+    <span class="cnt" id="mine-count">0 songs</span>
+  </div>
+  <p class="bl">Press + on any track on this site, or Add all on any list, and it lands
+  here. It is kept in this browser only: no account, nothing uploaded.</p>
+  <ul class="tracks" id="mine-out"></ul>
+  <div class="ex" id="mine-actions" hidden>
+    <a class="btn" id="mine-yt" target="_blank" rel="noopener">Open as YouTube playlist</a>
+    <button class="btn ghost" id="mine-copy">Copy tracklist</button>
+    <a class="btn ghost" id="mine-m3u" download="offchart-my-playlist.m3u">Download m3u</a>
+    <button class="btn ghost" id="mine-clear">Clear</button>
+  </div>
+</section>
+<section class="grid" style="margin-top:36px">{''.join(cards)}</section>
 """
     write_page(os.path.join("playlists", "index.html"), page_shell(
         "Playlists - offchart",
@@ -1026,12 +1114,14 @@ def render_playlists(playlists):
   </div>
   <ul class="tracks">{track_rows(pl['songs'])}</ul>
   <div class="ex" data-slug="playlist-{slug}">
-    <button class="btn" data-copy="txt">Copy tracklist</button>
-    <button class="btn" data-copy="csv">Copy CSV (ISRC)</button>
+    {one_click(pl['songs'])}
+    <button class="btn ghost" data-copy="txt">Copy tracklist</button>
+    <button class="btn ghost" data-copy="csv">Copy CSV (ISRC)</button>
     <a class="btn ghost" href="/export/playlist-{slug}.m3u" download>Download m3u</a>
     <a class="btn ghost" href="/export/playlist-{slug}.csv" download>CSV file</a>
   </div>
-  <p class="bl" style="margin-top:18px">Import: most players take an m3u or a CSV with
+  <p class="bl" style="margin-top:18px">One click opens the list on YouTube as a playlist,
+  where your own account can save it. Elsewhere: most players take an m3u or a CSV with
   ISRC. Nothing is saved to an account from here, because that would need a login.</p>
 </section>
 """
@@ -1078,7 +1168,9 @@ def render_engine(payload, playlists):
   <p class="bl" id="eng-status">Waiting for a seed.</p>
   <ul class="tracks" id="eng-out"></ul>
   <div class="ex" id="eng-actions" hidden>
-    <button class="btn" id="eng-copy">Copy tracklist</button>
+    <a class="btn" id="eng-yt" target="_blank" rel="noopener" hidden>Open as YouTube playlist</a>
+    <button class="btn ghost" data-addall>Add all to my playlist</button>
+    <button class="btn ghost" id="eng-copy">Copy tracklist</button>
     <a class="btn ghost" id="eng-m3u" download>Download m3u</a>
   </div>
 </section>

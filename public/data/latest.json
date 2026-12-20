@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T19:53:09+00:00",
+ "generated": "2026-12-20T20:01:59+00:00",
  "countries": [
   {
    "code": "us",
@@ -105,7 +105,9 @@
      "isrc": "USSM19400325",
      "deezer": "https://www.deezer.com/track/62710442",
      "spotify": "https://open.spotify.com/search/Mariah%20Carey%20All%20I%20Want%20for%20Christmas%20Is%20You",
-     "gender": "female"
+     "gender": "female",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/df/93/49/df93491d-65a6-bb2d-eb03-9ad3b3d62438/mzaf_10792594730801509593.plus.aac.p.m4a",
+     "youtube": "aAkMkVFwAoo"
     },
     {
      "rank": 10,
@@ -121,7 +123,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Wham%21%20Last%20Christmas%20%28Single%20Version%29",
-     "gender": ""
+     "gender": "",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0a/59/f2/0a59f205-382d-f0a0-32ac-e7a61ad840d0/mzaf_7929677222644259686.plus.aac.p.m4a",
+     "youtube": "E8gmARGvPlI"
     },
     {
      "rank": 39,
@@ -137,7 +141,9 @@
      "isrc": "FR6P12602660",
      "deezer": "https://www.deezer.com/track/4342358342",
      "spotify": "https://open.spotify.com/search/Justice%2C%20SZA%2C%20King%20Gizzard%20%26%20The%20Lizard%20Wizard%20%26%20Tame%20Impala%20Flower%20In%20A%20Hurricane",
-     "gender": "female + male"
+     "gender": "female + male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6b/db/77/6bdb7742-9e6d-88b1-f950-8e4647a54873/mzaf_6079466096977070813.plus.aac.p.m4a",
+     "youtube": "5dPwBWvmcbQ"
     },
     {
      "rank": 2,
@@ -153,7 +159,9 @@
      "isrc": "USQX91202128",
      "deezer": "https://www.deezer.com/track/62470888",
      "spotify": "https://open.spotify.com/search/Bobby%20Helms%20Jingle%20Bell%20Rock",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/02/9c/34/029c34a9-7dd3-497d-2069-7d08c21c3641/mzaf_11113220787373983410.plus.aac.p.m4a",
+     "youtube": "ZnDmmiiFSUU"
     },
     {
      "rank": 12,
@@ -169,7 +177,9 @@
      "isrc": "USUM71417401",
      "deezer": "https://www.deezer.com/track/90728983",
      "spotify": "https://open.spotify.com/search/Ariana%20Grande%20Santa%20Tell%20Me",
-     "gender": "female"
+     "gender": "female",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6b/d2/1d/6bd21d64-998e-592a-2b7e-f1a42674ce80/mzaf_1649361025127586646.plus.aac.p.m4a",
+     "youtube": "nlR0MkrRklg"
     },
     {
      "rank": 13,
@@ -185,7 +195,9 @@
      "isrc": "USRE11100700",
      "deezer": "https://www.deezer.com/track/1934770197",
      "spotify": "https://open.spotify.com/search/Michael%20Bubl%C3%A9%20It%27s%20Beginning%20To%20Look%20a%20Lot%20Like%20Christmas",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ff/95/6a/ff956a33-6a60-935a-f33f-3152fbb452fe/mzaf_869252610755700544.plus.aac.p.m4a",
+     "youtube": "QJ5DOWPGxwg"
     },
     {
      "rank": 3,
@@ -201,7 +213,9 @@
      "isrc": "GBCTA1300103",
      "deezer": "https://www.deezer.com/track/71785634",
      "spotify": "https://open.spotify.com/search/Kelly%20Clarkson%20Underneath%20the%20Tree",
-     "gender": "female"
+     "gender": "female",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fe/fc/0b/fefc0ba6-d406-fd6d-d52f-1a1b2f73625b/mzaf_9004761021113762981.plus.aac.p.m4a",
+     "youtube": "EM2Fnp_qnE8"
     },
     {
      "rank": 4,
@@ -217,7 +231,9 @@
      "isrc": "USSM10905166",
      "deezer": "https://www.deezer.com/track/13072996",
      "spotify": "https://open.spotify.com/search/The%20Ronettes%20Sleigh%20Ride",
-     "gender": ""
+     "gender": "",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3d/4f/63/3d4f631b-6e1e-8247-cf5d-d972388f828f/mzaf_864827785457744084.plus.aac.p.m4a",
+     "youtube": "DkXIJe8CaIc"
     },
     {
      "rank": 49,
@@ -233,7 +249,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Sia%20Snowman",
-     "gender": "female"
+     "gender": "female",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2e/4c/43/2e4c43fb-efc6-4ea4-ffd2-141511e9a69e/mzaf_11409859438872626218.plus.aac.p.m4a",
+     "youtube": "gset79KMmt0"
     },
     {
      "rank": 8,
@@ -249,7 +267,9 @@
      "isrc": "USCA25900140",
      "deezer": "https://www.deezer.com/track/4304510",
      "spotify": "https://open.spotify.com/search/Dean%20Martin%20Let%20It%20Snow%21%20Let%20It%20Snow%21%20Let%20It%20Snow%21",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9b/71/7f/9b717f87-132f-4430-df30-ed110e362a60/mzaf_16398154185544131298.plus.aac.p.m4a",
+     "youtube": "Rnil5LyK_B0"
     },
     {
      "rank": 9,
@@ -265,7 +285,9 @@
      "isrc": "USSM16300086",
      "deezer": "https://www.deezer.com/track/585967",
      "spotify": "https://open.spotify.com/search/Andy%20Williams%20It%27s%20the%20Most%20Wonderful%20Time%20of%20the%20Year",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5e/7d/09/5e7d0912-1ce7-02bf-693b-c8e245d7b2f2/mzaf_14687228899021299883.plus.aac.p.m4a",
+     "youtube": "AN_R4pR1hck"
     },
     {
      "rank": 43,
@@ -281,7 +303,9 @@
      "isrc": "GBAHS2101360",
      "deezer": "https://www.deezer.com/track/1568002692",
      "spotify": "https://open.spotify.com/search/Ed%20Sheeran%20%26%20Elton%20John%20Merry%20Christmas",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b4/6a/a3/b46aa311-549e-2a44-775f-a28690525a69/mzaf_12409963967713336352.plus.aac.p.m4a",
+     "youtube": "Q_yuO8UNGmY"
     },
     {
      "rank": 33,
@@ -297,7 +321,9 @@
      "isrc": "USUG12607940",
      "deezer": "https://www.deezer.com/track/4208859922",
      "spotify": "https://open.spotify.com/search/KAROL%20G%2C%20Judeline%20%26%20rusowsky%20BbY%20WOW",
-     "gender": "female + male"
+     "gender": "female + male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f3/08/da/f308da3d-00cc-7682-7be9-87cb882f4ea5/mzaf_129115212197250565.plus.aac.p.m4a",
+     "youtube": "ckPbVDXw9Gc"
     },
     {
      "rank": 14,
@@ -313,7 +339,9 @@
      "isrc": "GBAMB9500053",
      "deezer": "https://www.deezer.com/track/1124124",
      "spotify": "https://open.spotify.com/search/Elton%20John%20Step%20into%20Christmas",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/98/0e/eb/980eeb9a-8497-0898-36d6-d59d03d7d464/mzaf_15178655706274676952.plus.aac.p.m4a",
+     "youtube": "IbRtGMm96F8"
     },
     {
      "rank": 24,
@@ -329,7 +357,9 @@
      "isrc": "USRC17002573",
      "deezer": "https://www.deezer.com/track/991049",
      "spotify": "https://open.spotify.com/search/Jos%C3%A9%20Feliciano%20Feliz%20Navidad",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f3/d0/ba/f3d0ba5b-10d3-5c9c-1d08-c995412e0ff8/mzaf_9340026112499486674.plus.aac.p.m4a",
+     "youtube": "N8NcQzMQN_U"
     },
     {
      "rank": 15,
@@ -345,7 +375,9 @@
      "isrc": "USUM71116290",
      "deezer": "https://www.deezer.com/track/14309710",
      "spotify": "https://open.spotify.com/search/Justin%20Bieber%20Mistletoe",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/80/38/8f/80388fe0-4216-8c97-7418-6f7bc3f99dff/mzaf_169641992222543390.plus.aac.p.m4a",
+     "youtube": "LUjn3RpkcKY"
     },
     {
      "rank": 50,
@@ -361,7 +393,9 @@
      "isrc": "USUG12601729",
      "deezer": "https://www.deezer.com/track/4078104981",
      "spotify": "https://open.spotify.com/search/Olivia%20Rodrigo%20the%20cure",
-     "gender": "female"
+     "gender": "female",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a5/bc/1e/a5bc1e73-55d7-3835-4020-cb005f8a3b3d/mzaf_15167349291907334066.plus.aac.p.m4a",
+     "youtube": "tdbVBDUZrjY"
     },
     {
      "rank": 5,
@@ -377,7 +411,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Brenda%20Lee%20Rockin%27%20Around%20the%20Christmas%20Tree%20%28Single%29",
-     "gender": "female"
+     "gender": "female",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b6/ff/a3/b6ffa3d2-5ec6-18fe-d003-fc3f9a6dcb4b/mzaf_2762704732138933406.plus.aac.p.m4a",
+     "youtube": "TFsZy9t-qDc"
     },
     {
      "rank": 40,
@@ -393,7 +429,9 @@
      "isrc": "GBUM72503089",
      "deezer": "https://www.deezer.com/track/3503857201",
      "spotify": "https://open.spotify.com/search/Olivia%20Dean%20Man%20I%20Need",
-     "gender": "female"
+     "gender": "female",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/42/bb/5b/42bb5b21-2550-6205-bf3c-334b0e7d6199/mzaf_17462928687872215879.plus.aac.p.m4a",
+     "youtube": "oIv_Y2RPQ_A"
     },
     {
      "rank": 47,
@@ -409,7 +447,9 @@
      "isrc": "USRC12601916",
      "deezer": "https://www.deezer.com/track/4350411742",
      "spotify": "https://open.spotify.com/search/Tate%20McRae%20Housewife",
-     "gender": "female"
+     "gender": "female",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/05/27/d4/0527d4f3-f6af-1ef8-6a32-25477b7b00ba/mzaf_18270786579537755861.plus.aac.p.m4a",
+     "youtube": "YqqdkQ6utR0"
     },
     {
      "rank": 27,
@@ -425,7 +465,9 @@
      "isrc": "USRE11100705",
      "deezer": "https://www.deezer.com/track/2502270181",
      "spotify": "https://open.spotify.com/search/Michael%20Bubl%C3%A9%20Holly%20Jolly%20Christmas",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/72/4d/5e/724d5e08-4716-0e0d-c6e4-29ad96c221ad/mzaf_18290842219730479133.plus.aac.p.m4a",
+     "youtube": "Dkq3LD-4pmM"
     },
     {
      "rank": 17,
@@ -441,7 +483,9 @@
      "isrc": "USEE11300376",
      "deezer": "https://www.deezer.com/track/68099545",
      "spotify": "https://open.spotify.com/search/Eagles%20Please%20Come%20Home%20for%20Christmas",
-     "gender": ""
+     "gender": "",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a3/00/52/a300520d-b9ac-b183-4d62-609eead2ae8a/mzaf_971530123396638269.plus.aac.p.m4a",
+     "youtube": "7Rv3wfwIVBc"
     },
     {
      "rank": 25,
@@ -457,7 +501,9 @@
      "isrc": "USMO16782670",
      "deezer": "https://www.deezer.com/track/540195712",
      "spotify": "https://open.spotify.com/search/Stevie%20Wonder%20What%20Christmas%20Means%20To%20Me",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/46/27/8f/46278f52-75d6-22d0-d54d-bca699969660/mzaf_13857087916508257919.plus.aac.p.m4a",
+     "youtube": "wtgGBgpNcIo"
     },
     {
      "rank": 29,
@@ -473,7 +519,9 @@
      "isrc": "USUG11904285",
      "deezer": "https://www.deezer.com/track/825783572",
      "spotify": "https://open.spotify.com/search/Taylor%20Swift%20Christmas%20Tree%20Farm",
-     "gender": "female"
+     "gender": "female",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b8/8e/9a/b88e9a9f-f155-cfc7-619a-fc76d13bbb9d/mzaf_3447832727128002030.plus.aac.p.m4a",
+     "youtube": "mN3rDTAdM2o"
     },
     {
      "rank": 16,
@@ -489,7 +537,9 @@
      "isrc": "USSM12504190",
      "deezer": "https://www.deezer.com/track/3602074142",
      "spotify": "https://open.spotify.com/search/Ella%20Langley%20Choosin%27%20Texas",
-     "gender": "female"
+     "gender": "female",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/38/49/4c/38494cb4-f9e0-1db4-0b84-8c478cb55390/mzaf_4251933786704889664.plus.aac.p.m4a",
+     "youtube": "hLOheGDwD_0"
     },
     {
      "rank": 22,
@@ -505,7 +555,9 @@
      "isrc": "GBBBM8400019",
      "deezer": "https://www.deezer.com/track/1036586",
      "spotify": "https://open.spotify.com/search/Wham%21%20Last%20Christmas",
-     "gender": ""
+     "gender": "",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/88/4e/30/884e30b6-0aca-aa0a-104e-00ad6871542f/mzaf_4599357113525773661.plus.aac.p.m4a",
+     "youtube": "E8gmARGvPlI"
     },
     {
      "rank": 6,
@@ -521,7 +573,9 @@
      "isrc": "USSM10309761",
      "deezer": "https://www.deezer.com/track/609537",
      "spotify": "https://open.spotify.com/search/Gene%20Autry%20Rudolph%20the%20Red-Nosed%20Reindeer",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ba/d3/3f/bad33fa8-b1f7-38b0-f5ec-54d1a11c2009/mzaf_17288501670485038322.plus.aac.p.m4a",
+     "youtube": "44bL90HP0Ys"
     },
     {
      "rank": 7,
@@ -537,7 +591,9 @@
      "isrc": "USCA29900551",
      "deezer": "https://www.deezer.com/track/4228126",
      "spotify": "https://open.spotify.com/search/Nat%20%22King%22%20Cole%20The%20Christmas%20Song%20%28Merry%20Christmas%20to%20You%29",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/89/af/fc/89affc00-0602-fb41-755f-125a7fc0d034/mzaf_15282982712191027477.plus.aac.p.m4a",
+     "youtube": "wKhRnZZ0cJI"
     },
     {
      "rank": 11,
@@ -553,7 +609,9 @@
      "isrc": "USUG11903894",
      "deezer": "https://www.deezer.com/track/796276052",
      "spotify": "https://open.spotify.com/search/Jonas%20Brothers%20Like%20It%27s%20Christmas",
-     "gender": ""
+     "gender": "",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/88/46/96/88469686-df97-ed5f-f77d-e0b9d145b4a5/mzaf_13808921652563433889.plus.aac.p.m4a",
+     "youtube": "tIyE3IrC7r0"
     },
     {
      "rank": 18,
@@ -569,7 +627,9 @@
      "isrc": "USSM10905172",
      "deezer": "https://www.deezer.com/track/13073002",
      "spotify": "https://open.spotify.com/search/Darlene%20Love%20Christmas%20%28Baby%20Please%20Come%20Home%29",
-     "gender": "female"
+     "gender": "female",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7c/e3/de/7ce3deef-72e9-1e44-dfed-94d0de893fbb/mzaf_14262259783583334773.plus.aac.p.m4a",
+     "youtube": "EQplj_kbMgs"
     },
     {
      "rank": 47,
@@ -585,7 +645,9 @@
      "isrc": "USAT22104760",
      "deezer": "https://www.deezer.com/track/1519413812",
      "spotify": "https://open.spotify.com/search/Kelly%20Clarkson%20%26%20Ariana%20Grande%20Santa%2C%20Can%27t%20You%20Hear%20Me",
-     "gender": "female"
+     "gender": "female",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/39/e6/c5/39e6c510-4719-9052-dc7c-8c8b4b9db16b/mzaf_8804767780901384610.plus.aac.p.m4a",
+     "youtube": "PPcpd-YBlGw"
     },
     {
      "rank": 30,
@@ -601,7 +663,9 @@
      "isrc": "USAT22604492",
      "deezer": "https://www.deezer.com/track/4209416002",
      "spotify": "https://open.spotify.com/search/Ashe%20Stop%20The%20Wedding%21",
-     "gender": "female"
+     "gender": "female",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f2/5b/f7/f25bf72b-3eaa-4f4e-76bd-00d5fd9ea2b9/mzaf_15368875546218592546.plus.aac.p.m4a",
+     "youtube": "nJ7RYGHIxcI"
     },
     {
      "rank": 25,
@@ -617,7 +681,9 @@
      "isrc": "GBUM72503087",
      "deezer": "https://www.deezer.com/track/3562948071",
      "spotify": "https://open.spotify.com/search/Olivia%20Dean%20So%20Easy%20%28To%20Fall%20In%20Love%29",
-     "gender": "female"
+     "gender": "female",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b3/0a/c0/b30ac06f-1b78-f579-8e72-e2fc9eb3a2c8/mzaf_7319723033619206839.plus.aac.p.m4a",
+     "youtube": "3sur4BmjQt8"
     },
     {
      "rank": 32,
@@ -633,7 +699,9 @@
      "isrc": "USMO17082641",
      "deezer": "https://www.deezer.com/track/4601779",
      "spotify": "https://open.spotify.com/search/Jackson%205%20Santa%20Claus%20Is%20Coming%20To%20Town",
-     "gender": ""
+     "gender": "",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a5/2c/f1/a52cf1a9-ba42-beb9-7dc3-8479b2ef4999/mzaf_15601335297301817617.plus.aac.p.m4a",
+     "youtube": "HhiUOCo8LYQ"
     },
     {
      "rank": 30,
@@ -649,7 +717,9 @@
      "isrc": "USUG12604763",
      "deezer": "https://www.deezer.com/track/4022917771",
      "spotify": "https://open.spotify.com/search/Drake%20Janice%20STFU",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a2/a3/18/a2a31893-76db-627e-0985-6c720be140b4/mzaf_4732841734320991384.plus.aac.p.m4a",
+     "youtube": ""
     },
     {
      "rank": 31,
@@ -665,7 +735,9 @@
      "isrc": "USSM10018214",
      "deezer": "https://www.deezer.com/track/1029920",
      "spotify": "https://open.spotify.com/search/Doris%20Day%20Here%20Comes%20Santa%20Claus%20%28Down%20Santa%20Claus%20Lane%29",
-     "gender": "female"
+     "gender": "female",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ca/b4/86/cab4860e-b1e9-f5d0-5981-83c86611fba4/mzaf_10427635365248350479.plus.aac.p.m4a",
+     "youtube": "PmeTI6CebUY"
     },
     {
      "rank": 48,
@@ -681,7 +753,9 @@
      "isrc": "QT4K42627327",
      "deezer": "https://www.deezer.com/track/4019797791",
      "spotify": "https://open.spotify.com/search/HUGEL%2C%20Imael%20Angel%20%26%20Ultra%20Nat%C3%A9%20Movin%27%20To%20The%20Sun",
-     "gender": "female + male"
+     "gender": "female + male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a9/d2/09/a9d209b4-55a5-67e8-2e15-949cb00e716d/mzaf_11935934741751979581.plus.aac.p.m4a",
+     "youtube": "n7QlUH0zrPg"
     },
     {
      "rank": 21,
@@ -697,7 +771,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/%E5%B1%B1%E4%B8%8B%E9%81%94%E9%83%8E%20%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9%E3%83%BB%E3%82%A4%E3%83%96",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3a/72/7c/3a727c14-7f99-aff2-fcdc-44dea5506156/mzaf_5022035355810449489.plus.aac.p.m4a",
+     "youtube": "1-xwxyHOyVw"
     },
     {
      "rank": 3,
@@ -713,7 +789,9 @@
      "isrc": "GBARL0801716",
      "deezer": "https://www.deezer.com/track/1132604282",
      "spotify": "https://open.spotify.com/search/Shakin%27%20Stevens%20Merry%20Christmas%20Everyone",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ac/39/71/ac397116-db0a-fdaf-00d5-23f0648c05c1/mzaf_10937831480077566253.plus.aac.p.m4a",
+     "youtube": "N-PyWfVkjZc"
     },
     {
      "rank": 3,
@@ -729,7 +807,9 @@
      "isrc": "ES03H2600033",
      "deezer": "https://www.deezer.com/track/3981853831",
      "spotify": "https://open.spotify.com/search/Quevedo%20%26%20Elvis%20Crespo%20LA%20GRACIOSA",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6a/2d/c2/6a2dc234-d6ae-cc90-66d4-f783bea14f5e/mzaf_2192027966791797708.plus.aac.p.m4a",
+     "youtube": "LZPLBSRnxSY"
     },
     {
      "rank": 5,
@@ -745,7 +825,9 @@
      "isrc": "GBAHT8703085",
      "deezer": "https://www.deezer.com/track/674162",
      "spotify": "https://open.spotify.com/search/The%20Pogues%20Fairytale%20of%20New%20York%20%28feat.%20Kirsty%20MacColl%29",
-     "gender": ""
+     "gender": "",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/43/f7/43/43f7439e-31e0-2272-c9ab-826bdcde4a86/mzaf_2610414247738613500.plus.aac.p.m4a",
+     "youtube": "j9jbdgZidu8"
     },
     {
      "rank": 10,
@@ -761,7 +843,9 @@
      "isrc": "GBAHS9904091",
      "deezer": "https://www.deezer.com/track/425956912",
      "spotify": "https://open.spotify.com/search/Chris%20Rea%20Driving%20Home%20for%20Christmas",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2f/20/ce/2f20ce56-ccc4-3fc6-1c94-3938f976b1a8/mzaf_12385550023208979964.plus.aac.p.m4a",
+     "youtube": "DDt3u2Ev1cI"
     },
     {
      "rank": 21,
@@ -777,7 +861,9 @@
      "isrc": "QMFME2696666",
      "deezer": "https://www.deezer.com/track/4439953081",
      "spotify": "https://open.spotify.com/search/Anuel%20AA%20Vuelve",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1f/c1/9c/1fc19cfe-7f24-9b8e-e626-478214c825ca/mzaf_5711188639157365114.plus.aac.p.m4a",
+     "youtube": "3juuih0WdH8"
     },
     {
      "rank": 12,
@@ -793,7 +879,9 @@
      "isrc": "GBF088400001",
      "deezer": "https://www.deezer.com/track/2261797",
      "spotify": "https://open.spotify.com/search/Band%20Aid%20Do%20They%20Know%20It%27s%20Christmas%3F%20%281984%20Version%29",
-     "gender": ""
+     "gender": "",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c6/71/40/c6714094-4515-ae90-e98a-025784bd1dd9/mzaf_9434244892187138848.plus.aac.p.m4a",
+     "youtube": "RH-xd5bPKTA"
     },
     {
      "rank": 13,
@@ -809,7 +897,9 @@
      "isrc": "QM6P42169803",
      "deezer": "https://www.deezer.com/track/1390823292",
      "spotify": "https://open.spotify.com/search/Bad%20Bunny%20Yonaguni",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/49/b9/6b/49b96b1c-aeee-7e22-ce0a-be17bab4a864/mzaf_5470366028981689473.plus.aac.p.m4a",
+     "youtube": "doLMt10ytHY"
     },
     {
      "rank": 14,
@@ -825,7 +915,9 @@
      "isrc": "GBAKW7301006",
      "deezer": "https://www.deezer.com/track/4093543081",
      "spotify": "https://open.spotify.com/search/Slade%20Merry%20Xmas%20Everybody",
-     "gender": ""
+     "gender": "",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/33/4a/5d/334a5d3b-76f5-c464-34d6-d8ba02b4774f/mzaf_16045216256200271084.plus.aac.p.m4a",
+     "youtube": "WM7M7zSMJcw"
     },
     {
      "rank": 49,
@@ -841,7 +933,9 @@
      "isrc": "USUG12603505",
      "deezer": "https://www.deezer.com/track/4115963491",
      "spotify": "https://open.spotify.com/search/SIENNA%20SPIRO%20Great%20Expectation",
-     "gender": "female"
+     "gender": "female",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/40/c1/d9/40c1d9be-697c-b5ee-e8ae-73fef69df41b/mzaf_7009964384917073301.plus.aac.p.m4a",
+     "youtube": "41ZHbyKS94g"
     },
     {
      "rank": 43,
@@ -857,7 +951,9 @@
      "isrc": "USSM17500461",
      "deezer": "https://www.deezer.com/track/571386662",
      "spotify": "https://open.spotify.com/search/Bruce%20Springsteen%20Santa%20Claus%20Is%20Comin%27%20to%20Town%20%28Live%20at%20C.W.%20Post%20College%2C%20Greenvale%2C%20NY%20-%20December%201975%29",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a3/a2/3b/a3a23bb1-0242-3bb4-76fa-058d7507f794/mzaf_16852466927974601006.plus.aac.p.m4a",
+     "youtube": "i7X3uzZv900"
     },
     {
      "rank": 17,
@@ -873,7 +969,9 @@
      "isrc": "USUM72606531",
      "deezer": "https://www.deezer.com/track/4192901122",
      "spotify": "https://open.spotify.com/search/Jamie%20Miller%20Babydoll",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4c/0f/a6/4c0fa6ea-c3d4-cfe3-8ceb-11dfffb2f53b/mzaf_131464960054833274.plus.aac.p.m4a",
+     "youtube": "HQoB61gvVOw"
     },
     {
      "rank": 42,
@@ -889,7 +987,9 @@
      "isrc": "GBUM72503308",
      "deezer": "https://www.deezer.com/track/3416737961",
      "spotify": "https://open.spotify.com/search/Sam%20Fender%20%26%20Olivia%20Dean%20Rein%20Me%20In",
-     "gender": "female + male"
+     "gender": "female + male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3c/4f/0d/3c4f0d98-9c3e-6c44-c796-e3ceb81a3f09/mzaf_3221627182838260274.plus.aac.p.m4a",
+     "youtube": "3triLkS0nq4"
     }
    ],
    "only": [
@@ -1017,7 +1117,9 @@
      "isrc": "GXLEL2633343",
      "deezer": "https://www.deezer.com/track/4300751422",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20MXRCI%20Ashke",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ab/d7/c0/abd7c047-6d91-8278-7e2d-29c8c861ba6b/mzaf_4654636851560936713.plus.aac.p.m4a",
+     "youtube": "Pd1yGW_g2T8"
     },
     {
      "rank": 2,
@@ -1110,7 +1212,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20Luxury",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/30/49/e4/3049e409-8724-20ce-9f8e-36d704cdfc11/mzaf_1160221507768938598.plus.aac.p.m4a",
+     "youtube": "214_iL5BQrI"
     },
     {
      "rank": 3,
@@ -1293,7 +1397,9 @@
      "isrc": "GXLEL2633343",
      "deezer": "https://www.deezer.com/track/4300751422",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20MXRCI%20Ashke",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ab/d7/c0/abd7c047-6d91-8278-7e2d-29c8c861ba6b/mzaf_4654636851560936713.plus.aac.p.m4a",
+     "youtube": "Pd1yGW_g2T8"
     },
     {
      "rank": 2,
@@ -1309,7 +1415,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20Luxury",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/30/49/e4/3049e409-8724-20ce-9f8e-36d704cdfc11/mzaf_1160221507768938598.plus.aac.p.m4a",
+     "youtube": "214_iL5BQrI"
     },
     {
      "rank": 3,
@@ -1325,7 +1433,9 @@
      "isrc": "GXLEL2633345",
      "deezer": "https://www.deezer.com/track/4300751442",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20MXRCI%20Straight%20Up",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/29/ab/17/29ab1762-e621-dcd1-45f9-cfea31d346e7/mzaf_6277928135385171838.plus.aac.p.m4a",
+     "youtube": "78iVnV4HU9Y"
     },
     {
      "rank": 4,
@@ -1341,7 +1451,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Shashwat%20Sachdev%2C%20Arijit%20Singh%2C%20Irshad%20Kamil%20%26%20Armaan%20Khan%20Gehra%20Hua",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/22/c7/61/22c761d0-9334-3d67-b1a2-fa2f5d03ac5a/mzaf_1459023243236221324.plus.aac.p.m4a",
+     "youtube": "2kvtJL8Keog"
     },
     {
      "rank": 5,
@@ -1357,7 +1469,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20On%20Top",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/de/8a/d6/de8ad640-b63a-4c66-7fe2-bd554b603890/mzaf_8128986367196844935.plus.aac.p.m4a",
+     "youtube": "aFWDOFg7X2A"
     },
     {
      "rank": 6,
@@ -1373,7 +1487,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Sachin-Jigar%2C%20Arijit%20Singh%2C%20Ed%20Sheeran%2C%20Madhubanti%20Bagchi%20%26%20Kumaar%20Tu%20Mil%20Jaaye%20%28From%20%22KING%22%29",
-     "gender": "female + male"
+     "gender": "female + male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bf/12/a1/bf12a140-0047-6e21-c6aa-ac41717e98cb/mzaf_2837695838683751140.plus.aac.p.m4a",
+     "youtube": "BPZkZpGMpXA"
     },
     {
      "rank": 7,
@@ -1389,7 +1505,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20Antidote",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/83/fd/0a/83fd0a07-7fc9-e07e-520f-ce8ca4327acc/mzaf_14841514026491120213.plus.aac.p.m4a",
+     "youtube": "GYRiW1LI6DI"
     },
     {
      "rank": 8,
@@ -1405,7 +1523,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20Brownie",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a2/09/28/a209283e-418b-9856-637e-3272e6b4ea65/mzaf_11325299167237205117.plus.aac.p.m4a",
+     "youtube": "RA6R22nedK0"
     },
     {
      "rank": 9,
@@ -1421,7 +1541,9 @@
      "isrc": "INT202607447",
      "deezer": "https://www.deezer.com/track/4356614042",
      "spotify": "https://open.spotify.com/search/Paal%20Dabba%20Aeroplane%20%28From%20%22Think%20Indie%22%29",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a5/75/b4/a575b413-0bbc-609a-ec4a-cfa725329eac/mzaf_11030545500268933846.plus.aac.p.m4a",
+     "youtube": "LT9kzvUfvsk"
     },
     {
      "rank": 10,
@@ -1437,7 +1559,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Sai%20Abhyankkar%2C%20Tippu%20%26%20Arun%20Srinivasan%20Veezha%20Veera%20%28From%20%22OM%20Chapter%201%3A%20Udhiram%20%20-%20The%20Blood%20Wood%22%29%20%5BTamil%5D",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6e/3f/60/6e3f6069-7c7b-07c0-9c9c-30200180552c/mzaf_10723764435175811110.plus.aac.p.m4a",
+     "youtube": "-ZnYdmreOrk"
     },
     {
      "rank": 11,
@@ -1453,7 +1577,9 @@
      "isrc": "USA2P2673547",
      "deezer": "https://www.deezer.com/track/4329040102",
      "spotify": "https://open.spotify.com/search/Rito%20Riba%20%26%20Siddhant%20Kaushal%20Dilruba%20Dilnasheen",
-     "gender": ""
+     "gender": "",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/31/32/9e/31329e93-cc60-df8c-152a-28cbe31c5e57/mzaf_11876332998341388059.plus.aac.p.m4a",
+     "youtube": "Ddm7VUgw5Vw"
     },
     {
      "rank": 12,
@@ -1469,7 +1595,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20Louie%20V%20%28feat.%20Gurlez%20Akhtar%29",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1b/fd/5b/1bfd5b4d-899b-0044-e173-38170c90f83c/mzaf_18266218034844482283.plus.aac.p.m4a",
+     "youtube": "9asQCHyZo_M"
     },
     {
      "rank": 13,
@@ -1485,7 +1613,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20Ikky%20For%20A%20Reason",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/88/c6/5b/88c65b26-c766-69d3-2603-4857e66903d4/mzaf_7154011662261729475.plus.aac.p.m4a",
+     "youtube": "-YlmnPh-6rE"
     },
     {
      "rank": 14,
@@ -1501,7 +1631,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Sai%20Abhyankkar%2C%20Nargis%20Teji%2C%20Asma%20Teji%20%26%20Vivek%20Radhimaa%20%28feat.%20Sai%20Smriti%29%20%5BFrom%20%22Think%20Indie%22%5D",
-     "gender": ""
+     "gender": "",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2e/a9/63/2ea9632f-7efc-4f92-e114-9f35acf6aacd/mzaf_14556452155563338848.plus.aac.p.m4a",
+     "youtube": "jR3rWCBeO6M"
     },
     {
      "rank": 15,
@@ -1517,7 +1649,9 @@
      "isrc": "IND292514769",
      "deezer": "https://www.deezer.com/track/4400433381",
      "spotify": "https://open.spotify.com/search/Sai%20Abhyankkar%20%26%20Thamizh%20Aadhavan%20FA%20FA%20FA%20%28From%20%22O.M%3A%20Operation%20Mole%22%29",
-     "gender": ""
+     "gender": "",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6f/e8/25/6fe8253b-eb6a-f4a9-8c04-6d9f2bae948a/mzaf_1737049833039329423.plus.aac.p.m4a",
+     "youtube": "AZ3U1PkKpYo"
     },
     {
      "rank": 16,
@@ -1533,7 +1667,9 @@
      "isrc": "QMFMG2667291",
      "deezer": "https://www.deezer.com/track/4433238511",
      "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20Baba%20Marley",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cf/84/24/cf8424b4-c971-571d-5a4b-6a20238f40b6/mzaf_17724053930642629505.plus.aac.p.m4a",
+     "youtube": "IOoPL_zmLqk"
     },
     {
      "rank": 17,
@@ -1549,7 +1685,9 @@
      "isrc": "INUM72500914",
      "deezer": "https://www.deezer.com/track/3505907491",
      "spotify": "https://open.spotify.com/search/Anuv%20Jain%20Arz%20Kiya%20Hai%20%20Coke%20Studio%20Bharat",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e7/37/24/e73724af-35c2-505c-5caa-9bb1b3b7c37c/mzaf_15804261838668939498.plus.aac.p.m4a",
+     "youtube": "bP8ATWCvqzw"
     },
     {
      "rank": 18,
@@ -1565,7 +1703,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Bintu%20Pabra%20%26%20Manisha%20Sharma%20Kya%20Baat%20Hai%20%28feat.%20Pranjal%20Dahiya%29",
-     "gender": ""
+     "gender": "",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f2/e7/09/f2e7091c-7852-ec9f-959f-7dbc899b2c35/mzaf_10468624709606355861.plus.aac.p.m4a",
+     "youtube": "uPEW0H0J-YQ"
     },
     {
      "rank": 19,
@@ -1581,7 +1721,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20Ikky%20I%20Really%20Do...",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d0/7d/37/d07d3767-640b-8ef5-bb09-3158add717d2/mzaf_5291182584280425882.plus.aac.p.m4a",
+     "youtube": "K9R7KcaettM"
     },
     {
      "rank": 20,
@@ -1597,7 +1739,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20Ikky%20Softly",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cf/8b/2c/cf8b2c02-308f-fc18-2923-f2ad53767189/mzaf_9192924391156277201.plus.aac.p.m4a",
+     "youtube": "cWMxCE2HTag"
     },
     {
      "rank": 21,
@@ -1613,7 +1757,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Niyam%20Tum%20Se%20Tum%20Tak",
-     "gender": ""
+     "gender": "",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0c/6b/d4/0c6bd4c5-2d76-d8c8-0b53-0ba44e33789d/mzaf_8699417771237482318.plus.aac.p.m4a",
+     "youtube": "im9GvHgQEsE"
     },
     {
      "rank": 22,
@@ -1629,7 +1775,9 @@
      "isrc": "QMFME2664386",
      "deezer": "https://www.deezer.com/track/4319474642",
      "spotify": "https://open.spotify.com/search/Anirudh%20Ravichander%20%26%20Super%20Subu%20One%20Name",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4a/9a/06/4a9a067b-ab21-55bb-7fab-74b48a637ff6/mzaf_14481314289884883851.plus.aac.p.m4a",
+     "youtube": "ts5rqkR0fH0"
     },
     {
      "rank": 23,
@@ -1645,7 +1793,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20MXRCI%20Winning%20Speech",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e3/ae/b6/e3aeb64f-cadd-5830-c39f-6af51cd91670/mzaf_6001527501800958065.plus.aac.p.m4a",
+     "youtube": "vsWxs1tuwDk"
     },
     {
      "rank": 24,
@@ -1661,7 +1811,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Sachin-Jigar%2C%20Arijit%20Singh%20%26%20Amitabh%20Bhattacharya%20Tainu%20Khabar%20Nahi",
-     "gender": ""
+     "gender": "",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b3/f6/32/b3f632a0-fe9b-0d30-7677-b6d1c7a5f033/mzaf_12847738914643821684.plus.aac.p.m4a",
+     "youtube": "-rmGyJnTKXw"
     },
     {
      "rank": 25,
@@ -1677,7 +1829,9 @@
      "isrc": "INS182601343",
      "deezer": "https://www.deezer.com/track/3908139981",
      "spotify": "https://open.spotify.com/search/Shashwat%20Sachdev%2C%20Jasmine%20Sandlas%20%26%20Satinder%20Sartaaj%20Jaiye%20Sajana",
-     "gender": "female + male"
+     "gender": "female + male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/73/32/0e/73320ed3-e5e9-a3b8-97dd-50a5c51d6bb5/mzaf_618715842837216635.plus.aac.p.m4a",
+     "youtube": "WK_PlcL8Tzo"
     },
     {
      "rank": 26,
@@ -1693,7 +1847,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20MXRCI%20Low%20Fade",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e7/d5/65/e7d56521-7bc5-ebfd-2077-b1dce8f86e77/mzaf_9775375529226454017.plus.aac.p.m4a",
+     "youtube": "3j7bhOvW6jw"
     },
     {
      "rank": 27,
@@ -1709,7 +1865,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Diljit%20Dosanjh%20Lover",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/38/d5/7a/38d57a99-39fc-e901-7c45-fa6260ec83c1/mzaf_8083696285926392389.plus.aac.p.m4a",
+     "youtube": "mH_LFkWxpI0"
     },
     {
      "rank": 28,
@@ -1725,7 +1883,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20Ghost",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2d/e0/75/2de075c7-73bb-4650-45df-776e4e54bb9e/mzaf_15270121676009121337.plus.aac.p.m4a",
+     "youtube": "mHIw9jd6knI"
     },
     {
      "rank": 29,
@@ -1741,7 +1901,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20Ikky%20At%20Peace",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/06/7f/76/067f768d-39c7-3841-0f88-572f9d53815b/mzaf_3414908719621496104.plus.aac.p.m4a",
+     "youtube": "jVVwYXV22zg"
     },
     {
      "rank": 30,
@@ -1757,7 +1919,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Navjot%20Ahuja%20Khat",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/41/71/a4/4171a467-7855-a584-6142-52418eee2cd6/mzaf_5236382006187510745.plus.aac.p.m4a",
+     "youtube": "LUgpPmj6nR8"
     },
     {
      "rank": 31,
@@ -1773,7 +1937,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Arijit%20Singh%2C%20Sachin-Jigar%20%26%20Amitabh%20Bhattacharya%20Apna%20Bana%20Le%20%28From%20%22Bhediya%22%29",
-     "gender": ""
+     "gender": "",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/eb/27/61/eb2761c7-d606-0912-dff0-2dc6b69974bd/mzaf_2023722930851223219.plus.aac.p.m4a",
+     "youtube": "ElZfdU54Cp8"
     },
     {
      "rank": 32,
@@ -1789,7 +1955,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20Jay%20Trak%20Wavy",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5f/5e/84/5f5e8495-bd71-97f1-bc2d-8e9bf4591868/mzaf_11556782856079892040.plus.aac.p.m4a",
+     "youtube": "XTp5jaRU3Ws"
     },
     {
      "rank": 33,
@@ -1805,7 +1973,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Arijit%20Singh%20Tujhe%20Kitna%20Chahne%20Lage",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7e/f3/43/7ef34316-c0d1-4c3c-afc9-53716b8f3473/mzaf_13869194700915977502.plus.aac.p.m4a",
+     "youtube": "AgX2II9si7w"
     },
     {
      "rank": 34,
@@ -1821,7 +1991,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Banjaare%20%26%20Roni%20Barsaat",
-     "gender": ""
+     "gender": "",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0f/ac/8e/0fac8e2a-9ea1-42b1-6be4-a261b0b12511/mzaf_6978453566088092568.plus.aac.p.m4a",
+     "youtube": "xXwkptRi4VY"
     },
     {
      "rank": 35,
@@ -1837,7 +2009,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Vishal%20%26%20Shekhar%2C%20KK%20%26%20Shilpa%20Rao%20Khuda%20Jaane",
-     "gender": ""
+     "gender": "",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/07/3e/9b/073e9b86-f18f-f88a-8cf4-aa1173bbea4c/mzaf_1018658659811187633.plus.aac.p.m4a",
+     "youtube": "cmMiyZaSELo"
     },
     {
      "rank": 36,
@@ -1853,7 +2027,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20G-Star",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/60/38/01/6038013e-face-bb46-94ca-a4562eb2a7a2/mzaf_6091102810646848084.plus.aac.p.m4a",
+     "youtube": "8xG0IKpV27c"
     },
     {
      "rank": 37,
@@ -1869,7 +2045,9 @@
      "isrc": "INUM72600833",
      "deezer": "https://www.deezer.com/track/4099201901",
      "spotify": "https://open.spotify.com/search/ARJN%2C%20KDS%2C%20FIFTY4%20%26%20Shreya%20Ghoshal%20KALYANI%20%28Remix%29",
-     "gender": "female + male"
+     "gender": "female + male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7c/17/15/7c1715aa-5d66-3c35-98b9-0db43c64ac8b/mzaf_11793396216235174547.plus.aac.p.m4a",
+     "youtube": "z5y8Clp_TdE"
     },
     {
      "rank": 38,
@@ -1885,7 +2063,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Pritam%20%26%20Mohit%20Chauhan%20Dooriyan",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3a/fd/6c/3afd6c59-09a1-8587-795c-537fdb807e5f/mzaf_14422382797970666821.plus.aac.p.m4a",
+     "youtube": "kPtn26x8TZM"
     },
     {
      "rank": 39,
@@ -1901,7 +2081,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Jxggi%2C%20Dishant%20%26%20Sickboi%20IYKYK",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2b/17/e6/2b17e686-ee4f-8e4d-6389-4b0a1555ddf8/mzaf_8260904297447847523.plus.aac.p.m4a",
+     "youtube": "rXLcHtVbtJE"
     },
     {
      "rank": 40,
@@ -1917,7 +2099,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Shashwat%20Sachdev%2C%20Afsana%20Khan%2C%20Irshad%20Kamil%20%26%20Reble%20Naal%20Nachna",
-     "gender": "female + male"
+     "gender": "female + male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1c/43/3e/1c433e7a-121c-b69b-8715-f86f293bec55/mzaf_3795086823275251744.plus.aac.p.m4a",
+     "youtube": "TFTnJzWRTJ8"
     },
     {
      "rank": 41,
@@ -1933,7 +2117,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Mithoon%20Darkhaast%20%28feat.%20Arijit%20Singh%2C%20Sunidhi%20Chauhan%29",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b1/f1/bd/b1f1bd27-1711-1f5d-5093-e4a03f78f09c/mzaf_14087819254288091059.plus.aac.p.m4a",
+     "youtube": "LMnJp_dSdnw"
     },
     {
      "rank": 42,
@@ -1949,7 +2135,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Banjaare%20Bairan",
-     "gender": ""
+     "gender": "",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0c/d8/56/0cd85678-5b5b-4b2b-a2e6-86c9a73b5384/mzaf_89108539719013236.plus.aac.p.m4a",
+     "youtube": "oafxkMv4xnc"
     },
     {
      "rank": 43,
@@ -1965,7 +2153,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Navaan%20Sandhu%20Deewane%20%28feat.%20BIR%29",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d0/c4/38/d0c43865-d80a-3a54-3bb8-271d9ae174e8/mzaf_16882632517618648753.plus.aac.p.m4a",
+     "youtube": "6aFtOVJGh-I"
     },
     {
      "rank": 44,
@@ -1981,7 +2171,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Pritam%20%26%20Arijit%20Singh%20Hawayein",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/15/d1/a8/15d1a862-edcd-6a92-624a-2bbf0f7eff26/mzaf_7165241817401822857.plus.aac.p.m4a",
+     "youtube": "cYOB941gyXI"
     },
     {
      "rank": 45,
@@ -1997,7 +2189,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20Jackpot",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ea/f0/64/eaf064b4-00fb-57cd-fbb0-8820ada82f6b/mzaf_13130156218430781457.plus.aac.p.m4a",
+     "youtube": "yM5APO87aNU"
     },
     {
      "rank": 46,
@@ -2013,7 +2207,9 @@
      "isrc": "INT202606774",
      "deezer": "https://www.deezer.com/track/3877841361",
      "spotify": "https://open.spotify.com/search/Sai%20Abhyankkar%2C%20Shruti%20Haasan%20%26%20Vivek%20Pavazha%20Malli%20%28From%20%22Think%20Indie%22%29",
-     "gender": "female + male"
+     "gender": "female + male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/49/e2/97/49e297f2-e69f-616d-c066-dca08cfc222e/mzaf_2291798207633215561.plus.aac.p.m4a",
+     "youtube": "b68HETiNO98"
     },
     {
      "rank": 47,
@@ -2029,7 +2225,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Shashwat%20Sachdev%20%26%20Khan%20Saab%20Jaan%20Se%20Guzarte%20Hain",
-     "gender": ""
+     "gender": "",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c8/b0/5b/c8b05b85-f567-c297-7836-4cf05da7b5ff/mzaf_11748843732238151136.plus.aac.p.m4a",
+     "youtube": "IAONd2d_PDU"
     },
     {
      "rank": 48,
@@ -2045,7 +2243,9 @@
      "isrc": "CAW112500965",
      "deezer": "https://www.deezer.com/track/3495188951",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20Ikky%20Boyfriend",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/64/5b/2b/645b2b11-1249-3ff3-e3af-c02189159868/mzaf_17613725717610713218.plus.aac.p.m4a",
+     "youtube": "5GCfYLguTIs"
     },
     {
      "rank": 49,
@@ -2061,7 +2261,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20LOA",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9f/b3/27/9fb327f2-ce54-2f0c-858c-c94393100cdf/mzaf_11603862009429995589.plus.aac.p.m4a",
+     "youtube": "euWYpzji-Pk"
     },
     {
      "rank": 50,
@@ -2077,7 +2279,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Sai%20Abhyankkar%20%26%20Rokesh%20Alaakaa%20Loova%20%28From%20%22OM%20Chapter%201%3A%20Udhiram%20%20-%20The%20Blood%20Wood%22%29%20%5BTamil%5D",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ee/f1/5c/eef15c70-e45b-4cf1-70ba-51b2dd0d9ce1/mzaf_7594154252279451426.plus.aac.p.m4a",
+     "youtube": "7VsejGzcJmM"
     }
    ],
    "only": [
@@ -2095,7 +2299,9 @@
      "isrc": "GXLEL2633343",
      "deezer": "https://www.deezer.com/track/4300751422",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20MXRCI%20Ashke",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ab/d7/c0/abd7c047-6d91-8278-7e2d-29c8c861ba6b/mzaf_4654636851560936713.plus.aac.p.m4a",
+     "youtube": "Pd1yGW_g2T8"
     },
     {
      "rank": 2,
@@ -2111,7 +2317,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20Luxury",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/30/49/e4/3049e409-8724-20ce-9f8e-36d704cdfc11/mzaf_1160221507768938598.plus.aac.p.m4a",
+     "youtube": "214_iL5BQrI"
     },
     {
      "rank": 3,
@@ -2127,7 +2335,9 @@
      "isrc": "GXLEL2633345",
      "deezer": "https://www.deezer.com/track/4300751442",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20MXRCI%20Straight%20Up",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/29/ab/17/29ab1762-e621-dcd1-45f9-cfea31d346e7/mzaf_6277928135385171838.plus.aac.p.m4a",
+     "youtube": "78iVnV4HU9Y"
     },
     {
      "rank": 4,
@@ -2143,7 +2353,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Shashwat%20Sachdev%2C%20Arijit%20Singh%2C%20Irshad%20Kamil%20%26%20Armaan%20Khan%20Gehra%20Hua",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/22/c7/61/22c761d0-9334-3d67-b1a2-fa2f5d03ac5a/mzaf_1459023243236221324.plus.aac.p.m4a",
+     "youtube": "2kvtJL8Keog"
     },
     {
      "rank": 5,
@@ -2159,7 +2371,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20On%20Top",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/de/8a/d6/de8ad640-b63a-4c66-7fe2-bd554b603890/mzaf_8128986367196844935.plus.aac.p.m4a",
+     "youtube": "aFWDOFg7X2A"
     },
     {
      "rank": 6,
@@ -2175,7 +2389,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Sachin-Jigar%2C%20Arijit%20Singh%2C%20Ed%20Sheeran%2C%20Madhubanti%20Bagchi%20%26%20Kumaar%20Tu%20Mil%20Jaaye%20%28From%20%22KING%22%29",
-     "gender": "female + male"
+     "gender": "female + male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bf/12/a1/bf12a140-0047-6e21-c6aa-ac41717e98cb/mzaf_2837695838683751140.plus.aac.p.m4a",
+     "youtube": "BPZkZpGMpXA"
     },
     {
      "rank": 7,
@@ -2191,7 +2407,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20Antidote",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/83/fd/0a/83fd0a07-7fc9-e07e-520f-ce8ca4327acc/mzaf_14841514026491120213.plus.aac.p.m4a",
+     "youtube": "GYRiW1LI6DI"
     },
     {
      "rank": 8,
@@ -2207,7 +2425,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20Brownie",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a2/09/28/a209283e-418b-9856-637e-3272e6b4ea65/mzaf_11325299167237205117.plus.aac.p.m4a",
+     "youtube": "RA6R22nedK0"
     },
     {
      "rank": 9,
@@ -2223,7 +2443,9 @@
      "isrc": "INT202607447",
      "deezer": "https://www.deezer.com/track/4356614042",
      "spotify": "https://open.spotify.com/search/Paal%20Dabba%20Aeroplane%20%28From%20%22Think%20Indie%22%29",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a5/75/b4/a575b413-0bbc-609a-ec4a-cfa725329eac/mzaf_11030545500268933846.plus.aac.p.m4a",
+     "youtube": "LT9kzvUfvsk"
     },
     {
      "rank": 10,
@@ -2239,7 +2461,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Sai%20Abhyankkar%2C%20Tippu%20%26%20Arun%20Srinivasan%20Veezha%20Veera%20%28From%20%22OM%20Chapter%201%3A%20Udhiram%20%20-%20The%20Blood%20Wood%22%29%20%5BTamil%5D",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6e/3f/60/6e3f6069-7c7b-07c0-9c9c-30200180552c/mzaf_10723764435175811110.plus.aac.p.m4a",
+     "youtube": "-ZnYdmreOrk"
     },
     {
      "rank": 11,
@@ -2255,7 +2479,9 @@
      "isrc": "USA2P2673547",
      "deezer": "https://www.deezer.com/track/4329040102",
      "spotify": "https://open.spotify.com/search/Rito%20Riba%20%26%20Siddhant%20Kaushal%20Dilruba%20Dilnasheen",
-     "gender": ""
+     "gender": "",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/31/32/9e/31329e93-cc60-df8c-152a-28cbe31c5e57/mzaf_11876332998341388059.plus.aac.p.m4a",
+     "youtube": "Ddm7VUgw5Vw"
     },
     {
      "rank": 12,
@@ -2271,7 +2497,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20Louie%20V%20%28feat.%20Gurlez%20Akhtar%29",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1b/fd/5b/1bfd5b4d-899b-0044-e173-38170c90f83c/mzaf_18266218034844482283.plus.aac.p.m4a",
+     "youtube": "9asQCHyZo_M"
     },
     {
      "rank": 13,
@@ -2287,7 +2515,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20Ikky%20For%20A%20Reason",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/88/c6/5b/88c65b26-c766-69d3-2603-4857e66903d4/mzaf_7154011662261729475.plus.aac.p.m4a",
+     "youtube": "-YlmnPh-6rE"
     },
     {
      "rank": 14,
@@ -2303,7 +2533,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Sai%20Abhyankkar%2C%20Nargis%20Teji%2C%20Asma%20Teji%20%26%20Vivek%20Radhimaa%20%28feat.%20Sai%20Smriti%29%20%5BFrom%20%22Think%20Indie%22%5D",
-     "gender": ""
+     "gender": "",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2e/a9/63/2ea9632f-7efc-4f92-e114-9f35acf6aacd/mzaf_14556452155563338848.plus.aac.p.m4a",
+     "youtube": "jR3rWCBeO6M"
     },
     {
      "rank": 15,
@@ -2319,7 +2551,9 @@
      "isrc": "IND292514769",
      "deezer": "https://www.deezer.com/track/4400433381",
      "spotify": "https://open.spotify.com/search/Sai%20Abhyankkar%20%26%20Thamizh%20Aadhavan%20FA%20FA%20FA%20%28From%20%22O.M%3A%20Operation%20Mole%22%29",
-     "gender": ""
+     "gender": "",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6f/e8/25/6fe8253b-eb6a-f4a9-8c04-6d9f2bae948a/mzaf_1737049833039329423.plus.aac.p.m4a",
+     "youtube": "AZ3U1PkKpYo"
     },
     {
      "rank": 16,
@@ -2335,7 +2569,9 @@
      "isrc": "QMFMG2667291",
      "deezer": "https://www.deezer.com/track/4433238511",
      "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20Baba%20Marley",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cf/84/24/cf8424b4-c971-571d-5a4b-6a20238f40b6/mzaf_17724053930642629505.plus.aac.p.m4a",
+     "youtube": "IOoPL_zmLqk"
     },
     {
      "rank": 17,
@@ -2351,7 +2587,9 @@
      "isrc": "INUM72500914",
      "deezer": "https://www.deezer.com/track/3505907491",
      "spotify": "https://open.spotify.com/search/Anuv%20Jain%20Arz%20Kiya%20Hai%20%20Coke%20Studio%20Bharat",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e7/37/24/e73724af-35c2-505c-5caa-9bb1b3b7c37c/mzaf_15804261838668939498.plus.aac.p.m4a",
+     "youtube": "bP8ATWCvqzw"
     },
     {
      "rank": 18,
@@ -2367,7 +2605,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Bintu%20Pabra%20%26%20Manisha%20Sharma%20Kya%20Baat%20Hai%20%28feat.%20Pranjal%20Dahiya%29",
-     "gender": ""
+     "gender": "",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f2/e7/09/f2e7091c-7852-ec9f-959f-7dbc899b2c35/mzaf_10468624709606355861.plus.aac.p.m4a",
+     "youtube": "uPEW0H0J-YQ"
     },
     {
      "rank": 19,
@@ -2383,7 +2623,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20Ikky%20I%20Really%20Do...",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d0/7d/37/d07d3767-640b-8ef5-bb09-3158add717d2/mzaf_5291182584280425882.plus.aac.p.m4a",
+     "youtube": "K9R7KcaettM"
     },
     {
      "rank": 20,
@@ -2399,7 +2641,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20Ikky%20Softly",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cf/8b/2c/cf8b2c02-308f-fc18-2923-f2ad53767189/mzaf_9192924391156277201.plus.aac.p.m4a",
+     "youtube": "cWMxCE2HTag"
     }
    ],
    "only_total": 50,
@@ -2571,7 +2815,9 @@
      "isrc": "GXLEL2633343",
      "deezer": "https://www.deezer.com/track/4300751422",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20MXRCI%20Ashke",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ab/d7/c0/abd7c047-6d91-8278-7e2d-29c8c861ba6b/mzaf_4654636851560936713.plus.aac.p.m4a",
+     "youtube": "Pd1yGW_g2T8"
     },
     {
      "rank": 2,
@@ -2587,7 +2833,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20Luxury",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/30/49/e4/3049e409-8724-20ce-9f8e-36d704cdfc11/mzaf_1160221507768938598.plus.aac.p.m4a",
+     "youtube": "214_iL5BQrI"
     },
     {
      "rank": 3,
@@ -2603,7 +2851,9 @@
      "isrc": "GXLEL2633345",
      "deezer": "https://www.deezer.com/track/4300751442",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20MXRCI%20Straight%20Up",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/29/ab/17/29ab1762-e621-dcd1-45f9-cfea31d346e7/mzaf_6277928135385171838.plus.aac.p.m4a",
+     "youtube": "78iVnV4HU9Y"
     },
     {
      "rank": 4,
@@ -2619,7 +2869,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Shashwat%20Sachdev%2C%20Arijit%20Singh%2C%20Irshad%20Kamil%20%26%20Armaan%20Khan%20Gehra%20Hua",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/22/c7/61/22c761d0-9334-3d67-b1a2-fa2f5d03ac5a/mzaf_1459023243236221324.plus.aac.p.m4a",
+     "youtube": "2kvtJL8Keog"
     },
     {
      "rank": 5,
@@ -2635,7 +2887,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20On%20Top",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/de/8a/d6/de8ad640-b63a-4c66-7fe2-bd554b603890/mzaf_8128986367196844935.plus.aac.p.m4a",
+     "youtube": "aFWDOFg7X2A"
     },
     {
      "rank": 6,
@@ -2651,7 +2905,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Sachin-Jigar%2C%20Arijit%20Singh%2C%20Ed%20Sheeran%2C%20Madhubanti%20Bagchi%20%26%20Kumaar%20Tu%20Mil%20Jaaye%20%28From%20%22KING%22%29",
-     "gender": "female + male"
+     "gender": "female + male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bf/12/a1/bf12a140-0047-6e21-c6aa-ac41717e98cb/mzaf_2837695838683751140.plus.aac.p.m4a",
+     "youtube": "BPZkZpGMpXA"
     },
     {
      "rank": 7,
@@ -2667,7 +2923,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20Antidote",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/83/fd/0a/83fd0a07-7fc9-e07e-520f-ce8ca4327acc/mzaf_14841514026491120213.plus.aac.p.m4a",
+     "youtube": "GYRiW1LI6DI"
     },
     {
      "rank": 8,
@@ -2683,7 +2941,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20Brownie",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a2/09/28/a209283e-418b-9856-637e-3272e6b4ea65/mzaf_11325299167237205117.plus.aac.p.m4a",
+     "youtube": "RA6R22nedK0"
     },
     {
      "rank": 9,
@@ -2699,7 +2959,9 @@
      "isrc": "INT202607447",
      "deezer": "https://www.deezer.com/track/4356614042",
      "spotify": "https://open.spotify.com/search/Paal%20Dabba%20Aeroplane%20%28From%20%22Think%20Indie%22%29",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a5/75/b4/a575b413-0bbc-609a-ec4a-cfa725329eac/mzaf_11030545500268933846.plus.aac.p.m4a",
+     "youtube": "LT9kzvUfvsk"
     },
     {
      "rank": 10,
@@ -2715,7 +2977,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Sai%20Abhyankkar%2C%20Tippu%20%26%20Arun%20Srinivasan%20Veezha%20Veera%20%28From%20%22OM%20Chapter%201%3A%20Udhiram%20%20-%20The%20Blood%20Wood%22%29%20%5BTamil%5D",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6e/3f/60/6e3f6069-7c7b-07c0-9c9c-30200180552c/mzaf_10723764435175811110.plus.aac.p.m4a",
+     "youtube": "-ZnYdmreOrk"
     },
     {
      "rank": 11,
@@ -2731,7 +2995,9 @@
      "isrc": "USA2P2673547",
      "deezer": "https://www.deezer.com/track/4329040102",
      "spotify": "https://open.spotify.com/search/Rito%20Riba%20%26%20Siddhant%20Kaushal%20Dilruba%20Dilnasheen",
-     "gender": ""
+     "gender": "",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/31/32/9e/31329e93-cc60-df8c-152a-28cbe31c5e57/mzaf_11876332998341388059.plus.aac.p.m4a",
+     "youtube": "Ddm7VUgw5Vw"
     },
     {
      "rank": 12,
@@ -2747,7 +3013,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20Louie%20V%20%28feat.%20Gurlez%20Akhtar%29",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1b/fd/5b/1bfd5b4d-899b-0044-e173-38170c90f83c/mzaf_18266218034844482283.plus.aac.p.m4a",
+     "youtube": "9asQCHyZo_M"
     },
     {
      "rank": 13,
@@ -2763,7 +3031,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20Ikky%20For%20A%20Reason",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/88/c6/5b/88c65b26-c766-69d3-2603-4857e66903d4/mzaf_7154011662261729475.plus.aac.p.m4a",
+     "youtube": "-YlmnPh-6rE"
     },
     {
      "rank": 14,
@@ -2779,7 +3049,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Sai%20Abhyankkar%2C%20Nargis%20Teji%2C%20Asma%20Teji%20%26%20Vivek%20Radhimaa%20%28feat.%20Sai%20Smriti%29%20%5BFrom%20%22Think%20Indie%22%5D",
-     "gender": ""
+     "gender": "",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2e/a9/63/2ea9632f-7efc-4f92-e114-9f35acf6aacd/mzaf_14556452155563338848.plus.aac.p.m4a",
+     "youtube": "jR3rWCBeO6M"
     },
     {
      "rank": 15,
@@ -2795,7 +3067,9 @@
      "isrc": "IND292514769",
      "deezer": "https://www.deezer.com/track/4400433381",
      "spotify": "https://open.spotify.com/search/Sai%20Abhyankkar%20%26%20Thamizh%20Aadhavan%20FA%20FA%20FA%20%28From%20%22O.M%3A%20Operation%20Mole%22%29",
-     "gender": ""
+     "gender": "",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6f/e8/25/6fe8253b-eb6a-f4a9-8c04-6d9f2bae948a/mzaf_1737049833039329423.plus.aac.p.m4a",
+     "youtube": "AZ3U1PkKpYo"
     },
     {
      "rank": 16,
@@ -2811,7 +3085,9 @@
      "isrc": "QMFMG2667291",
      "deezer": "https://www.deezer.com/track/4433238511",
      "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20Baba%20Marley",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cf/84/24/cf8424b4-c971-571d-5a4b-6a20238f40b6/mzaf_17724053930642629505.plus.aac.p.m4a",
+     "youtube": "IOoPL_zmLqk"
     },
     {
      "rank": 17,
@@ -2827,7 +3103,9 @@
      "isrc": "INUM72500914",
      "deezer": "https://www.deezer.com/track/3505907491",
      "spotify": "https://open.spotify.com/search/Anuv%20Jain%20Arz%20Kiya%20Hai%20%20Coke%20Studio%20Bharat",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e7/37/24/e73724af-35c2-505c-5caa-9bb1b3b7c37c/mzaf_15804261838668939498.plus.aac.p.m4a",
+     "youtube": "bP8ATWCvqzw"
     },
     {
      "rank": 18,
@@ -2843,7 +3121,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Bintu%20Pabra%20%26%20Manisha%20Sharma%20Kya%20Baat%20Hai%20%28feat.%20Pranjal%20Dahiya%29",
-     "gender": ""
+     "gender": "",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f2/e7/09/f2e7091c-7852-ec9f-959f-7dbc899b2c35/mzaf_10468624709606355861.plus.aac.p.m4a",
+     "youtube": "uPEW0H0J-YQ"
     },
     {
      "rank": 19,
@@ -2859,7 +3139,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20Ikky%20I%20Really%20Do...",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d0/7d/37/d07d3767-640b-8ef5-bb09-3158add717d2/mzaf_5291182584280425882.plus.aac.p.m4a",
+     "youtube": "K9R7KcaettM"
     },
     {
      "rank": 20,
@@ -2875,7 +3157,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20Ikky%20Softly",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cf/8b/2c/cf8b2c02-308f-fc18-2923-f2ad53767189/mzaf_9192924391156277201.plus.aac.p.m4a",
+     "youtube": "cWMxCE2HTag"
     },
     {
      "rank": 21,
@@ -2891,7 +3175,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Niyam%20Tum%20Se%20Tum%20Tak",
-     "gender": ""
+     "gender": "",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0c/6b/d4/0c6bd4c5-2d76-d8c8-0b53-0ba44e33789d/mzaf_8699417771237482318.plus.aac.p.m4a",
+     "youtube": "im9GvHgQEsE"
     },
     {
      "rank": 22,
@@ -2907,7 +3193,9 @@
      "isrc": "QMFME2664386",
      "deezer": "https://www.deezer.com/track/4319474642",
      "spotify": "https://open.spotify.com/search/Anirudh%20Ravichander%20%26%20Super%20Subu%20One%20Name",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4a/9a/06/4a9a067b-ab21-55bb-7fab-74b48a637ff6/mzaf_14481314289884883851.plus.aac.p.m4a",
+     "youtube": "ts5rqkR0fH0"
     },
     {
      "rank": 23,
@@ -2923,7 +3211,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20MXRCI%20Winning%20Speech",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e3/ae/b6/e3aeb64f-cadd-5830-c39f-6af51cd91670/mzaf_6001527501800958065.plus.aac.p.m4a",
+     "youtube": "vsWxs1tuwDk"
     },
     {
      "rank": 24,
@@ -2939,7 +3229,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Sachin-Jigar%2C%20Arijit%20Singh%20%26%20Amitabh%20Bhattacharya%20Tainu%20Khabar%20Nahi",
-     "gender": ""
+     "gender": "",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b3/f6/32/b3f632a0-fe9b-0d30-7677-b6d1c7a5f033/mzaf_12847738914643821684.plus.aac.p.m4a",
+     "youtube": "-rmGyJnTKXw"
     },
     {
      "rank": 25,
@@ -2955,7 +3247,9 @@
      "isrc": "INS182601343",
      "deezer": "https://www.deezer.com/track/3908139981",
      "spotify": "https://open.spotify.com/search/Shashwat%20Sachdev%2C%20Jasmine%20Sandlas%20%26%20Satinder%20Sartaaj%20Jaiye%20Sajana",
-     "gender": "female + male"
+     "gender": "female + male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/73/32/0e/73320ed3-e5e9-a3b8-97dd-50a5c51d6bb5/mzaf_618715842837216635.plus.aac.p.m4a",
+     "youtube": "WK_PlcL8Tzo"
     },
     {
      "rank": 26,
@@ -2971,7 +3265,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20MXRCI%20Low%20Fade",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e7/d5/65/e7d56521-7bc5-ebfd-2077-b1dce8f86e77/mzaf_9775375529226454017.plus.aac.p.m4a",
+     "youtube": "3j7bhOvW6jw"
     },
     {
      "rank": 27,
@@ -2987,7 +3283,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Diljit%20Dosanjh%20Lover",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/38/d5/7a/38d57a99-39fc-e901-7c45-fa6260ec83c1/mzaf_8083696285926392389.plus.aac.p.m4a",
+     "youtube": "mH_LFkWxpI0"
     },
     {
      "rank": 28,
@@ -3003,7 +3301,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20Ghost",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2d/e0/75/2de075c7-73bb-4650-45df-776e4e54bb9e/mzaf_15270121676009121337.plus.aac.p.m4a",
+     "youtube": "mHIw9jd6knI"
     },
     {
      "rank": 29,
@@ -3019,7 +3319,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20Ikky%20At%20Peace",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/06/7f/76/067f768d-39c7-3841-0f88-572f9d53815b/mzaf_3414908719621496104.plus.aac.p.m4a",
+     "youtube": "jVVwYXV22zg"
     },
     {
      "rank": 30,
@@ -3035,7 +3337,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Navjot%20Ahuja%20Khat",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/41/71/a4/4171a467-7855-a584-6142-52418eee2cd6/mzaf_5236382006187510745.plus.aac.p.m4a",
+     "youtube": "LUgpPmj6nR8"
     },
     {
      "rank": 31,
@@ -3051,7 +3355,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Arijit%20Singh%2C%20Sachin-Jigar%20%26%20Amitabh%20Bhattacharya%20Apna%20Bana%20Le%20%28From%20%22Bhediya%22%29",
-     "gender": ""
+     "gender": "",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/eb/27/61/eb2761c7-d606-0912-dff0-2dc6b69974bd/mzaf_2023722930851223219.plus.aac.p.m4a",
+     "youtube": "ElZfdU54Cp8"
     },
     {
      "rank": 32,
@@ -3067,7 +3373,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20Jay%20Trak%20Wavy",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5f/5e/84/5f5e8495-bd71-97f1-bc2d-8e9bf4591868/mzaf_11556782856079892040.plus.aac.p.m4a",
+     "youtube": "XTp5jaRU3Ws"
     },
     {
      "rank": 33,
@@ -3083,7 +3391,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Arijit%20Singh%20Tujhe%20Kitna%20Chahne%20Lage",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7e/f3/43/7ef34316-c0d1-4c3c-afc9-53716b8f3473/mzaf_13869194700915977502.plus.aac.p.m4a",
+     "youtube": "AgX2II9si7w"
     },
     {
      "rank": 34,
@@ -3099,7 +3409,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Banjaare%20%26%20Roni%20Barsaat",
-     "gender": ""
+     "gender": "",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0f/ac/8e/0fac8e2a-9ea1-42b1-6be4-a261b0b12511/mzaf_6978453566088092568.plus.aac.p.m4a",
+     "youtube": "xXwkptRi4VY"
     },
     {
      "rank": 35,
@@ -3115,7 +3427,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Vishal%20%26%20Shekhar%2C%20KK%20%26%20Shilpa%20Rao%20Khuda%20Jaane",
-     "gender": ""
+     "gender": "",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/07/3e/9b/073e9b86-f18f-f88a-8cf4-aa1173bbea4c/mzaf_1018658659811187633.plus.aac.p.m4a",
+     "youtube": "cmMiyZaSELo"
     },
     {
      "rank": 36,
@@ -3131,7 +3445,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20G-Star",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/60/38/01/6038013e-face-bb46-94ca-a4562eb2a7a2/mzaf_6091102810646848084.plus.aac.p.m4a",
+     "youtube": "8xG0IKpV27c"
     },
     {
      "rank": 37,
@@ -3147,7 +3463,9 @@
      "isrc": "INUM72600833",
      "deezer": "https://www.deezer.com/track/4099201901",
      "spotify": "https://open.spotify.com/search/ARJN%2C%20KDS%2C%20FIFTY4%20%26%20Shreya%20Ghoshal%20KALYANI%20%28Remix%29",
-     "gender": "female + male"
+     "gender": "female + male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7c/17/15/7c1715aa-5d66-3c35-98b9-0db43c64ac8b/mzaf_11793396216235174547.plus.aac.p.m4a",
+     "youtube": "z5y8Clp_TdE"
     },
     {
      "rank": 38,
@@ -3163,7 +3481,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Pritam%20%26%20Mohit%20Chauhan%20Dooriyan",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3a/fd/6c/3afd6c59-09a1-8587-795c-537fdb807e5f/mzaf_14422382797970666821.plus.aac.p.m4a",
+     "youtube": "kPtn26x8TZM"
     },
     {
      "rank": 39,
@@ -3179,7 +3499,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Jxggi%2C%20Dishant%20%26%20Sickboi%20IYKYK",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2b/17/e6/2b17e686-ee4f-8e4d-6389-4b0a1555ddf8/mzaf_8260904297447847523.plus.aac.p.m4a",
+     "youtube": "rXLcHtVbtJE"
     },
     {
      "rank": 40,
@@ -3195,7 +3517,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Shashwat%20Sachdev%2C%20Afsana%20Khan%2C%20Irshad%20Kamil%20%26%20Reble%20Naal%20Nachna",
-     "gender": "female + male"
+     "gender": "female + male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1c/43/3e/1c433e7a-121c-b69b-8715-f86f293bec55/mzaf_3795086823275251744.plus.aac.p.m4a",
+     "youtube": "TFTnJzWRTJ8"
     },
     {
      "rank": 41,
@@ -3211,7 +3535,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Mithoon%20Darkhaast%20%28feat.%20Arijit%20Singh%2C%20Sunidhi%20Chauhan%29",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b1/f1/bd/b1f1bd27-1711-1f5d-5093-e4a03f78f09c/mzaf_14087819254288091059.plus.aac.p.m4a",
+     "youtube": "LMnJp_dSdnw"
     },
     {
      "rank": 42,
@@ -3227,7 +3553,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Banjaare%20Bairan",
-     "gender": ""
+     "gender": "",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0c/d8/56/0cd85678-5b5b-4b2b-a2e6-86c9a73b5384/mzaf_89108539719013236.plus.aac.p.m4a",
+     "youtube": "oafxkMv4xnc"
     },
     {
      "rank": 43,
@@ -3243,7 +3571,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Navaan%20Sandhu%20Deewane%20%28feat.%20BIR%29",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d0/c4/38/d0c43865-d80a-3a54-3bb8-271d9ae174e8/mzaf_16882632517618648753.plus.aac.p.m4a",
+     "youtube": "6aFtOVJGh-I"
     },
     {
      "rank": 44,
@@ -3259,7 +3589,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Pritam%20%26%20Arijit%20Singh%20Hawayein",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/15/d1/a8/15d1a862-edcd-6a92-624a-2bbf0f7eff26/mzaf_7165241817401822857.plus.aac.p.m4a",
+     "youtube": "cYOB941gyXI"
     },
     {
      "rank": 45,
@@ -3275,7 +3607,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20Jackpot",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ea/f0/64/eaf064b4-00fb-57cd-fbb0-8820ada82f6b/mzaf_13130156218430781457.plus.aac.p.m4a",
+     "youtube": "yM5APO87aNU"
     },
     {
      "rank": 46,
@@ -3291,7 +3625,9 @@
      "isrc": "INT202606774",
      "deezer": "https://www.deezer.com/track/3877841361",
      "spotify": "https://open.spotify.com/search/Sai%20Abhyankkar%2C%20Shruti%20Haasan%20%26%20Vivek%20Pavazha%20Malli%20%28From%20%22Think%20Indie%22%29",
-     "gender": "female + male"
+     "gender": "female + male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/49/e2/97/49e297f2-e69f-616d-c066-dca08cfc222e/mzaf_2291798207633215561.plus.aac.p.m4a",
+     "youtube": "b68HETiNO98"
     },
     {
      "rank": 47,
@@ -3307,7 +3643,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Shashwat%20Sachdev%20%26%20Khan%20Saab%20Jaan%20Se%20Guzarte%20Hain",
-     "gender": ""
+     "gender": "",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c8/b0/5b/c8b05b85-f567-c297-7836-4cf05da7b5ff/mzaf_11748843732238151136.plus.aac.p.m4a",
+     "youtube": "IAONd2d_PDU"
     },
     {
      "rank": 48,
@@ -3323,7 +3661,9 @@
      "isrc": "CAW112500965",
      "deezer": "https://www.deezer.com/track/3495188951",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20Ikky%20Boyfriend",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/64/5b/2b/645b2b11-1249-3ff3-e3af-c02189159868/mzaf_17613725717610713218.plus.aac.p.m4a",
+     "youtube": "5GCfYLguTIs"
     },
     {
      "rank": 49,
@@ -3339,7 +3679,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20LOA",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9f/b3/27/9fb327f2-ce54-2f0c-858c-c94393100cdf/mzaf_11603862009429995589.plus.aac.p.m4a",
+     "youtube": "euWYpzji-Pk"
     },
     {
      "rank": 50,
@@ -3355,7 +3697,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Sai%20Abhyankkar%20%26%20Rokesh%20Alaakaa%20Loova%20%28From%20%22OM%20Chapter%201%3A%20Udhiram%20%20-%20The%20Blood%20Wood%22%29%20%5BTamil%5D",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ee/f1/5c/eef15c70-e45b-4cf1-70ba-51b2dd0d9ce1/mzaf_7594154252279451426.plus.aac.p.m4a",
+     "youtube": "7VsejGzcJmM"
     }
    ],
    "only": [
@@ -3373,7 +3717,9 @@
      "isrc": "GXLEL2633343",
      "deezer": "https://www.deezer.com/track/4300751422",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20MXRCI%20Ashke",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ab/d7/c0/abd7c047-6d91-8278-7e2d-29c8c861ba6b/mzaf_4654636851560936713.plus.aac.p.m4a",
+     "youtube": "Pd1yGW_g2T8"
     },
     {
      "rank": 2,
@@ -3389,7 +3735,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20Luxury",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/30/49/e4/3049e409-8724-20ce-9f8e-36d704cdfc11/mzaf_1160221507768938598.plus.aac.p.m4a",
+     "youtube": "214_iL5BQrI"
     },
     {
      "rank": 3,
@@ -3405,7 +3753,9 @@
      "isrc": "GXLEL2633345",
      "deezer": "https://www.deezer.com/track/4300751442",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20MXRCI%20Straight%20Up",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/29/ab/17/29ab1762-e621-dcd1-45f9-cfea31d346e7/mzaf_6277928135385171838.plus.aac.p.m4a",
+     "youtube": "78iVnV4HU9Y"
     },
     {
      "rank": 4,
@@ -3421,7 +3771,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Shashwat%20Sachdev%2C%20Arijit%20Singh%2C%20Irshad%20Kamil%20%26%20Armaan%20Khan%20Gehra%20Hua",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/22/c7/61/22c761d0-9334-3d67-b1a2-fa2f5d03ac5a/mzaf_1459023243236221324.plus.aac.p.m4a",
+     "youtube": "2kvtJL8Keog"
     },
     {
      "rank": 5,
@@ -3437,7 +3789,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20On%20Top",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/de/8a/d6/de8ad640-b63a-4c66-7fe2-bd554b603890/mzaf_8128986367196844935.plus.aac.p.m4a",
+     "youtube": "aFWDOFg7X2A"
     },
     {
      "rank": 6,
@@ -3453,7 +3807,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Sachin-Jigar%2C%20Arijit%20Singh%2C%20Ed%20Sheeran%2C%20Madhubanti%20Bagchi%20%26%20Kumaar%20Tu%20Mil%20Jaaye%20%28From%20%22KING%22%29",
-     "gender": "female + male"
+     "gender": "female + male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bf/12/a1/bf12a140-0047-6e21-c6aa-ac41717e98cb/mzaf_2837695838683751140.plus.aac.p.m4a",
+     "youtube": "BPZkZpGMpXA"
     },
     {
      "rank": 7,
@@ -3469,7 +3825,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20Antidote",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/83/fd/0a/83fd0a07-7fc9-e07e-520f-ce8ca4327acc/mzaf_14841514026491120213.plus.aac.p.m4a",
+     "youtube": "GYRiW1LI6DI"
     },
     {
      "rank": 8,
@@ -3485,7 +3843,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20Brownie",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a2/09/28/a209283e-418b-9856-637e-3272e6b4ea65/mzaf_11325299167237205117.plus.aac.p.m4a",
+     "youtube": "RA6R22nedK0"
     },
     {
      "rank": 9,
@@ -3501,7 +3861,9 @@
      "isrc": "INT202607447",
      "deezer": "https://www.deezer.com/track/4356614042",
      "spotify": "https://open.spotify.com/search/Paal%20Dabba%20Aeroplane%20%28From%20%22Think%20Indie%22%29",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a5/75/b4/a575b413-0bbc-609a-ec4a-cfa725329eac/mzaf_11030545500268933846.plus.aac.p.m4a",
+     "youtube": "LT9kzvUfvsk"
     },
     {
      "rank": 10,
@@ -3517,7 +3879,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Sai%20Abhyankkar%2C%20Tippu%20%26%20Arun%20Srinivasan%20Veezha%20Veera%20%28From%20%22OM%20Chapter%201%3A%20Udhiram%20%20-%20The%20Blood%20Wood%22%29%20%5BTamil%5D",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6e/3f/60/6e3f6069-7c7b-07c0-9c9c-30200180552c/mzaf_10723764435175811110.plus.aac.p.m4a",
+     "youtube": "-ZnYdmreOrk"
     }
    ],
    "only_total": 50,
@@ -3677,7 +4041,9 @@
      "isrc": "GXLEL2633343",
      "deezer": "https://www.deezer.com/track/4300751422",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20MXRCI%20Ashke",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ab/d7/c0/abd7c047-6d91-8278-7e2d-29c8c861ba6b/mzaf_4654636851560936713.plus.aac.p.m4a",
+     "youtube": "Pd1yGW_g2T8"
     },
     {
      "rank": 2,
@@ -3693,7 +4059,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20Luxury",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/30/49/e4/3049e409-8724-20ce-9f8e-36d704cdfc11/mzaf_1160221507768938598.plus.aac.p.m4a",
+     "youtube": "214_iL5BQrI"
     },
     {
      "rank": 3,
@@ -3709,7 +4077,9 @@
      "isrc": "GXLEL2633345",
      "deezer": "https://www.deezer.com/track/4300751442",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20MXRCI%20Straight%20Up",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/29/ab/17/29ab1762-e621-dcd1-45f9-cfea31d346e7/mzaf_6277928135385171838.plus.aac.p.m4a",
+     "youtube": "78iVnV4HU9Y"
     },
     {
      "rank": 4,
@@ -3725,7 +4095,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Shashwat%20Sachdev%2C%20Arijit%20Singh%2C%20Irshad%20Kamil%20%26%20Armaan%20Khan%20Gehra%20Hua",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/22/c7/61/22c761d0-9334-3d67-b1a2-fa2f5d03ac5a/mzaf_1459023243236221324.plus.aac.p.m4a",
+     "youtube": "2kvtJL8Keog"
     },
     {
      "rank": 5,
@@ -3741,7 +4113,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20On%20Top",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/de/8a/d6/de8ad640-b63a-4c66-7fe2-bd554b603890/mzaf_8128986367196844935.plus.aac.p.m4a",
+     "youtube": "aFWDOFg7X2A"
     },
     {
      "rank": 6,
@@ -3757,7 +4131,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Sachin-Jigar%2C%20Arijit%20Singh%2C%20Ed%20Sheeran%2C%20Madhubanti%20Bagchi%20%26%20Kumaar%20Tu%20Mil%20Jaaye%20%28From%20%22KING%22%29",
-     "gender": "female + male"
+     "gender": "female + male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bf/12/a1/bf12a140-0047-6e21-c6aa-ac41717e98cb/mzaf_2837695838683751140.plus.aac.p.m4a",
+     "youtube": "BPZkZpGMpXA"
     },
     {
      "rank": 7,
@@ -3773,7 +4149,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20Antidote",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/83/fd/0a/83fd0a07-7fc9-e07e-520f-ce8ca4327acc/mzaf_14841514026491120213.plus.aac.p.m4a",
+     "youtube": "GYRiW1LI6DI"
     },
     {
      "rank": 8,
@@ -3789,7 +4167,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20Brownie",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a2/09/28/a209283e-418b-9856-637e-3272e6b4ea65/mzaf_11325299167237205117.plus.aac.p.m4a",
+     "youtube": "RA6R22nedK0"
     },
     {
      "rank": 9,
@@ -3805,7 +4185,9 @@
      "isrc": "INT202607447",
      "deezer": "https://www.deezer.com/track/4356614042",
      "spotify": "https://open.spotify.com/search/Paal%20Dabba%20Aeroplane%20%28From%20%22Think%20Indie%22%29",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a5/75/b4/a575b413-0bbc-609a-ec4a-cfa725329eac/mzaf_11030545500268933846.plus.aac.p.m4a",
+     "youtube": "LT9kzvUfvsk"
     },
     {
      "rank": 10,
@@ -3821,7 +4203,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Sai%20Abhyankkar%2C%20Tippu%20%26%20Arun%20Srinivasan%20Veezha%20Veera%20%28From%20%22OM%20Chapter%201%3A%20Udhiram%20%20-%20The%20Blood%20Wood%22%29%20%5BTamil%5D",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6e/3f/60/6e3f6069-7c7b-07c0-9c9c-30200180552c/mzaf_10723764435175811110.plus.aac.p.m4a",
+     "youtube": "-ZnYdmreOrk"
     },
     {
      "rank": 11,
@@ -3837,7 +4221,9 @@
      "isrc": "USA2P2673547",
      "deezer": "https://www.deezer.com/track/4329040102",
      "spotify": "https://open.spotify.com/search/Rito%20Riba%20%26%20Siddhant%20Kaushal%20Dilruba%20Dilnasheen",
-     "gender": ""
+     "gender": "",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/31/32/9e/31329e93-cc60-df8c-152a-28cbe31c5e57/mzaf_11876332998341388059.plus.aac.p.m4a",
+     "youtube": "Ddm7VUgw5Vw"
     },
     {
      "rank": 12,
@@ -3853,7 +4239,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20Louie%20V%20%28feat.%20Gurlez%20Akhtar%29",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1b/fd/5b/1bfd5b4d-899b-0044-e173-38170c90f83c/mzaf_18266218034844482283.plus.aac.p.m4a",
+     "youtube": "9asQCHyZo_M"
     },
     {
      "rank": 13,
@@ -3869,7 +4257,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20Ikky%20For%20A%20Reason",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/88/c6/5b/88c65b26-c766-69d3-2603-4857e66903d4/mzaf_7154011662261729475.plus.aac.p.m4a",
+     "youtube": "-YlmnPh-6rE"
     },
     {
      "rank": 14,
@@ -3885,7 +4275,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Sai%20Abhyankkar%2C%20Nargis%20Teji%2C%20Asma%20Teji%20%26%20Vivek%20Radhimaa%20%28feat.%20Sai%20Smriti%29%20%5BFrom%20%22Think%20Indie%22%5D",
-     "gender": ""
+     "gender": "",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2e/a9/63/2ea9632f-7efc-4f92-e114-9f35acf6aacd/mzaf_14556452155563338848.plus.aac.p.m4a",
+     "youtube": "jR3rWCBeO6M"
     },
     {
      "rank": 15,
@@ -3901,7 +4293,9 @@
      "isrc": "IND292514769",
      "deezer": "https://www.deezer.com/track/4400433381",
      "spotify": "https://open.spotify.com/search/Sai%20Abhyankkar%20%26%20Thamizh%20Aadhavan%20FA%20FA%20FA%20%28From%20%22O.M%3A%20Operation%20Mole%22%29",
-     "gender": ""
+     "gender": "",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6f/e8/25/6fe8253b-eb6a-f4a9-8c04-6d9f2bae948a/mzaf_1737049833039329423.plus.aac.p.m4a",
+     "youtube": "AZ3U1PkKpYo"
     },
     {
      "rank": 16,
@@ -3917,7 +4311,9 @@
      "isrc": "QMFMG2667291",
      "deezer": "https://www.deezer.com/track/4433238511",
      "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20Baba%20Marley",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cf/84/24/cf8424b4-c971-571d-5a4b-6a20238f40b6/mzaf_17724053930642629505.plus.aac.p.m4a",
+     "youtube": "IOoPL_zmLqk"
     },
     {
      "rank": 17,
@@ -3933,7 +4329,9 @@
      "isrc": "INUM72500914",
      "deezer": "https://www.deezer.com/track/3505907491",
      "spotify": "https://open.spotify.com/search/Anuv%20Jain%20Arz%20Kiya%20Hai%20%20Coke%20Studio%20Bharat",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e7/37/24/e73724af-35c2-505c-5caa-9bb1b3b7c37c/mzaf_15804261838668939498.plus.aac.p.m4a",
+     "youtube": "bP8ATWCvqzw"
     },
     {
      "rank": 18,
@@ -3949,7 +4347,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Bintu%20Pabra%20%26%20Manisha%20Sharma%20Kya%20Baat%20Hai%20%28feat.%20Pranjal%20Dahiya%29",
-     "gender": ""
+     "gender": "",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f2/e7/09/f2e7091c-7852-ec9f-959f-7dbc899b2c35/mzaf_10468624709606355861.plus.aac.p.m4a",
+     "youtube": "uPEW0H0J-YQ"
     },
     {
      "rank": 19,
@@ -3965,7 +4365,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20Ikky%20I%20Really%20Do...",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d0/7d/37/d07d3767-640b-8ef5-bb09-3158add717d2/mzaf_5291182584280425882.plus.aac.p.m4a",
+     "youtube": "K9R7KcaettM"
     },
     {
      "rank": 20,
@@ -3981,7 +4383,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20Ikky%20Softly",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cf/8b/2c/cf8b2c02-308f-fc18-2923-f2ad53767189/mzaf_9192924391156277201.plus.aac.p.m4a",
+     "youtube": "cWMxCE2HTag"
     },
     {
      "rank": 21,
@@ -3997,7 +4401,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Niyam%20Tum%20Se%20Tum%20Tak",
-     "gender": ""
+     "gender": "",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0c/6b/d4/0c6bd4c5-2d76-d8c8-0b53-0ba44e33789d/mzaf_8699417771237482318.plus.aac.p.m4a",
+     "youtube": "im9GvHgQEsE"
     },
     {
      "rank": 22,
@@ -4013,7 +4419,9 @@
      "isrc": "QMFME2664386",
      "deezer": "https://www.deezer.com/track/4319474642",
      "spotify": "https://open.spotify.com/search/Anirudh%20Ravichander%20%26%20Super%20Subu%20One%20Name",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4a/9a/06/4a9a067b-ab21-55bb-7fab-74b48a637ff6/mzaf_14481314289884883851.plus.aac.p.m4a",
+     "youtube": "ts5rqkR0fH0"
     },
     {
      "rank": 23,
@@ -4029,7 +4437,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20MXRCI%20Winning%20Speech",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e3/ae/b6/e3aeb64f-cadd-5830-c39f-6af51cd91670/mzaf_6001527501800958065.plus.aac.p.m4a",
+     "youtube": "vsWxs1tuwDk"
     },
     {
      "rank": 24,
@@ -4045,7 +4455,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Sachin-Jigar%2C%20Arijit%20Singh%20%26%20Amitabh%20Bhattacharya%20Tainu%20Khabar%20Nahi",
-     "gender": ""
+     "gender": "",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b3/f6/32/b3f632a0-fe9b-0d30-7677-b6d1c7a5f033/mzaf_12847738914643821684.plus.aac.p.m4a",
+     "youtube": "-rmGyJnTKXw"
     },
     {
      "rank": 25,
@@ -4061,7 +4473,9 @@
      "isrc": "INS182601343",
      "deezer": "https://www.deezer.com/track/3908139981",
      "spotify": "https://open.spotify.com/search/Shashwat%20Sachdev%2C%20Jasmine%20Sandlas%20%26%20Satinder%20Sartaaj%20Jaiye%20Sajana",
-     "gender": "female + male"
+     "gender": "female + male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/73/32/0e/73320ed3-e5e9-a3b8-97dd-50a5c51d6bb5/mzaf_618715842837216635.plus.aac.p.m4a",
+     "youtube": "WK_PlcL8Tzo"
     },
     {
      "rank": 26,
@@ -4077,7 +4491,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20MXRCI%20Low%20Fade",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e7/d5/65/e7d56521-7bc5-ebfd-2077-b1dce8f86e77/mzaf_9775375529226454017.plus.aac.p.m4a",
+     "youtube": "3j7bhOvW6jw"
     },
     {
      "rank": 27,
@@ -4093,7 +4509,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Diljit%20Dosanjh%20Lover",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/38/d5/7a/38d57a99-39fc-e901-7c45-fa6260ec83c1/mzaf_8083696285926392389.plus.aac.p.m4a",
+     "youtube": "mH_LFkWxpI0"
     },
     {
      "rank": 28,
@@ -4109,7 +4527,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20Ghost",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2d/e0/75/2de075c7-73bb-4650-45df-776e4e54bb9e/mzaf_15270121676009121337.plus.aac.p.m4a",
+     "youtube": "mHIw9jd6knI"
     },
     {
      "rank": 29,
@@ -4125,7 +4545,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20Ikky%20At%20Peace",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/06/7f/76/067f768d-39c7-3841-0f88-572f9d53815b/mzaf_3414908719621496104.plus.aac.p.m4a",
+     "youtube": "jVVwYXV22zg"
     },
     {
      "rank": 30,
@@ -4141,7 +4563,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Navjot%20Ahuja%20Khat",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/41/71/a4/4171a467-7855-a584-6142-52418eee2cd6/mzaf_5236382006187510745.plus.aac.p.m4a",
+     "youtube": "LUgpPmj6nR8"
     },
     {
      "rank": 31,
@@ -4157,7 +4581,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Arijit%20Singh%2C%20Sachin-Jigar%20%26%20Amitabh%20Bhattacharya%20Apna%20Bana%20Le%20%28From%20%22Bhediya%22%29",
-     "gender": ""
+     "gender": "",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/eb/27/61/eb2761c7-d606-0912-dff0-2dc6b69974bd/mzaf_2023722930851223219.plus.aac.p.m4a",
+     "youtube": "ElZfdU54Cp8"
     },
     {
      "rank": 32,
@@ -4173,7 +4599,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20Jay%20Trak%20Wavy",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5f/5e/84/5f5e8495-bd71-97f1-bc2d-8e9bf4591868/mzaf_11556782856079892040.plus.aac.p.m4a",
+     "youtube": "XTp5jaRU3Ws"
     },
     {
      "rank": 33,
@@ -4189,7 +4617,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Arijit%20Singh%20Tujhe%20Kitna%20Chahne%20Lage",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7e/f3/43/7ef34316-c0d1-4c3c-afc9-53716b8f3473/mzaf_13869194700915977502.plus.aac.p.m4a",
+     "youtube": "AgX2II9si7w"
     },
     {
      "rank": 34,
@@ -4205,7 +4635,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Banjaare%20%26%20Roni%20Barsaat",
-     "gender": ""
+     "gender": "",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0f/ac/8e/0fac8e2a-9ea1-42b1-6be4-a261b0b12511/mzaf_6978453566088092568.plus.aac.p.m4a",
+     "youtube": "xXwkptRi4VY"
     },
     {
      "rank": 35,
@@ -4221,7 +4653,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Vishal%20%26%20Shekhar%2C%20KK%20%26%20Shilpa%20Rao%20Khuda%20Jaane",
-     "gender": ""
+     "gender": "",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/07/3e/9b/073e9b86-f18f-f88a-8cf4-aa1173bbea4c/mzaf_1018658659811187633.plus.aac.p.m4a",
+     "youtube": "cmMiyZaSELo"
     },
     {
      "rank": 36,
@@ -4237,7 +4671,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20G-Star",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/60/38/01/6038013e-face-bb46-94ca-a4562eb2a7a2/mzaf_6091102810646848084.plus.aac.p.m4a",
+     "youtube": "8xG0IKpV27c"
     },
     {
      "rank": 37,
@@ -4253,7 +4689,9 @@
      "isrc": "INUM72600833",
      "deezer": "https://www.deezer.com/track/4099201901",
      "spotify": "https://open.spotify.com/search/ARJN%2C%20KDS%2C%20FIFTY4%20%26%20Shreya%20Ghoshal%20KALYANI%20%28Remix%29",
-     "gender": "female + male"
+     "gender": "female + male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7c/17/15/7c1715aa-5d66-3c35-98b9-0db43c64ac8b/mzaf_11793396216235174547.plus.aac.p.m4a",
+     "youtube": "z5y8Clp_TdE"
     },
     {
      "rank": 38,
@@ -4269,7 +4707,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Pritam%20%26%20Mohit%20Chauhan%20Dooriyan",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3a/fd/6c/3afd6c59-09a1-8587-795c-537fdb807e5f/mzaf_14422382797970666821.plus.aac.p.m4a",
+     "youtube": "kPtn26x8TZM"
     },
     {
      "rank": 39,
@@ -4285,7 +4725,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Jxggi%2C%20Dishant%20%26%20Sickboi%20IYKYK",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2b/17/e6/2b17e686-ee4f-8e4d-6389-4b0a1555ddf8/mzaf_8260904297447847523.plus.aac.p.m4a",
+     "youtube": "rXLcHtVbtJE"
     },
     {
      "rank": 40,
@@ -4301,7 +4743,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Shashwat%20Sachdev%2C%20Afsana%20Khan%2C%20Irshad%20Kamil%20%26%20Reble%20Naal%20Nachna",
-     "gender": "female + male"
+     "gender": "female + male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1c/43/3e/1c433e7a-121c-b69b-8715-f86f293bec55/mzaf_3795086823275251744.plus.aac.p.m4a",
+     "youtube": "TFTnJzWRTJ8"
     },
     {
      "rank": 41,
@@ -4317,7 +4761,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Mithoon%20Darkhaast%20%28feat.%20Arijit%20Singh%2C%20Sunidhi%20Chauhan%29",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b1/f1/bd/b1f1bd27-1711-1f5d-5093-e4a03f78f09c/mzaf_14087819254288091059.plus.aac.p.m4a",
+     "youtube": "LMnJp_dSdnw"
     },
     {
      "rank": 42,
@@ -4333,7 +4779,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Banjaare%20Bairan",
-     "gender": ""
+     "gender": "",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0c/d8/56/0cd85678-5b5b-4b2b-a2e6-86c9a73b5384/mzaf_89108539719013236.plus.aac.p.m4a",
+     "youtube": "oafxkMv4xnc"
     },
     {
      "rank": 43,
@@ -4349,7 +4797,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Navaan%20Sandhu%20Deewane%20%28feat.%20BIR%29",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d0/c4/38/d0c43865-d80a-3a54-3bb8-271d9ae174e8/mzaf_16882632517618648753.plus.aac.p.m4a",
+     "youtube": "6aFtOVJGh-I"
     },
     {
      "rank": 44,
@@ -4365,7 +4815,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Pritam%20%26%20Arijit%20Singh%20Hawayein",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/15/d1/a8/15d1a862-edcd-6a92-624a-2bbf0f7eff26/mzaf_7165241817401822857.plus.aac.p.m4a",
+     "youtube": "cYOB941gyXI"
     },
     {
      "rank": 45,
@@ -4381,7 +4833,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20Jackpot",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ea/f0/64/eaf064b4-00fb-57cd-fbb0-8820ada82f6b/mzaf_13130156218430781457.plus.aac.p.m4a",
+     "youtube": "yM5APO87aNU"
     },
     {
      "rank": 46,
@@ -4397,7 +4851,9 @@
      "isrc": "INT202606774",
      "deezer": "https://www.deezer.com/track/3877841361",
      "spotify": "https://open.spotify.com/search/Sai%20Abhyankkar%2C%20Shruti%20Haasan%20%26%20Vivek%20Pavazha%20Malli%20%28From%20%22Think%20Indie%22%29",
-     "gender": "female + male"
+     "gender": "female + male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/49/e2/97/49e297f2-e69f-616d-c066-dca08cfc222e/mzaf_2291798207633215561.plus.aac.p.m4a",
+     "youtube": "b68HETiNO98"
     },
     {
      "rank": 47,
@@ -4413,7 +4869,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Shashwat%20Sachdev%20%26%20Khan%20Saab%20Jaan%20Se%20Guzarte%20Hain",
-     "gender": ""
+     "gender": "",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c8/b0/5b/c8b05b85-f567-c297-7836-4cf05da7b5ff/mzaf_11748843732238151136.plus.aac.p.m4a",
+     "youtube": "IAONd2d_PDU"
     },
     {
      "rank": 48,
@@ -4429,7 +4887,9 @@
      "isrc": "CAW112500965",
      "deezer": "https://www.deezer.com/track/3495188951",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20Ikky%20Boyfriend",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/64/5b/2b/645b2b11-1249-3ff3-e3af-c02189159868/mzaf_17613725717610713218.plus.aac.p.m4a",
+     "youtube": "5GCfYLguTIs"
     },
     {
      "rank": 49,
@@ -4445,7 +4905,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20LOA",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9f/b3/27/9fb327f2-ce54-2f0c-858c-c94393100cdf/mzaf_11603862009429995589.plus.aac.p.m4a",
+     "youtube": "euWYpzji-Pk"
     },
     {
      "rank": 50,
@@ -4461,7 +4923,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Sai%20Abhyankkar%20%26%20Rokesh%20Alaakaa%20Loova%20%28From%20%22OM%20Chapter%201%3A%20Udhiram%20%20-%20The%20Blood%20Wood%22%29%20%5BTamil%5D",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ee/f1/5c/eef15c70-e45b-4cf1-70ba-51b2dd0d9ce1/mzaf_7594154252279451426.plus.aac.p.m4a",
+     "youtube": "7VsejGzcJmM"
     }
    ],
    "only": [
@@ -4479,7 +4943,9 @@
      "isrc": "GXLEL2633343",
      "deezer": "https://www.deezer.com/track/4300751422",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20MXRCI%20Ashke",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ab/d7/c0/abd7c047-6d91-8278-7e2d-29c8c861ba6b/mzaf_4654636851560936713.plus.aac.p.m4a",
+     "youtube": "Pd1yGW_g2T8"
     },
     {
      "rank": 2,
@@ -4495,7 +4961,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20Luxury",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/30/49/e4/3049e409-8724-20ce-9f8e-36d704cdfc11/mzaf_1160221507768938598.plus.aac.p.m4a",
+     "youtube": "214_iL5BQrI"
     },
     {
      "rank": 3,
@@ -4511,7 +4979,9 @@
      "isrc": "GXLEL2633345",
      "deezer": "https://www.deezer.com/track/4300751442",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20MXRCI%20Straight%20Up",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/29/ab/17/29ab1762-e621-dcd1-45f9-cfea31d346e7/mzaf_6277928135385171838.plus.aac.p.m4a",
+     "youtube": "78iVnV4HU9Y"
     },
     {
      "rank": 4,
@@ -4527,7 +4997,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Shashwat%20Sachdev%2C%20Arijit%20Singh%2C%20Irshad%20Kamil%20%26%20Armaan%20Khan%20Gehra%20Hua",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/22/c7/61/22c761d0-9334-3d67-b1a2-fa2f5d03ac5a/mzaf_1459023243236221324.plus.aac.p.m4a",
+     "youtube": "2kvtJL8Keog"
     },
     {
      "rank": 5,
@@ -4543,7 +5015,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20On%20Top",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/de/8a/d6/de8ad640-b63a-4c66-7fe2-bd554b603890/mzaf_8128986367196844935.plus.aac.p.m4a",
+     "youtube": "aFWDOFg7X2A"
     },
     {
      "rank": 6,
@@ -4559,7 +5033,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Sachin-Jigar%2C%20Arijit%20Singh%2C%20Ed%20Sheeran%2C%20Madhubanti%20Bagchi%20%26%20Kumaar%20Tu%20Mil%20Jaaye%20%28From%20%22KING%22%29",
-     "gender": "female + male"
+     "gender": "female + male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bf/12/a1/bf12a140-0047-6e21-c6aa-ac41717e98cb/mzaf_2837695838683751140.plus.aac.p.m4a",
+     "youtube": "BPZkZpGMpXA"
     },
     {
      "rank": 7,
@@ -4575,7 +5051,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20Antidote",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/83/fd/0a/83fd0a07-7fc9-e07e-520f-ce8ca4327acc/mzaf_14841514026491120213.plus.aac.p.m4a",
+     "youtube": "GYRiW1LI6DI"
     },
     {
      "rank": 8,
@@ -4591,7 +5069,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20Brownie",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a2/09/28/a209283e-418b-9856-637e-3272e6b4ea65/mzaf_11325299167237205117.plus.aac.p.m4a",
+     "youtube": "RA6R22nedK0"
     },
     {
      "rank": 9,
@@ -4607,7 +5087,9 @@
      "isrc": "INT202607447",
      "deezer": "https://www.deezer.com/track/4356614042",
      "spotify": "https://open.spotify.com/search/Paal%20Dabba%20Aeroplane%20%28From%20%22Think%20Indie%22%29",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a5/75/b4/a575b413-0bbc-609a-ec4a-cfa725329eac/mzaf_11030545500268933846.plus.aac.p.m4a",
+     "youtube": "LT9kzvUfvsk"
     },
     {
      "rank": 10,
@@ -4623,7 +5105,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Sai%20Abhyankkar%2C%20Tippu%20%26%20Arun%20Srinivasan%20Veezha%20Veera%20%28From%20%22OM%20Chapter%201%3A%20Udhiram%20%20-%20The%20Blood%20Wood%22%29%20%5BTamil%5D",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6e/3f/60/6e3f6069-7c7b-07c0-9c9c-30200180552c/mzaf_10723764435175811110.plus.aac.p.m4a",
+     "youtube": "-ZnYdmreOrk"
     }
    ],
    "only_total": 50,
@@ -4811,7 +5295,9 @@
      "isrc": "GXLEL2633343",
      "deezer": "https://www.deezer.com/track/4300751422",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20MXRCI%20Ashke",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ab/d7/c0/abd7c047-6d91-8278-7e2d-29c8c861ba6b/mzaf_4654636851560936713.plus.aac.p.m4a",
+     "youtube": "Pd1yGW_g2T8"
     },
     {
      "rank": 2,
@@ -4827,7 +5313,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20Luxury",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/30/49/e4/3049e409-8724-20ce-9f8e-36d704cdfc11/mzaf_1160221507768938598.plus.aac.p.m4a",
+     "youtube": "214_iL5BQrI"
     },
     {
      "rank": 3,
@@ -4843,7 +5331,9 @@
      "isrc": "GXLEL2633345",
      "deezer": "https://www.deezer.com/track/4300751442",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20MXRCI%20Straight%20Up",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/29/ab/17/29ab1762-e621-dcd1-45f9-cfea31d346e7/mzaf_6277928135385171838.plus.aac.p.m4a",
+     "youtube": "78iVnV4HU9Y"
     },
     {
      "rank": 4,
@@ -4859,7 +5349,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Shashwat%20Sachdev%2C%20Arijit%20Singh%2C%20Irshad%20Kamil%20%26%20Armaan%20Khan%20Gehra%20Hua",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/22/c7/61/22c761d0-9334-3d67-b1a2-fa2f5d03ac5a/mzaf_1459023243236221324.plus.aac.p.m4a",
+     "youtube": "2kvtJL8Keog"
     },
     {
      "rank": 5,
@@ -4875,7 +5367,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20On%20Top",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/de/8a/d6/de8ad640-b63a-4c66-7fe2-bd554b603890/mzaf_8128986367196844935.plus.aac.p.m4a",
+     "youtube": "aFWDOFg7X2A"
     },
     {
      "rank": 6,
@@ -4891,7 +5385,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Sachin-Jigar%2C%20Arijit%20Singh%2C%20Ed%20Sheeran%2C%20Madhubanti%20Bagchi%20%26%20Kumaar%20Tu%20Mil%20Jaaye%20%28From%20%22KING%22%29",
-     "gender": "female + male"
+     "gender": "female + male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bf/12/a1/bf12a140-0047-6e21-c6aa-ac41717e98cb/mzaf_2837695838683751140.plus.aac.p.m4a",
+     "youtube": "BPZkZpGMpXA"
     },
     {
      "rank": 7,
@@ -4907,7 +5403,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20Antidote",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/83/fd/0a/83fd0a07-7fc9-e07e-520f-ce8ca4327acc/mzaf_14841514026491120213.plus.aac.p.m4a",
+     "youtube": "GYRiW1LI6DI"
     },
     {
      "rank": 8,
@@ -4923,7 +5421,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20Brownie",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a2/09/28/a209283e-418b-9856-637e-3272e6b4ea65/mzaf_11325299167237205117.plus.aac.p.m4a",
+     "youtube": "RA6R22nedK0"
     },
     {
      "rank": 9,
@@ -4939,7 +5439,9 @@
      "isrc": "INT202607447",
      "deezer": "https://www.deezer.com/track/4356614042",
      "spotify": "https://open.spotify.com/search/Paal%20Dabba%20Aeroplane%20%28From%20%22Think%20Indie%22%29",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a5/75/b4/a575b413-0bbc-609a-ec4a-cfa725329eac/mzaf_11030545500268933846.plus.aac.p.m4a",
+     "youtube": "LT9kzvUfvsk"
     },
     {
      "rank": 10,
@@ -4955,7 +5457,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Sai%20Abhyankkar%2C%20Tippu%20%26%20Arun%20Srinivasan%20Veezha%20Veera%20%28From%20%22OM%20Chapter%201%3A%20Udhiram%20%20-%20The%20Blood%20Wood%22%29%20%5BTamil%5D",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6e/3f/60/6e3f6069-7c7b-07c0-9c9c-30200180552c/mzaf_10723764435175811110.plus.aac.p.m4a",
+     "youtube": "-ZnYdmreOrk"
     },
     {
      "rank": 11,
@@ -4971,7 +5475,9 @@
      "isrc": "USA2P2673547",
      "deezer": "https://www.deezer.com/track/4329040102",
      "spotify": "https://open.spotify.com/search/Rito%20Riba%20%26%20Siddhant%20Kaushal%20Dilruba%20Dilnasheen",
-     "gender": ""
+     "gender": "",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/31/32/9e/31329e93-cc60-df8c-152a-28cbe31c5e57/mzaf_11876332998341388059.plus.aac.p.m4a",
+     "youtube": "Ddm7VUgw5Vw"
     },
     {
      "rank": 12,
@@ -4987,7 +5493,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20Louie%20V%20%28feat.%20Gurlez%20Akhtar%29",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1b/fd/5b/1bfd5b4d-899b-0044-e173-38170c90f83c/mzaf_18266218034844482283.plus.aac.p.m4a",
+     "youtube": "9asQCHyZo_M"
     },
     {
      "rank": 13,
@@ -5003,7 +5511,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20Ikky%20For%20A%20Reason",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/88/c6/5b/88c65b26-c766-69d3-2603-4857e66903d4/mzaf_7154011662261729475.plus.aac.p.m4a",
+     "youtube": "-YlmnPh-6rE"
     },
     {
      "rank": 14,
@@ -5019,7 +5529,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Sai%20Abhyankkar%2C%20Nargis%20Teji%2C%20Asma%20Teji%20%26%20Vivek%20Radhimaa%20%28feat.%20Sai%20Smriti%29%20%5BFrom%20%22Think%20Indie%22%5D",
-     "gender": ""
+     "gender": "",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2e/a9/63/2ea9632f-7efc-4f92-e114-9f35acf6aacd/mzaf_14556452155563338848.plus.aac.p.m4a",
+     "youtube": "jR3rWCBeO6M"
     },
     {
      "rank": 15,
@@ -5035,7 +5547,9 @@
      "isrc": "IND292514769",
      "deezer": "https://www.deezer.com/track/4400433381",
      "spotify": "https://open.spotify.com/search/Sai%20Abhyankkar%20%26%20Thamizh%20Aadhavan%20FA%20FA%20FA%20%28From%20%22O.M%3A%20Operation%20Mole%22%29",
-     "gender": ""
+     "gender": "",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6f/e8/25/6fe8253b-eb6a-f4a9-8c04-6d9f2bae948a/mzaf_1737049833039329423.plus.aac.p.m4a",
+     "youtube": "AZ3U1PkKpYo"
     },
     {
      "rank": 16,
@@ -5051,7 +5565,9 @@
      "isrc": "QMFMG2667291",
      "deezer": "https://www.deezer.com/track/4433238511",
      "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20Baba%20Marley",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cf/84/24/cf8424b4-c971-571d-5a4b-6a20238f40b6/mzaf_17724053930642629505.plus.aac.p.m4a",
+     "youtube": "IOoPL_zmLqk"
     },
     {
      "rank": 17,
@@ -5067,7 +5583,9 @@
      "isrc": "INUM72500914",
      "deezer": "https://www.deezer.com/track/3505907491",
      "spotify": "https://open.spotify.com/search/Anuv%20Jain%20Arz%20Kiya%20Hai%20%20Coke%20Studio%20Bharat",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e7/37/24/e73724af-35c2-505c-5caa-9bb1b3b7c37c/mzaf_15804261838668939498.plus.aac.p.m4a",
+     "youtube": "bP8ATWCvqzw"
     },
     {
      "rank": 18,
@@ -5083,7 +5601,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Bintu%20Pabra%20%26%20Manisha%20Sharma%20Kya%20Baat%20Hai%20%28feat.%20Pranjal%20Dahiya%29",
-     "gender": ""
+     "gender": "",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f2/e7/09/f2e7091c-7852-ec9f-959f-7dbc899b2c35/mzaf_10468624709606355861.plus.aac.p.m4a",
+     "youtube": "uPEW0H0J-YQ"
     },
     {
      "rank": 19,
@@ -5099,7 +5619,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20Ikky%20I%20Really%20Do...",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d0/7d/37/d07d3767-640b-8ef5-bb09-3158add717d2/mzaf_5291182584280425882.plus.aac.p.m4a",
+     "youtube": "K9R7KcaettM"
     },
     {
      "rank": 20,
@@ -5115,7 +5637,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20Ikky%20Softly",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cf/8b/2c/cf8b2c02-308f-fc18-2923-f2ad53767189/mzaf_9192924391156277201.plus.aac.p.m4a",
+     "youtube": "cWMxCE2HTag"
     },
     {
      "rank": 21,
@@ -5131,7 +5655,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Niyam%20Tum%20Se%20Tum%20Tak",
-     "gender": ""
+     "gender": "",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0c/6b/d4/0c6bd4c5-2d76-d8c8-0b53-0ba44e33789d/mzaf_8699417771237482318.plus.aac.p.m4a",
+     "youtube": "im9GvHgQEsE"
     },
     {
      "rank": 22,
@@ -5147,7 +5673,9 @@
      "isrc": "QMFME2664386",
      "deezer": "https://www.deezer.com/track/4319474642",
      "spotify": "https://open.spotify.com/search/Anirudh%20Ravichander%20%26%20Super%20Subu%20One%20Name",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4a/9a/06/4a9a067b-ab21-55bb-7fab-74b48a637ff6/mzaf_14481314289884883851.plus.aac.p.m4a",
+     "youtube": "ts5rqkR0fH0"
     },
     {
      "rank": 23,
@@ -5163,7 +5691,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20MXRCI%20Winning%20Speech",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e3/ae/b6/e3aeb64f-cadd-5830-c39f-6af51cd91670/mzaf_6001527501800958065.plus.aac.p.m4a",
+     "youtube": "vsWxs1tuwDk"
     },
     {
      "rank": 24,
@@ -5179,7 +5709,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Sachin-Jigar%2C%20Arijit%20Singh%20%26%20Amitabh%20Bhattacharya%20Tainu%20Khabar%20Nahi",
-     "gender": ""
+     "gender": "",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b3/f6/32/b3f632a0-fe9b-0d30-7677-b6d1c7a5f033/mzaf_12847738914643821684.plus.aac.p.m4a",
+     "youtube": "-rmGyJnTKXw"
     },
     {
      "rank": 25,
@@ -5195,7 +5727,9 @@
      "isrc": "INS182601343",
      "deezer": "https://www.deezer.com/track/3908139981",
      "spotify": "https://open.spotify.com/search/Shashwat%20Sachdev%2C%20Jasmine%20Sandlas%20%26%20Satinder%20Sartaaj%20Jaiye%20Sajana",
-     "gender": "female + male"
+     "gender": "female + male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/73/32/0e/73320ed3-e5e9-a3b8-97dd-50a5c51d6bb5/mzaf_618715842837216635.plus.aac.p.m4a",
+     "youtube": "WK_PlcL8Tzo"
     },
     {
      "rank": 26,
@@ -5211,7 +5745,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20MXRCI%20Low%20Fade",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e7/d5/65/e7d56521-7bc5-ebfd-2077-b1dce8f86e77/mzaf_9775375529226454017.plus.aac.p.m4a",
+     "youtube": "3j7bhOvW6jw"
     },
     {
      "rank": 27,
@@ -5227,7 +5763,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Diljit%20Dosanjh%20Lover",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/38/d5/7a/38d57a99-39fc-e901-7c45-fa6260ec83c1/mzaf_8083696285926392389.plus.aac.p.m4a",
+     "youtube": "mH_LFkWxpI0"
     },
     {
      "rank": 28,
@@ -5243,7 +5781,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20Ghost",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2d/e0/75/2de075c7-73bb-4650-45df-776e4e54bb9e/mzaf_15270121676009121337.plus.aac.p.m4a",
+     "youtube": "mHIw9jd6knI"
     },
     {
      "rank": 29,
@@ -5259,7 +5799,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20Ikky%20At%20Peace",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/06/7f/76/067f768d-39c7-3841-0f88-572f9d53815b/mzaf_3414908719621496104.plus.aac.p.m4a",
+     "youtube": "jVVwYXV22zg"
     },
     {
      "rank": 30,
@@ -5275,7 +5817,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Navjot%20Ahuja%20Khat",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/41/71/a4/4171a467-7855-a584-6142-52418eee2cd6/mzaf_5236382006187510745.plus.aac.p.m4a",
+     "youtube": "LUgpPmj6nR8"
     },
     {
      "rank": 31,
@@ -5291,7 +5835,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Arijit%20Singh%2C%20Sachin-Jigar%20%26%20Amitabh%20Bhattacharya%20Apna%20Bana%20Le%20%28From%20%22Bhediya%22%29",
-     "gender": ""
+     "gender": "",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/eb/27/61/eb2761c7-d606-0912-dff0-2dc6b69974bd/mzaf_2023722930851223219.plus.aac.p.m4a",
+     "youtube": "ElZfdU54Cp8"
     },
     {
      "rank": 32,
@@ -5307,7 +5853,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20Jay%20Trak%20Wavy",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5f/5e/84/5f5e8495-bd71-97f1-bc2d-8e9bf4591868/mzaf_11556782856079892040.plus.aac.p.m4a",
+     "youtube": "XTp5jaRU3Ws"
     },
     {
      "rank": 33,
@@ -5323,7 +5871,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Arijit%20Singh%20Tujhe%20Kitna%20Chahne%20Lage",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7e/f3/43/7ef34316-c0d1-4c3c-afc9-53716b8f3473/mzaf_13869194700915977502.plus.aac.p.m4a",
+     "youtube": "AgX2II9si7w"
     },
     {
      "rank": 34,
@@ -5339,7 +5889,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Banjaare%20%26%20Roni%20Barsaat",
-     "gender": ""
+     "gender": "",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0f/ac/8e/0fac8e2a-9ea1-42b1-6be4-a261b0b12511/mzaf_6978453566088092568.plus.aac.p.m4a",
+     "youtube": "xXwkptRi4VY"
     },
     {
      "rank": 35,
@@ -5355,7 +5907,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Vishal%20%26%20Shekhar%2C%20KK%20%26%20Shilpa%20Rao%20Khuda%20Jaane",
-     "gender": ""
+     "gender": "",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/07/3e/9b/073e9b86-f18f-f88a-8cf4-aa1173bbea4c/mzaf_1018658659811187633.plus.aac.p.m4a",
+     "youtube": "cmMiyZaSELo"
     },
     {
      "rank": 36,
@@ -5371,7 +5925,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20G-Star",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/60/38/01/6038013e-face-bb46-94ca-a4562eb2a7a2/mzaf_6091102810646848084.plus.aac.p.m4a",
+     "youtube": "8xG0IKpV27c"
     },
     {
      "rank": 37,
@@ -5387,7 +5943,9 @@
      "isrc": "INUM72600833",
      "deezer": "https://www.deezer.com/track/4099201901",
      "spotify": "https://open.spotify.com/search/ARJN%2C%20KDS%2C%20FIFTY4%20%26%20Shreya%20Ghoshal%20KALYANI%20%28Remix%29",
-     "gender": "female + male"
+     "gender": "female + male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7c/17/15/7c1715aa-5d66-3c35-98b9-0db43c64ac8b/mzaf_11793396216235174547.plus.aac.p.m4a",
+     "youtube": "z5y8Clp_TdE"
     },
     {
      "rank": 38,
@@ -5403,7 +5961,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Pritam%20%26%20Mohit%20Chauhan%20Dooriyan",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3a/fd/6c/3afd6c59-09a1-8587-795c-537fdb807e5f/mzaf_14422382797970666821.plus.aac.p.m4a",
+     "youtube": "kPtn26x8TZM"
     },
     {
      "rank": 39,
@@ -5419,7 +5979,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Jxggi%2C%20Dishant%20%26%20Sickboi%20IYKYK",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2b/17/e6/2b17e686-ee4f-8e4d-6389-4b0a1555ddf8/mzaf_8260904297447847523.plus.aac.p.m4a",
+     "youtube": "rXLcHtVbtJE"
     },
     {
      "rank": 40,
@@ -5435,7 +5997,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Shashwat%20Sachdev%2C%20Afsana%20Khan%2C%20Irshad%20Kamil%20%26%20Reble%20Naal%20Nachna",
-     "gender": "female + male"
+     "gender": "female + male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1c/43/3e/1c433e7a-121c-b69b-8715-f86f293bec55/mzaf_3795086823275251744.plus.aac.p.m4a",
+     "youtube": "TFTnJzWRTJ8"
     },
     {
      "rank": 41,
@@ -5451,7 +6015,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Mithoon%20Darkhaast%20%28feat.%20Arijit%20Singh%2C%20Sunidhi%20Chauhan%29",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b1/f1/bd/b1f1bd27-1711-1f5d-5093-e4a03f78f09c/mzaf_14087819254288091059.plus.aac.p.m4a",
+     "youtube": "LMnJp_dSdnw"
     },
     {
      "rank": 42,
@@ -5467,7 +6033,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Banjaare%20Bairan",
-     "gender": ""
+     "gender": "",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0c/d8/56/0cd85678-5b5b-4b2b-a2e6-86c9a73b5384/mzaf_89108539719013236.plus.aac.p.m4a",
+     "youtube": "oafxkMv4xnc"
     },
     {
      "rank": 43,
@@ -5483,7 +6051,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Navaan%20Sandhu%20Deewane%20%28feat.%20BIR%29",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d0/c4/38/d0c43865-d80a-3a54-3bb8-271d9ae174e8/mzaf_16882632517618648753.plus.aac.p.m4a",
+     "youtube": "6aFtOVJGh-I"
     },
     {
      "rank": 44,
@@ -5499,7 +6069,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Pritam%20%26%20Arijit%20Singh%20Hawayein",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/15/d1/a8/15d1a862-edcd-6a92-624a-2bbf0f7eff26/mzaf_7165241817401822857.plus.aac.p.m4a",
+     "youtube": "cYOB941gyXI"
     },
     {
      "rank": 45,
@@ -5515,7 +6087,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20Jackpot",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ea/f0/64/eaf064b4-00fb-57cd-fbb0-8820ada82f6b/mzaf_13130156218430781457.plus.aac.p.m4a",
+     "youtube": "yM5APO87aNU"
     },
     {
      "rank": 46,
@@ -5531,7 +6105,9 @@
      "isrc": "INT202606774",
      "deezer": "https://www.deezer.com/track/3877841361",
      "spotify": "https://open.spotify.com/search/Sai%20Abhyankkar%2C%20Shruti%20Haasan%20%26%20Vivek%20Pavazha%20Malli%20%28From%20%22Think%20Indie%22%29",
-     "gender": "female + male"
+     "gender": "female + male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/49/e2/97/49e297f2-e69f-616d-c066-dca08cfc222e/mzaf_2291798207633215561.plus.aac.p.m4a",
+     "youtube": "b68HETiNO98"
     },
     {
      "rank": 47,
@@ -5547,7 +6123,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Shashwat%20Sachdev%20%26%20Khan%20Saab%20Jaan%20Se%20Guzarte%20Hain",
-     "gender": ""
+     "gender": "",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c8/b0/5b/c8b05b85-f567-c297-7836-4cf05da7b5ff/mzaf_11748843732238151136.plus.aac.p.m4a",
+     "youtube": "IAONd2d_PDU"
     },
     {
      "rank": 48,
@@ -5563,7 +6141,9 @@
      "isrc": "CAW112500965",
      "deezer": "https://www.deezer.com/track/3495188951",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20Ikky%20Boyfriend",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/64/5b/2b/645b2b11-1249-3ff3-e3af-c02189159868/mzaf_17613725717610713218.plus.aac.p.m4a",
+     "youtube": "5GCfYLguTIs"
     },
     {
      "rank": 49,
@@ -5579,7 +6159,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20LOA",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9f/b3/27/9fb327f2-ce54-2f0c-858c-c94393100cdf/mzaf_11603862009429995589.plus.aac.p.m4a",
+     "youtube": "euWYpzji-Pk"
     },
     {
      "rank": 50,
@@ -5595,7 +6177,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Sai%20Abhyankkar%20%26%20Rokesh%20Alaakaa%20Loova%20%28From%20%22OM%20Chapter%201%3A%20Udhiram%20%20-%20The%20Blood%20Wood%22%29%20%5BTamil%5D",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ee/f1/5c/eef15c70-e45b-4cf1-70ba-51b2dd0d9ce1/mzaf_7594154252279451426.plus.aac.p.m4a",
+     "youtube": "7VsejGzcJmM"
     }
    ],
    "only": [
@@ -5613,7 +6197,9 @@
      "isrc": "GXLEL2633343",
      "deezer": "https://www.deezer.com/track/4300751422",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20MXRCI%20Ashke",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ab/d7/c0/abd7c047-6d91-8278-7e2d-29c8c861ba6b/mzaf_4654636851560936713.plus.aac.p.m4a",
+     "youtube": "Pd1yGW_g2T8"
     },
     {
      "rank": 2,
@@ -5629,7 +6215,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20Luxury",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/30/49/e4/3049e409-8724-20ce-9f8e-36d704cdfc11/mzaf_1160221507768938598.plus.aac.p.m4a",
+     "youtube": "214_iL5BQrI"
     },
     {
      "rank": 3,
@@ -5645,7 +6233,9 @@
      "isrc": "GXLEL2633345",
      "deezer": "https://www.deezer.com/track/4300751442",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20MXRCI%20Straight%20Up",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/29/ab/17/29ab1762-e621-dcd1-45f9-cfea31d346e7/mzaf_6277928135385171838.plus.aac.p.m4a",
+     "youtube": "78iVnV4HU9Y"
     },
     {
      "rank": 4,
@@ -5661,7 +6251,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Shashwat%20Sachdev%2C%20Arijit%20Singh%2C%20Irshad%20Kamil%20%26%20Armaan%20Khan%20Gehra%20Hua",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/22/c7/61/22c761d0-9334-3d67-b1a2-fa2f5d03ac5a/mzaf_1459023243236221324.plus.aac.p.m4a",
+     "youtube": "2kvtJL8Keog"
     },
     {
      "rank": 5,
@@ -5677,7 +6269,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20On%20Top",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/de/8a/d6/de8ad640-b63a-4c66-7fe2-bd554b603890/mzaf_8128986367196844935.plus.aac.p.m4a",
+     "youtube": "aFWDOFg7X2A"
     },
     {
      "rank": 6,
@@ -5693,7 +6287,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Sachin-Jigar%2C%20Arijit%20Singh%2C%20Ed%20Sheeran%2C%20Madhubanti%20Bagchi%20%26%20Kumaar%20Tu%20Mil%20Jaaye%20%28From%20%22KING%22%29",
-     "gender": "female + male"
+     "gender": "female + male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bf/12/a1/bf12a140-0047-6e21-c6aa-ac41717e98cb/mzaf_2837695838683751140.plus.aac.p.m4a",
+     "youtube": "BPZkZpGMpXA"
     },
     {
      "rank": 7,
@@ -5709,7 +6305,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20Antidote",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/83/fd/0a/83fd0a07-7fc9-e07e-520f-ce8ca4327acc/mzaf_14841514026491120213.plus.aac.p.m4a",
+     "youtube": "GYRiW1LI6DI"
     },
     {
      "rank": 8,
@@ -5725,7 +6323,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20Brownie",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a2/09/28/a209283e-418b-9856-637e-3272e6b4ea65/mzaf_11325299167237205117.plus.aac.p.m4a",
+     "youtube": "RA6R22nedK0"
     },
     {
      "rank": 9,
@@ -5741,7 +6341,9 @@
      "isrc": "INT202607447",
      "deezer": "https://www.deezer.com/track/4356614042",
      "spotify": "https://open.spotify.com/search/Paal%20Dabba%20Aeroplane%20%28From%20%22Think%20Indie%22%29",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a5/75/b4/a575b413-0bbc-609a-ec4a-cfa725329eac/mzaf_11030545500268933846.plus.aac.p.m4a",
+     "youtube": "LT9kzvUfvsk"
     },
     {
      "rank": 10,
@@ -5757,7 +6359,9 @@
      "isrc": "",
      "deezer": "",
      "spotify": "https://open.spotify.com/search/Sai%20Abhyankkar%2C%20Tippu%20%26%20Arun%20Srinivasan%20Veezha%20Veera%20%28From%20%22OM%20Chapter%201%3A%20Udhiram%20%20-%20The%20Blood%20Wood%22%29%20%5BTamil%5D",
-     "gender": "male"
+     "gender": "male",
+     "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6e/3f/60/6e3f6069-7c7b-07c0-9c9c-30200180552c/mzaf_10723764435175811110.plus.aac.p.m4a",
+     "youtube": "-ZnYdmreOrk"
     }
    ],
    "only_total": 50,

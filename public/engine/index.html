@@ -18,7 +18,7 @@
 <a href="/delhi/">Delhi</a>
 <a href="/playlists/">Playlists</a>
 <a href="/engine/" class="on">Engine</a></nav>
-  <span class="stamp" data-built="2026-12-20T19:53:09+00:00">Refreshed 21 Dec 2026, 01:23 IST</span>
+  <span class="stamp" data-built="2026-12-20T20:01:59+00:00">Refreshed 21 Dec 2026, 01:31 IST</span>
 </header>
 <main>
 
@@ -46,7 +46,9 @@
   <p class="bl" id="eng-status">Waiting for a seed.</p>
   <ul class="tracks" id="eng-out"></ul>
   <div class="ex" id="eng-actions" hidden>
-    <button class="btn" id="eng-copy">Copy tracklist</button>
+    <a class="btn" id="eng-yt" target="_blank" rel="noopener" hidden>Open as YouTube playlist</a>
+    <button class="btn ghost" data-addall>Add all to my playlist</button>
+    <button class="btn ghost" id="eng-copy">Copy tracklist</button>
     <a class="btn ghost" id="eng-m3u" download>Download m3u</a>
   </div>
 </section>
@@ -66,11 +68,13 @@
   free, public data, refreshed by a scheduled job, and nothing here is guessed.</p>
   <p><strong>Where it comes from.</strong> Charts: Apple Music country charts (marketing
   tools feed). Track metadata and ISRC: Deezer. Artist places, gender and releases: MusicBrainz.
-  Lyric lines: LRCLIB. No account, no key, no paid tier.</p>
+  Lyric lines: LRCLIB. Previews: iTunes lookup. YouTube links: the first result of a
+  public YouTube search, unofficial and now and then the wrong video. No account, no
+  key, no paid tier.</p>
   <p><strong>What does not exist.</strong> No city-level listening chart is published for
   any Indian city, and no state-level chart exists at all, free or paid. City pages say so
   rather than inventing a number. Spotify and Apple links are search links unless noted.</p>
-  <p class="tiny">Built 20 Dec 2026, 19:53 UTC. One lyric line per track,
+  <p class="tiny">Built 20 Dec 2026, 20:01 UTC. One lyric line per track,
   linked, never full lyrics.</p>
 </footer>
 <script src="../app.js" defer></script>
