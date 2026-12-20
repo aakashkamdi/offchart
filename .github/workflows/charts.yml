@@ -9,8 +9,6 @@ on:
 
 permissions:
   contents: write
-  pages: write
-  id-token: write
 
 concurrency:
   group: charts
@@ -45,15 +43,4 @@ jobs:
           git pull --rebase --autostash origin main || true
           git push || echo "snapshot commit skipped: branch moved during the run"
 
-      - uses: actions/configure-pages@v5
 
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: public
-
-      - uses: actions/deploy-pages@v4
-        id: deployment
-
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
