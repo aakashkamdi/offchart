@@ -622,7 +622,7 @@ def ist_human(iso):
 BUILD_STAMP = NOW.isoformat(timespec="seconds")
 
 
-def page_shell(title, desc, body, active, root=""):
+def page_shell(title, desc, body, active, root="", extra_script=""):
     built = BUILD_STAMP
     built_human = ist_human(built)
     return f"""<!doctype html>
@@ -657,6 +657,7 @@ def page_shell(title, desc, body, active, root=""):
   linked, never full lyrics.</p>
 </footer>
 <script src="{root}app.js" defer></script>
+{extra_script}
 </body>
 </html>
 """
@@ -1006,7 +1007,8 @@ def render_engine(payload, playlists):
     write_page(os.path.join("engine", "index.html"), page_shell(
         "Engine - offchart",
         "Seed a song, artist or city and get picks from the chart data, each with the reason it was chosen.",
-        body, "engine", root="../"))
+        body, "engine", root="../",
+        extra_script='<script src="../engine.js" defer></script>'))
 
 
 def write_page(rel, html):
