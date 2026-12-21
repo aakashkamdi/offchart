@@ -1,85 +1,85 @@
 {
- "generated": "2026-12-21T15:23:36+00:00",
+ "generated": "2026-12-21T15:37:32+00:00",
  "countries": [
   {
    "code": "us",
    "name": "United States",
-   "updated": "Mon, 21 Dec 2026 15:23:37 +0000"
+   "updated": "Mon, 21 Dec 2026 15:37:33 +0000"
   },
   {
    "code": "gb",
    "name": "United Kingdom",
-   "updated": "Mon, 21 Dec 2026 15:23:37 +0000"
+   "updated": "Mon, 21 Dec 2026 15:37:33 +0000"
   },
   {
    "code": "ca",
    "name": "Canada",
-   "updated": "Mon, 21 Dec 2026 15:23:37 +0000"
+   "updated": "Mon, 21 Dec 2026 15:37:33 +0000"
   },
   {
    "code": "au",
    "name": "Australia",
-   "updated": "Mon, 21 Dec 2026 15:23:37 +0000"
+   "updated": "Mon, 21 Dec 2026 15:37:32 +0000"
   },
   {
    "code": "de",
    "name": "Germany",
-   "updated": "Mon, 21 Dec 2026 15:23:37 +0000"
+   "updated": "Mon, 21 Dec 2026 15:37:32 +0000"
   },
   {
    "code": "fr",
    "name": "France",
-   "updated": "Mon, 21 Dec 2026 15:23:37 +0000"
+   "updated": "Mon, 21 Dec 2026 15:37:32 +0000"
   },
   {
    "code": "es",
    "name": "Spain",
-   "updated": "Mon, 21 Dec 2026 15:23:37 +0000"
+   "updated": "Mon, 21 Dec 2026 15:37:33 +0000"
   },
   {
    "code": "it",
    "name": "Italy",
-   "updated": "Mon, 21 Dec 2026 15:23:38 +0000"
+   "updated": "Mon, 21 Dec 2026 15:37:33 +0000"
   },
   {
    "code": "br",
    "name": "Brazil",
-   "updated": "Mon, 21 Dec 2026 15:23:38 +0000"
+   "updated": "Mon, 21 Dec 2026 15:37:33 +0000"
   },
   {
    "code": "mx",
    "name": "Mexico",
-   "updated": "Mon, 21 Dec 2026 15:23:38 +0000"
+   "updated": "Mon, 21 Dec 2026 15:37:33 +0000"
   },
   {
    "code": "jp",
    "name": "Japan",
-   "updated": "Mon, 21 Dec 2026 15:23:38 +0000"
+   "updated": "Mon, 21 Dec 2026 15:37:33 +0000"
   },
   {
    "code": "kr",
    "name": "South Korea",
-   "updated": "Mon, 21 Dec 2026 15:23:38 +0000"
+   "updated": "Mon, 21 Dec 2026 15:37:33 +0000"
   },
   {
    "code": "id",
    "name": "Indonesia",
-   "updated": "Mon, 21 Dec 2026 15:23:38 +0000"
+   "updated": "Mon, 21 Dec 2026 15:37:34 +0000"
   },
   {
    "code": "ng",
    "name": "Nigeria",
-   "updated": "Mon, 21 Dec 2026 15:23:38 +0000"
+   "updated": "Mon, 21 Dec 2026 15:37:34 +0000"
   },
   {
    "code": "za",
    "name": "South Africa",
-   "updated": "Mon, 21 Dec 2026 15:23:38 +0000"
+   "updated": "Mon, 21 Dec 2026 15:37:34 +0000"
   },
   {
    "code": "in",
    "name": "India",
-   "updated": "Mon, 21 Dec 2026 15:23:38 +0000"
+   "updated": "Mon, 21 Dec 2026 15:37:34 +0000"
   }
  ],
  "missing": [],
@@ -1393,7 +1393,7 @@
      "latest": null,
      "fans": null,
      "deezer": "",
-     "place": "United Kingdom"
+     "place": ""
     },
     {
      "name": "Olivia Rodrigo",
@@ -1401,7 +1401,7 @@
      "latest": null,
      "fans": null,
      "deezer": "",
-     "place": ""
+     "place": "United States"
     },
     {
      "name": "SIENNA SPIRO",
@@ -1425,7 +1425,7 @@
      "latest": null,
      "fans": null,
      "deezer": "",
-     "place": ""
+     "place": "United States"
     },
     {
      "name": "Anuel AA",
@@ -1441,7 +1441,7 @@
      "latest": null,
      "fans": null,
      "deezer": "",
-     "place": ""
+     "place": "United States"
     },
     {
      "name": "Ashe",
@@ -1449,7 +1449,7 @@
      "latest": null,
      "fans": null,
      "deezer": "",
-     "place": "United States"
+     "place": ""
     },
     {
      "name": "Bad Bunny",
@@ -1465,7 +1465,7 @@
      "latest": null,
      "fans": null,
      "deezer": "",
-     "place": ""
+     "place": "London"
     },
     {
      "name": "Bobby Helms",
@@ -1479,11 +1479,32 @@
    "artists_label": "Artists on this chart, with the place MusicBrainz records for them",
    "lines": [
     {
+     "line": "I don't want a lot for Christmas",
+     "track": "All I Want for Christmas Is You",
+     "artist": "Mariah Carey",
+     "apple_url": "https://music.apple.com/us/album/all-i-want-for-christmas-is-you/585972750?i=585972803",
+     "link": "https://lrclib.net/search?q=Mariah+Carey+All+I+Want+for+Christmas+Is+You"
+    },
+    {
+     "line": "Last Christmas, I gave you my heart",
+     "track": "Last Christmas (Single Version)",
+     "artist": "Wham!",
+     "apple_url": "https://music.apple.com/us/album/last-christmas-single-version/202117886?i=202117984",
+     "link": "https://lrclib.net/search?q=Wham%21+Last+Christmas+%28Single+Version%29"
+    },
+    {
      "line": "We see the sun rise into another day",
      "track": "Flower In A Hurricane",
      "artist": "Justice, SZA, King Gizzard & The Lizard Wizard & Tame Impala",
      "apple_url": "https://music.apple.com/gb/album/flower-in-a-hurricane/6812476961?i=6812477273",
      "link": "https://lrclib.net/search?q=Justice%2C+SZA%2C+King+Gizzard+%26+The+Lizard+Wizard+%26+Tame+Impala+Flower+In+A+Hurricane"
+    },
+    {
+     "line": "Santa, tell me if you're really there",
+     "track": "Santa Tell Me",
+     "artist": "Ariana Grande",
+     "apple_url": "https://music.apple.com/us/album/santa-tell-me/1444319981?i=1444319982",
+     "link": "https://lrclib.net/search?q=Ariana+Grande+Santa+Tell+Me"
     },
     {
      "line": "It's beginning to look a lot like Christmas",
@@ -1498,20 +1519,6 @@
      "artist": "Kelly Clarkson",
      "apple_url": "https://music.apple.com/us/album/underneath-the-tree/1537216364?i=1537216368",
      "link": "https://lrclib.net/search?q=Kelly+Clarkson+Underneath+the+Tree"
-    },
-    {
-     "line": "Jingle bell, jingle bell, jingle bell rock",
-     "track": "Jingle Bell Rock",
-     "artist": "Bobby Helms",
-     "apple_url": "https://music.apple.com/us/album/jingle-bell-rock/1358462130?i=1358462132",
-     "link": "https://lrclib.net/search?q=Bobby+Helms+Jingle+Bell+Rock"
-    },
-    {
-     "line": "Don't cry, snowman, not in front of me",
-     "track": "Snowman",
-     "artist": "Sia",
-     "apple_url": "https://music.apple.com/us/album/snowman/1440098012?i=1440098017",
-     "link": "https://lrclib.net/search?q=Sia+Snowman"
     }
    ]
   },
@@ -1854,8 +1861,8 @@
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e7/37/24/e73724af-35c2-505c-5caa-9bb1b3b7c37c/mzaf_15804261838668939498.plus.aac.p.m4a",
      "youtube": "bP8ATWCvqzw",
-     "entry": 48,
-     "exit": 101,
+     "entry": 216,
+     "exit": 292,
      "cut_unsure": false
     },
     {
@@ -2064,8 +2071,8 @@
      "gender": "",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b3/f6/32/b3f632a0-fe9b-0d30-7677-b6d1c7a5f033/mzaf_12847738914643821684.plus.aac.p.m4a",
      "youtube": "-rmGyJnTKXw",
-     "entry": 36,
-     "exit": 91,
+     "entry": 26,
+     "exit": 74,
      "cut_unsure": false
     },
     {
@@ -2169,8 +2176,8 @@
      "gender": "",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0f/ac/8e/0fac8e2a-9ea1-42b1-6be4-a261b0b12511/mzaf_6978453566088092568.plus.aac.p.m4a",
      "youtube": "xXwkptRi4VY",
-     "entry": 24,
-     "exit": 77,
+     "entry": 69,
+     "exit": 111,
      "cut_unsure": false
     },
     {
@@ -2316,9 +2323,9 @@
      "gender": "",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/07/3e/9b/073e9b86-f18f-f88a-8cf4-aa1173bbea4c/mzaf_1018658659811187633.plus.aac.p.m4a",
      "youtube": "cmMiyZaSELo",
-     "entry": 84,
-     "exit": 137,
-     "cut_unsure": false
+     "entry": 189,
+     "exit": 245,
+     "cut_unsure": true
     },
     {
      "rank": 39,
@@ -2337,9 +2344,9 @@
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b1/f1/bd/b1f1bd27-1711-1f5d-5093-e4a03f78f09c/mzaf_14087819254288091059.plus.aac.p.m4a",
      "youtube": "LMnJp_dSdnw",
-     "entry": null,
-     "exit": null,
-     "cut_unsure": true
+     "entry": 87,
+     "exit": 137,
+     "cut_unsure": false
     },
     {
      "rank": 40,
@@ -2358,9 +2365,9 @@
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3a/fd/6c/3afd6c59-09a1-8587-795c-537fdb807e5f/mzaf_14422382797970666821.plus.aac.p.m4a",
      "youtube": "kPtn26x8TZM",
-     "entry": 60,
-     "exit": 113,
-     "cut_unsure": false
+     "entry": 85,
+     "exit": 122,
+     "cut_unsure": true
     },
     {
      "rank": 41,
@@ -2421,8 +2428,8 @@
      "gender": "",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0c/d8/56/0cd85678-5b5b-4b2b-a2e6-86c9a73b5384/mzaf_89108539719013236.plus.aac.p.m4a",
      "youtube": "oafxkMv4xnc",
-     "entry": 24,
-     "exit": 79,
+     "entry": 6,
+     "exit": 82,
      "cut_unsure": false
     },
     {
@@ -2505,8 +2512,8 @@
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/15/d1/a8/15d1a862-edcd-6a92-624a-2bbf0f7eff26/mzaf_7165241817401822857.plus.aac.p.m4a",
      "youtube": "cYOB941gyXI",
-     "entry": 76,
-     "exit": 129,
+     "entry": 22,
+     "exit": 76,
      "cut_unsure": false
     },
     {
@@ -2906,8 +2913,8 @@
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e7/37/24/e73724af-35c2-505c-5caa-9bb1b3b7c37c/mzaf_15804261838668939498.plus.aac.p.m4a",
      "youtube": "bP8ATWCvqzw",
-     "entry": 48,
-     "exit": 101,
+     "entry": 216,
+     "exit": 292,
      "cut_unsure": false
     },
     {
@@ -3107,13 +3114,6 @@
      "link": "https://lrclib.net/search?q=Karan+Aujla+%26+MXRCI+Ashke"
     },
     {
-     "line": "You already know it's the Gur Sidhu Music",
-     "track": "Luxury",
-     "artist": "Cheema Y & Gur Sidhu",
-     "apple_url": "https://music.apple.com/in/album/luxury/6838298907?i=6838298913",
-     "link": "https://lrclib.net/search?q=Cheema+Y+%26+Gur+Sidhu+Luxury"
-    },
-    {
      "line": "ਮੁੰਡੇ att ਦੇ ਸ਼ਿਕਾਰੀ, ਓਹਦੇ ਨਾਮ ਦੀ ਖ਼ੁਮਾਰੀ",
      "track": "Straight Up",
      "artist": "Karan Aujla & MXRCI",
@@ -3140,6 +3140,13 @@
      "artist": "Karan Aujla",
      "apple_url": "https://music.apple.com/in/album/antidote/1753101056?i=1753101077",
      "link": "https://lrclib.net/search?q=Karan+Aujla+Antidote"
+    },
+    {
+     "line": "காதல் வேணா சொன்னன், காதல் பண்ண சொன்னா என்ன",
+     "track": "Aeroplane (From \"Think Indie\")",
+     "artist": "Paal Dabba",
+     "apple_url": "https://music.apple.com/in/album/aeroplane-from-think-indie/6824423320?i=6824423330",
+     "link": "https://lrclib.net/search?q=Paal+Dabba+Aeroplane+%28From+%22Think+Indie%22%29"
     }
    ]
   },
@@ -3482,8 +3489,8 @@
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e7/37/24/e73724af-35c2-505c-5caa-9bb1b3b7c37c/mzaf_15804261838668939498.plus.aac.p.m4a",
      "youtube": "bP8ATWCvqzw",
-     "entry": 48,
-     "exit": 101,
+     "entry": 216,
+     "exit": 292,
      "cut_unsure": false
     },
     {
@@ -3692,8 +3699,8 @@
      "gender": "",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b3/f6/32/b3f632a0-fe9b-0d30-7677-b6d1c7a5f033/mzaf_12847738914643821684.plus.aac.p.m4a",
      "youtube": "-rmGyJnTKXw",
-     "entry": 36,
-     "exit": 91,
+     "entry": 26,
+     "exit": 74,
      "cut_unsure": false
     },
     {
@@ -3797,8 +3804,8 @@
      "gender": "",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0f/ac/8e/0fac8e2a-9ea1-42b1-6be4-a261b0b12511/mzaf_6978453566088092568.plus.aac.p.m4a",
      "youtube": "xXwkptRi4VY",
-     "entry": 24,
-     "exit": 77,
+     "entry": 69,
+     "exit": 111,
      "cut_unsure": false
     },
     {
@@ -3944,9 +3951,9 @@
      "gender": "",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/07/3e/9b/073e9b86-f18f-f88a-8cf4-aa1173bbea4c/mzaf_1018658659811187633.plus.aac.p.m4a",
      "youtube": "cmMiyZaSELo",
-     "entry": 84,
-     "exit": 137,
-     "cut_unsure": false
+     "entry": 189,
+     "exit": 245,
+     "cut_unsure": true
     },
     {
      "rank": 39,
@@ -3965,9 +3972,9 @@
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b1/f1/bd/b1f1bd27-1711-1f5d-5093-e4a03f78f09c/mzaf_14087819254288091059.plus.aac.p.m4a",
      "youtube": "LMnJp_dSdnw",
-     "entry": null,
-     "exit": null,
-     "cut_unsure": true
+     "entry": 87,
+     "exit": 137,
+     "cut_unsure": false
     },
     {
      "rank": 40,
@@ -3986,9 +3993,9 @@
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3a/fd/6c/3afd6c59-09a1-8587-795c-537fdb807e5f/mzaf_14422382797970666821.plus.aac.p.m4a",
      "youtube": "kPtn26x8TZM",
-     "entry": 60,
-     "exit": 113,
-     "cut_unsure": false
+     "entry": 85,
+     "exit": 122,
+     "cut_unsure": true
     },
     {
      "rank": 41,
@@ -4049,8 +4056,8 @@
      "gender": "",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0c/d8/56/0cd85678-5b5b-4b2b-a2e6-86c9a73b5384/mzaf_89108539719013236.plus.aac.p.m4a",
      "youtube": "oafxkMv4xnc",
-     "entry": 24,
-     "exit": 79,
+     "entry": 6,
+     "exit": 82,
      "cut_unsure": false
     },
     {
@@ -4133,8 +4140,8 @@
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/15/d1/a8/15d1a862-edcd-6a92-624a-2bbf0f7eff26/mzaf_7165241817401822857.plus.aac.p.m4a",
      "youtube": "cYOB941gyXI",
-     "entry": 76,
-     "exit": 129,
+     "entry": 22,
+     "exit": 76,
      "cut_unsure": false
     },
     {
@@ -4437,7 +4444,7 @@
      "name": "MC STAN",
      "type": "Person",
      "dis": "",
-     "fans": 839,
+     "fans": 840,
      "albums": 34,
      "deezer": "https://www.deezer.com/artist/57267132",
      "latest": {
@@ -4472,20 +4479,6 @@
       "title": "Why Cheat India",
       "date": "2019-03",
       "type": "Album"
-     }
-    },
-    {
-     "id": "7815ec9c-3694-47b1-8a36-350fd0795de9",
-     "name": "OM",
-     "type": "Person",
-     "dis": "\"Singer\" \"Sober\" \"Reezons\"",
-     "fans": 10727,
-     "albums": 9,
-     "deezer": "https://www.deezer.com/artist/11628779",
-     "latest": {
-      "title": "Sober",
-      "date": "2018-08-30",
-      "type": "Single"
      }
     },
     {
@@ -4888,8 +4881,8 @@
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e7/37/24/e73724af-35c2-505c-5caa-9bb1b3b7c37c/mzaf_15804261838668939498.plus.aac.p.m4a",
      "youtube": "bP8ATWCvqzw",
-     "entry": 48,
-     "exit": 101,
+     "entry": 216,
+     "exit": 292,
      "cut_unsure": false
     },
     {
@@ -5098,8 +5091,8 @@
      "gender": "",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b3/f6/32/b3f632a0-fe9b-0d30-7677-b6d1c7a5f033/mzaf_12847738914643821684.plus.aac.p.m4a",
      "youtube": "-rmGyJnTKXw",
-     "entry": 36,
-     "exit": 91,
+     "entry": 26,
+     "exit": 74,
      "cut_unsure": false
     },
     {
@@ -5203,8 +5196,8 @@
      "gender": "",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0f/ac/8e/0fac8e2a-9ea1-42b1-6be4-a261b0b12511/mzaf_6978453566088092568.plus.aac.p.m4a",
      "youtube": "xXwkptRi4VY",
-     "entry": 24,
-     "exit": 77,
+     "entry": 69,
+     "exit": 111,
      "cut_unsure": false
     },
     {
@@ -5350,9 +5343,9 @@
      "gender": "",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/07/3e/9b/073e9b86-f18f-f88a-8cf4-aa1173bbea4c/mzaf_1018658659811187633.plus.aac.p.m4a",
      "youtube": "cmMiyZaSELo",
-     "entry": 84,
-     "exit": 137,
-     "cut_unsure": false
+     "entry": 189,
+     "exit": 245,
+     "cut_unsure": true
     },
     {
      "rank": 39,
@@ -5371,9 +5364,9 @@
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b1/f1/bd/b1f1bd27-1711-1f5d-5093-e4a03f78f09c/mzaf_14087819254288091059.plus.aac.p.m4a",
      "youtube": "LMnJp_dSdnw",
-     "entry": null,
-     "exit": null,
-     "cut_unsure": true
+     "entry": 87,
+     "exit": 137,
+     "cut_unsure": false
     },
     {
      "rank": 40,
@@ -5392,9 +5385,9 @@
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3a/fd/6c/3afd6c59-09a1-8587-795c-537fdb807e5f/mzaf_14422382797970666821.plus.aac.p.m4a",
      "youtube": "kPtn26x8TZM",
-     "entry": 60,
-     "exit": 113,
-     "cut_unsure": false
+     "entry": 85,
+     "exit": 122,
+     "cut_unsure": true
     },
     {
      "rank": 41,
@@ -5455,8 +5448,8 @@
      "gender": "",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0c/d8/56/0cd85678-5b5b-4b2b-a2e6-86c9a73b5384/mzaf_89108539719013236.plus.aac.p.m4a",
      "youtube": "oafxkMv4xnc",
-     "entry": 24,
-     "exit": 79,
+     "entry": 6,
+     "exit": 82,
      "cut_unsure": false
     },
     {
@@ -5539,8 +5532,8 @@
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/15/d1/a8/15d1a862-edcd-6a92-624a-2bbf0f7eff26/mzaf_7165241817401822857.plus.aac.p.m4a",
      "youtube": "cYOB941gyXI",
-     "entry": 76,
-     "exit": 129,
+     "entry": 22,
+     "exit": 76,
      "cut_unsure": false
     },
     {
@@ -5825,6 +5818,20 @@
    "only_label": "On the India chart, and on no other country's chart we read",
    "artists": [
     {
+     "id": "c68b5992-5a74-4fbc-b839-b01d653d2444",
+     "name": "Dhvani Bhanushali",
+     "type": "Person",
+     "dis": "",
+     "fans": 1773,
+     "albums": 125,
+     "deezer": "https://www.deezer.com/artist/12788789",
+     "latest": {
+      "title": "Parivarik ManuRanjan",
+      "date": "2026-11-12",
+      "type": "Album"
+     }
+    },
+    {
      "id": "27edb505-8564-493b-96b5-b8b205af61da",
      "name": "4lienetic",
      "type": "Person",
@@ -5853,20 +5860,6 @@
      }
     },
     {
-     "id": "7bbe50a3-110d-4a65-8823-b7d1d9f242ed",
-     "name": "AKASA",
-     "type": "Person",
-     "dis": "Punjabi Singer Akasa Singh",
-     "fans": 1922,
-     "albums": 56,
-     "deezer": "https://www.deezer.com/artist/126631",
-     "latest": {
-      "title": "MTV Splitsvilla X5",
-      "date": "2024-03-01",
-      "type": "Single"
-     }
-    },
-    {
      "id": "0af2082b-731b-43df-be37-433d947bfd79",
      "name": "BELIEVER",
      "type": "Person",
@@ -5891,6 +5884,20 @@
      "latest": {
       "title": "Fear From the Skies",
       "date": "2015-05-20",
+      "type": "Album"
+     }
+    },
+    {
+     "id": "d9bb0f7b-3f20-4951-8b20-3c6f5b3cab0d",
+     "name": "Kishori Amonkar",
+     "type": "Person",
+     "dis": "",
+     "fans": 470,
+     "albums": 53,
+     "deezer": "https://www.deezer.com/artist/103821",
+     "latest": {
+      "title": "Vocal Recital - Vol. 2",
+      "date": "2012",
       "type": "Album"
      }
     }
@@ -6280,8 +6287,8 @@
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e7/37/24/e73724af-35c2-505c-5caa-9bb1b3b7c37c/mzaf_15804261838668939498.plus.aac.p.m4a",
      "youtube": "bP8ATWCvqzw",
-     "entry": 48,
-     "exit": 101,
+     "entry": 216,
+     "exit": 292,
      "cut_unsure": false
     },
     {
@@ -6490,8 +6497,8 @@
      "gender": "",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b3/f6/32/b3f632a0-fe9b-0d30-7677-b6d1c7a5f033/mzaf_12847738914643821684.plus.aac.p.m4a",
      "youtube": "-rmGyJnTKXw",
-     "entry": 36,
-     "exit": 91,
+     "entry": 26,
+     "exit": 74,
      "cut_unsure": false
     },
     {
@@ -6595,8 +6602,8 @@
      "gender": "",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0f/ac/8e/0fac8e2a-9ea1-42b1-6be4-a261b0b12511/mzaf_6978453566088092568.plus.aac.p.m4a",
      "youtube": "xXwkptRi4VY",
-     "entry": 24,
-     "exit": 77,
+     "entry": 69,
+     "exit": 111,
      "cut_unsure": false
     },
     {
@@ -6742,9 +6749,9 @@
      "gender": "",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/07/3e/9b/073e9b86-f18f-f88a-8cf4-aa1173bbea4c/mzaf_1018658659811187633.plus.aac.p.m4a",
      "youtube": "cmMiyZaSELo",
-     "entry": 84,
-     "exit": 137,
-     "cut_unsure": false
+     "entry": 189,
+     "exit": 245,
+     "cut_unsure": true
     },
     {
      "rank": 39,
@@ -6763,9 +6770,9 @@
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b1/f1/bd/b1f1bd27-1711-1f5d-5093-e4a03f78f09c/mzaf_14087819254288091059.plus.aac.p.m4a",
      "youtube": "LMnJp_dSdnw",
-     "entry": null,
-     "exit": null,
-     "cut_unsure": true
+     "entry": 87,
+     "exit": 137,
+     "cut_unsure": false
     },
     {
      "rank": 40,
@@ -6784,9 +6791,9 @@
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3a/fd/6c/3afd6c59-09a1-8587-795c-537fdb807e5f/mzaf_14422382797970666821.plus.aac.p.m4a",
      "youtube": "kPtn26x8TZM",
-     "entry": 60,
-     "exit": 113,
-     "cut_unsure": false
+     "entry": 85,
+     "exit": 122,
+     "cut_unsure": true
     },
     {
      "rank": 41,
@@ -6847,8 +6854,8 @@
      "gender": "",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0c/d8/56/0cd85678-5b5b-4b2b-a2e6-86c9a73b5384/mzaf_89108539719013236.plus.aac.p.m4a",
      "youtube": "oafxkMv4xnc",
-     "entry": 24,
-     "exit": 79,
+     "entry": 6,
+     "exit": 82,
      "cut_unsure": false
     },
     {
@@ -6931,8 +6938,8 @@
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/15/d1/a8/15d1a862-edcd-6a92-624a-2bbf0f7eff26/mzaf_7165241817401822857.plus.aac.p.m4a",
      "youtube": "cYOB941gyXI",
-     "entry": 76,
-     "exit": 129,
+     "entry": 22,
+     "exit": 76,
      "cut_unsure": false
     },
     {
@@ -7217,44 +7224,30 @@
    "only_label": "On the India chart, and on no other country's chart we read",
    "artists": [
     {
-     "id": "612232b6-85c0-48c7-a28e-456e1e6cdfd7",
-     "name": "Chaar Diwaari",
+     "id": "e9a639e2-3840-410a-bd6d-4e7bdb66734d",
+     "name": "Bif Naked",
      "type": "Person",
      "dis": "",
-     "fans": 249,
-     "albums": 21,
-     "deezer": "https://www.deezer.com/artist/151385162",
+     "fans": 4669,
+     "albums": 18,
+     "deezer": "https://www.deezer.com/artist/4016",
      "latest": {
-      "title": "Student of the Year - After Dark: Original Series Soundtrack",
-      "date": "2026-11-12",
-      "type": "Album"
+      "title": "Lift Me Up",
+      "date": "2026-07-18",
+      "type": "Single"
      }
     },
     {
-     "id": "7d933307-7a81-4afe-bff5-9473e396bd0d",
-     "name": "Frappe Ash",
+     "id": "934cc2a7-822e-4117-8e82-8e663d7d2daf",
+     "name": "Sunidhi Chauhan",
      "type": "Person",
-     "dis": "Indian artist",
-     "fans": 73,
-     "albums": 37,
-     "deezer": "https://www.deezer.com/artist/10818036",
+     "dis": "",
+     "fans": 100074,
+     "albums": 392,
+     "deezer": "https://www.deezer.com/artist/14779",
      "latest": {
-      "title": "MILF",
-      "date": "2026-10-10",
-      "type": "Album"
-     }
-    },
-    {
-     "id": "7b3d1c06-5280-40b2-8787-423977a28e8e",
-     "name": "The Bristles",
-     "type": "Group",
-     "dis": "Indie rock band from New Delhi, India",
-     "fans": 42,
-     "albums": 24,
-     "deezer": "https://www.deezer.com/artist/384192",
-     "latest": {
-      "title": "Cancer",
-      "date": "2026-06-18",
+      "title": "Tujhko (From “Cocktail 2”)",
+      "date": "2026-05-25",
       "type": "Single"
      }
     },
@@ -7273,72 +7266,30 @@
      }
     },
     {
-     "id": "889947a7-b337-4d74-804a-446bdb708167",
-     "name": "Vardaan Arora",
+     "id": "9a6ad551-f3cd-4e36-9cb4-5b7cbfcd805b",
+     "name": "Indeep Bakshi",
      "type": "Person",
      "dis": "",
-     "fans": 132,
-     "albums": 31,
-     "deezer": "https://www.deezer.com/artist/10689657",
+     "fans": 1512,
+     "albums": 50,
+     "deezer": "https://www.deezer.com/artist/4317036",
      "latest": {
-      "title": "Pretty Please",
-      "date": "2024-09-27",
-      "type": "Single"
-     }
-    },
-    {
-     "id": "6011a648-f3a2-4bb3-82da-1668f73c854e",
-     "name": "Bhuvan Bam",
-     "type": "Person",
-     "dis": "",
-     "fans": 197,
-     "albums": 20,
-     "deezer": "https://www.deezer.com/artist/10962392",
-     "latest": {
-      "title": "Taaza Khabar",
-      "date": "2023-01-03",
+      "title": "Dilliwaali Zaalim Girlfriend",
+      "date": "2015-03",
       "type": "Album"
      }
     },
     {
-     "id": "30e940d4-a5b6-45b6-81f4-3bdd411c6d26",
-     "name": "Amit Bhadana",
-     "type": "Person",
-     "dis": "",
-     "fans": 75,
-     "albums": 21,
-     "deezer": "https://www.deezer.com/artist/58798892",
-     "latest": {
-      "title": "Aatmvishvas",
-      "date": "2021-02-17",
-      "type": "Single"
-     }
-    },
-    {
-     "id": "5d206b42-409b-47e5-a4eb-2527b5d0e28e",
-     "name": "Wasifuddin Dagar",
-     "type": "Person",
-     "dis": "",
-     "fans": 44,
-     "albums": 4,
-     "deezer": "https://www.deezer.com/artist/110016",
-     "latest": {
-      "title": "The Art of Dagarvani Dhrupad: 9 Ragas of Night and Day",
-      "date": "2016-05-10",
-      "type": "Album"
-     }
-    },
-    {
-     "id": "268c7476-4287-4a72-901f-209daab3f4f4",
-     "name": "Them Clones",
+     "id": "9e1665c4-2ab9-41d9-a7ec-b1ab364866a9",
+     "name": "Colonial Cousins",
      "type": "Group",
      "dis": "",
-     "fans": 113,
-     "albums": 1,
-     "deezer": "https://www.deezer.com/artist/3614571",
+     "fans": 265,
+     "albums": 9,
+     "deezer": "https://www.deezer.com/artist/71128",
      "latest": {
-      "title": "Love.Hate.Heroes",
-      "date": "2010-03-30",
+      "title": "Once More",
+      "date": "2012-10-01",
       "type": "Album"
      }
     }
