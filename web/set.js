@@ -56,6 +56,12 @@
 
   var form = document.getElementById('set-form'), data = null, set = [];
   if (!form) return;
+  var stopHookPlayer = function () {};
+  if (window.offchartHookPlayer && $('set-hook')) {
+    stopHookPlayer = window.offchartHookPlayer.bind($('hook-panel'), $('set-hook'),
+      function () { return set; }, function () { halt(); window.offchart.stop(); });
+    $('set-hook').hidden = false;
+  }
   function $(id) { return document.getElementById(id); }
   function esc(s) {
     return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
@@ -80,6 +86,7 @@
 
   // The form is the state: its fields are the link, and the link fills the form.
   function refresh(want) {
+    stopHookPlayer();
     halt();
     want = want || new URLSearchParams(new FormData(form));
     var songs = pool(data.places, want.getAll('c'));
@@ -235,6 +242,8 @@
   document.addEventListener('click', function (e) {
     var t = e.target.closest('#set-play, #set-next, #set-share, #set-party, #p-exit, #p-go, #p-skip, #p-full, [data-preview]');
     if (!t) return;
+    if (t.id === 'set-party' || t.id === 'set-play' || t.id === 'p-go' ||
+        t.matches('[data-preview]')) stopHookPlayer();
     if (t.id === 'set-party') { party(true); if (now < 0) { window.offchart.stop(); go(0); } return; }
     if (t.id === 'p-exit') return party(false);
     if (t.id === 'p-skip') { if (now >= 0) log('Skipped ' + set[now].title); return go(now + 1); }

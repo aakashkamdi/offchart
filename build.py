@@ -1098,7 +1098,7 @@ def render_site(payload):
         with open(target, "w", encoding="utf-8") as f:
             json.dump(payload, f, ensure_ascii=False, indent=1)
 
-    for name in ("style.css", "app.js", "engine.js", "set.js", "favicon.svg"):
+    for name in ("style.css", "app.js", "engine.js", "set.js", "hook-player.js", "favicon.svg"):
         src = os.path.join(WEB, name)
         if os.path.exists(src):
             with open(src, encoding="utf-8") as f:
@@ -1288,10 +1288,21 @@ def render_set(payload):
     <button class="btn" id="set-party">Party screen</button>
     <button class="btn ghost" id="set-play">Play the set</button>
     <button class="btn ghost" id="set-next" hidden>Next</button>
+    <button class="btn ghost" type="button" id="set-hook" hidden>YouTube set</button>
     <a class="btn ghost" id="set-yt" target="_blank" rel="noopener" hidden>Open as YouTube playlist</a>
     <button class="btn ghost" data-addall>Add all to my playlist</button>
     <button class="btn ghost" id="set-share">Copy link to this set</button>
   </div>
+  <section class="hook-panel" id="hook-panel" aria-labelledby="hook-title" hidden>
+    <h2 id="hook-title">YouTube set</h2>
+    <p>Verified cues start at the hook. Other videos start at the beginning.</p>
+    <div class="hook-host"></div>
+    <p class="hook-status" role="status"></p>
+    <button class="btn hook-resume" type="button" disabled>Play video</button>
+    <button class="btn ghost hook-next" type="button" disabled>Next video</button>
+    <button class="btn ghost hook-stop" type="button">Close video player</button>
+    <a class="btn ghost hook-link" target="_blank" rel="noopener" hidden>Watch on YouTube</a>
+  </section>
   <ol class="tracks" id="set-out"></ol>
 </section>
 <div class="party" id="party" role="dialog" aria-modal="true" aria-label="Party screen" hidden>
@@ -1334,8 +1345,8 @@ def render_set(payload):
   shared link builds from that day's charts.
   <strong>What it cannot do:</strong> order by tempo or energy, because no free source
   gives a tempo for most of these songs and none for the India chart, or know how big
-  the room is. The excerpt you hear is the 30 seconds Apple chose for the preview; full
-  songs open on YouTube. A request on the party screen goes into this browser's set
+  the room is. The excerpt you hear is the 30 seconds Apple chose for the preview. The optional YouTube set opens matching
+  videos in a separate player; a chart match can be wrong. A request on the party screen goes into this browser's set
   only: there is no server, so guests cannot send one from their phones.</p>
 </section>
 """
@@ -1343,7 +1354,8 @@ def render_set(payload):
         "Set - offchart",
         "Pick charts, kinds, decades and artists, and get an ordered set from today's charts with crossfaded previews.",
         body, "set", root="../",
-        extra_script='<script src="../set.js" defer></script>'))
+        extra_script='<script src="../hook-player.js" defer></script>'
+                     '<script src="../set.js" defer></script>'))
 
 
 def write_page(rel, html):
