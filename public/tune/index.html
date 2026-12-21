@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tune - offchart</title>
+<meta name="description" content="Help place the tracks the build could not: listen, then say where each one should start and stop.">
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<header class="top">
+  <a class="mark" href="..//">offchart<span class="dot">.</span></a>
+  <nav class="pl"><a href="/">World</a>
+<a href="/india/">India</a>
+<a href="/pune/">Pune</a>
+<a href="/mumbai/">Mumbai</a>
+<a href="/delhi/">Delhi</a>
+<a href="/playlists/">Playlists</a>
+<a href="/set/">Set</a>
+<a href="/tune/" class="on">Tune</a>
+<a href="/engine/">Engine</a></nav>
+  <span class="stamp" data-built="2026-12-21T14:39:53+00:00">Refreshed 21 Dec 2026, 20:09 IST</span>
+</header>
+<main>
+
+<section class="phead">
+  <p class="kick">2035 tracks waiting</p>
+  <h1>Tune</h1>
+  <p class="sub">These are the tracks the build could not place: no timed lyrics, or a
+  mashup with nothing to read. Listen, then say where it should start and where it should
+  stop. A cut only moves when five listeners agree, and until then nothing changes.</p>
+</section>
+<section class="block">
+  <div id="tune" class="tune">
+    <p class="bl" id="tune-status">Loading the queue.</p>
+    <div id="tune-card" hidden>
+      <p class="np-n" id="t-pos"></p>
+      <h2 id="t-title"></h2>
+      <p class="np-a" id="t-artist"></p>
+      <div class="tune-frame"><div id="t-player"></div></div>
+      <div class="prog"><i id="t-bar"></i></div>
+      <p class="bl" id="t-where">Listen first.</p>
+      <div class="tune-btns">
+        <button class="btn" id="t-play">Start listening</button>
+        <button class="btn ghost" id="t-yes" disabled>That's the start</button>
+        <button class="btn ghost" id="t-fix" disabled>Not quite, drag it</button>
+        <button class="btn ghost" id="t-skip">Next track</button>
+      </div>
+      <input type="range" id="t-scrub" min="0" max="100" value="0" hidden>
+      <p class="tune-vote" id="t-vote"></p>
+    </div>
+  </div>
+</section>
+<section class="src">
+  <p><strong>How this works.</strong> A cut is two numbers: where the track starts and
+  where it stops, about a minute apart. Five listeners agreeing on a change is what
+  moves it; one vote on its own does not. Nothing here is guessed: a track with no timed
+  lyrics and no votes keeps the cut it came with, and the page says so.
+  <strong>What it cannot do:</strong> hear the audio itself. There is no audio analysis
+  in this build, so a mashup starts from a fixed offset until people fix it by ear.</p>
+</section>
+
+</main>
+<footer class="foot">
+  <p><strong>What this is.</strong> A place-first chart reader. Every list is built from
+  free, public data, refreshed by a scheduled job, and nothing here is guessed.</p>
+  <p><strong>Where it comes from.</strong> Charts: Apple Music country charts (marketing
+  tools feed). Track metadata and ISRC: Deezer. Artist places, gender and releases: MusicBrainz.
+  Lyric lines: LRCLIB. Previews: iTunes lookup. YouTube links: the first result of a
+  public YouTube search, unofficial and now and then the wrong video. No account, no
+  key, no paid tier.</p>
+  <p><strong>What does not exist.</strong> No city-level listening chart is published for
+  any Indian city, and no state-level chart exists at all, free or paid. City pages say so
+  rather than inventing a number. Spotify and Apple links are search links unless noted.</p>
+  <p class="tiny">Built 21 Dec 2026, 14:59 UTC. One lyric line per track,
+  linked, never full lyrics.</p>
+</footer>
+<script src="../app.js" defer></script>
+<script src="../tune.js" defer></script>
+</body>
+</html>
