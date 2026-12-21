@@ -49,8 +49,46 @@ export class MockCatalog implements LookupCatalog {
   }
 }
 
-/** mock:<id>, or any URL ending in /track/<id>; null when it is not a link at all. */
+/** mock:<id>, or any URL ending in /track/<id> (a Deezer link); null when it is not a link at all. */
 export function linkId(link: string): string | null {
-  const m = link.trim().match(/^mock:([a-z0-9-]+)$|\/track\/([a-z0-9-]+)\/?$/);
+  const m = link.trim().match(/^mock:([a-z0-9-]+)$|\/track\/([a-z0-9-]+)\/?(?:[?#].*)?$/);
   return m ? (m[1] ?? m[2]) : null;
+}
+
+type DeezerTrack = { id: number; title: string; duration: number; artist: { name: string } };
+const asTrack = (t: DeezerTrack): CatalogTrack =>
+  ({ id: String(t.id), title: t.title, artist: t.artist.name, durationMs: t.duration * 1000 });
+
+/** Real songs from Deezer's free public API (no key). Energy is unknown, so the score uses 0.5. */
+export class DeezerCatalog implements LookupCatalog {
+  // search results are kept so that adding a song just found costs no second call
+  // shortcut: one in-memory map cleared at 5000 songs, use an LRU if rooms get busy
+  private seen = new Map<string, CatalogTrack>();
+  constructor(private base = 'https://api.deezer.com') {}
+
+  private async call(path: string): Promise<any> {
+    const res = await fetch(this.base + path, { signal: AbortSignal.timeout(5000) });
+    if (!res.ok) throw new UpstreamError(`deezer answered ${res.status}`);
+    const body = await res.json();
+    // Deezer reports errors with status 200; 800 means "no such track"
+    if (body?.error) { if (body.error.code === 800) return null; throw new UpstreamError(body.error.message); }
+    return body;
+  }
+  private keep(t: CatalogTrack) {
+    if (this.seen.size >= 5000) this.seen.clear();
+    this.seen.set(t.id, t);
+    return t;
+  }
+  async search(query: string): Promise<Track[]> {
+    const q = query.trim();
+    if (!q) return [];
+    const body = await this.call(`/search/track?limit=12&q=${encodeURIComponent(q)}`);
+    return (body?.data ?? []).map((t: DeezerTrack) => ({ ...this.keep(asTrack(t)), addedBy: '', addedAt: 0 }));
+  }
+  async get(id: string) {
+    if (!/^\d{1,15}$/.test(id)) return null;
+    if (this.seen.has(id)) return this.seen.get(id)!;
+    const t = await this.call(`/track/${id}`);
+    return t?.id ? this.keep(asTrack(t)) : null;
+  }
 }

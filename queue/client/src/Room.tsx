@@ -142,7 +142,7 @@ function AddTracks({ onAdd }: { onAdd: (t: FoundTrack) => void }) {
       <form onSubmit={(e) => { e.preventDefault(); run(q); }}>
         <label className={label} htmlFor="q">Add a song: search, or paste a link</label>
         <input id="q" value={q} onChange={(e) => setQ(e.target.value)} autoComplete="off"
-          placeholder="Search title or artist, or mock:… / …/track/…"
+          placeholder="Search title or artist, or paste a deezer.com/track/… link"
           className="mt-2 w-full border-[3px] border-black px-3 py-2 text-lg outline-none focus:bg-[#ffe500]/20" />
       </form>
       {res.error && (

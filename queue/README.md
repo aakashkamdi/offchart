@@ -7,7 +7,7 @@ gets a random name. Everyone adds songs, votes them up or down, and votes to ski
 queue/
   shared/aux-core.ts          the reference engine: scoring, fairness, skip consensus, drift sync, retry
   shared/protocol.ts          WebSocket messages, both directions
-  server/catalog.ts           mock catalog behind CatalogAdapter, plus a get(id) for adds and links
+  server/catalog.ts           Deezer and mock catalogs behind CatalogAdapter, plus a get(id) for adds and links
   server/room.ts              the room actor: one per code, holds state, sockets and the song timer
   server/index.ts             HTTP (/api/search, /api/resolve, the built client) and the /ws wiring
   client/src/useRoom.ts       connection, reconnect with backoff, outbox, optimistic votes, clock offset
@@ -26,8 +26,12 @@ npm test
 npm run build && npm start   # one process on :8787
 ```
 
-`MOCK_FAIL_RATE=0.5 npm start` makes the mock catalog fail half its calls, to show
-the retries and the inline Retry button.
+Songs come from Deezer's free public API (no key): search by title or artist, or paste a
+`deezer.com/track/<id>` link. Deezer gives no energy value, so every song scores 0.5 on energy fit.
+
+`CATALOG=mock npm start` uses 24 made-up songs instead (the tests do), and
+`CATALOG=mock MOCK_FAIL_RATE=0.5 npm start` fails half their calls, to show the retries and the
+inline Retry button.
 
 ## The rules (`shared/aux-core.ts`)
 
@@ -75,4 +79,6 @@ What the room adds around the engine:
 - One process: two server instances do not share rooms.
 - Identity is a random id in localStorage. Anyone can claim another id, so votes are
   as trustworthy as a show of hands.
-- The mock catalog has no audio. The playhead is a clock, ready for an audio element.
+- No audio plays. The playhead is a clock, ready for an audio element. Deezer only gives 30-second
+  previews, and their links expire, so full songs would need a licensed player.
+- Deezer allows about 50 calls per 5 seconds per server; past that, search shows Retry.

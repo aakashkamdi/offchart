@@ -5,12 +5,13 @@ import { fileURLToPath } from 'node:url';
 import { WebSocketServer, type WebSocket } from 'ws';
 import { ID, ROOM_CODE, type ClientMsg } from '../shared/protocol';
 import { withRetry } from '../shared/aux-core';
-import { linkId, MockCatalog, type LookupCatalog } from './catalog';
+import { DeezerCatalog, linkId, MockCatalog, type LookupCatalog } from './catalog';
 import { Room } from './room';
 
 const PORT = Number(process.env.PORT ?? 8787);
 const DIST = fileURLToPath(new URL('../dist/', import.meta.url));
-const catalog: LookupCatalog = new MockCatalog({ failRate: Number(process.env.MOCK_FAIL_RATE ?? 0) });
+const catalog: LookupCatalog = process.env.CATALOG === 'mock'
+  ? new MockCatalog({ failRate: Number(process.env.MOCK_FAIL_RATE ?? 0) }) : new DeezerCatalog();
 const rooms = new Map<string, Room>();
 
 function room(code: string) {
