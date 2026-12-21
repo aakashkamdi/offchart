@@ -1,4 +1,46 @@
 @import "tailwindcss";
 
-body { background: #f4f1ea; color: #000; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; }
-:focus-visible { outline: 3px solid #000; outline-offset: 3px; }
+/* the same neon-red-on-dark grid as the charts site */
+@theme {
+  --color-bg: #04060b; --color-panel: #0a0e17; --color-line: #24324a;
+  --color-ink: #eaf4ff; --color-mut: #93a4b8; --color-acc: #ff2d46; --color-cy: #3be7ff;
+}
+
+body { background: radial-gradient(120% 55% at 50% -12%, rgba(255,45,70,.18), transparent 60%) #04060b fixed;
+  color: var(--color-ink); font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; }
+:focus-visible { outline: 2px solid var(--color-acc); outline-offset: 3px; }
+::placeholder { color: var(--color-mut); }
+
+/* a grid floor in perspective, and faint scanlines */
+body::before { content: ""; position: fixed; left: -50%; right: -50%; bottom: -12vh; height: 68vh; z-index: -1; pointer-events: none;
+  background: linear-gradient(rgba(255,45,70,.38) 1px, transparent 1px) 0 0/64px 64px,
+    linear-gradient(90deg, rgba(59,231,255,.16) 1px, transparent 1px) 0 0/64px 64px;
+  transform: perspective(420px) rotateX(62deg); transform-origin: 50% 100%; opacity: .5;
+  mask-image: linear-gradient(transparent, #000 75%); }
+body::after { content: ""; position: fixed; inset: 0; z-index: 50; pointer-events: none;
+  background: repeating-linear-gradient(transparent 0 2px, rgba(255,255,255,.022) 2px 3px); }
+
+h1 { text-shadow: 0 0 24px rgba(255,45,70,.45); }
+
+/* a panel: dark, a red tint at the top, red corner brackets */
+.panel { position: relative; border: 1px solid var(--color-line);
+  background: linear-gradient(180deg, rgba(255,45,70,.06), transparent 45%) var(--color-panel); }
+.panel::before { content: ""; position: absolute; inset: -1px; pointer-events: none;
+  --c: linear-gradient(var(--color-acc), var(--color-acc));
+  background: var(--c) top left/16px 2px no-repeat, var(--c) top left/2px 16px no-repeat,
+    var(--c) bottom right/16px 2px no-repeat, var(--c) bottom right/2px 16px no-repeat; }
+
+/* pressed or primary: lit red */
+.btn-on { background: var(--color-acc); border-color: var(--color-acc); color: #04060b;
+  box-shadow: 0 0 18px rgba(255,45,70,.5); }
+.btn-on:disabled { box-shadow: none; }
+/* the song on top of the queue, and notices */
+.hot { border-color: var(--color-acc); box-shadow: 0 0 0 1px var(--color-acc), 0 0 24px rgba(255,45,70,.3);
+  background: linear-gradient(90deg, rgba(255,45,70,.16), transparent 70%) var(--color-panel); }
+.err { border-color: var(--color-acc); background: rgba(255,45,70,.14); }
+.bar { background: var(--color-acc); box-shadow: 0 0 12px var(--color-acc); }
+
+@media (prefers-reduced-motion: no-preference) {
+  body::before { animation: floor 2.4s linear infinite; }
+  @keyframes floor { to { background-position: 0 64px, 0 64px; } }
+}

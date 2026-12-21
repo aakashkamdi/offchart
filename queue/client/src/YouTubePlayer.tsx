@@ -87,14 +87,14 @@ export function YouTubePlayer({ videoIds, sync, serverOffset }:
   return (
     <div className="mt-4">
       <div className="flex flex-wrap items-center gap-3">
-        <button className={`border-[3px] border-black px-3 py-1.5 font-bold uppercase tracking-wide active:translate-x-[2px] active:translate-y-[2px] ${on ? 'bg-black text-white' : 'bg-[#ffe500]'}`}
+        <button className={`border border-line px-3 py-1.5 font-mono text-sm font-bold uppercase tracking-widest transition hover:border-acc hover:text-acc active:translate-y-[1px] ${on ? 'bg-panel' : 'btn-on'}`}
           aria-pressed={on} onClick={() => setOn(!on)}>{on ? 'Stop playing here' : 'Play here'}</button>
         <span className="text-sm">
           {error || (videoId ? 'Plays from YouTube, in step with everyone in the room.'
             : refused ? 'YouTube will not play this song here.' : 'No YouTube video for this song yet.')}
         </span>
       </div>
-      {on && <div ref={box} className="mt-3 aspect-video w-full max-w-md border-[3px] border-black bg-black" />}
+      {on && <div ref={box} className="mt-3 aspect-video w-full max-w-md border border-line bg-black" />}
     </div>
   );
 }

@@ -48,9 +48,9 @@ export function PlaybackBar({ sync, durationMs, serverOffset }:
   const pct = Math.min(100, (100 * pos) / durationMs);
   return (
     <div>
-      <div className="h-5 border-[3px] border-black bg-white" role="progressbar"
+      <div className="h-5 border border-line bg-panel" role="progressbar"
         aria-valuemin={0} aria-valuemax={durationMs} aria-valuenow={Math.round(pos)} aria-label="Song progress">
-        <div className="h-full bg-black" style={{ width: pct + '%' }} />
+        <div className="h-full bar" style={{ width: pct + '%' }} />
       </div>
       <div className="mt-1 flex justify-between font-mono text-xs">
         <span>{fmt(pos)}</span>
