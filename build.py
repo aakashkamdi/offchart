@@ -764,7 +764,7 @@ def nav(active):
         cls = ' class="on"' if p["slug"] == active else ""
         href = "/" if p["slug"] == "world" else "/%s/" % p["slug"]
         items.append('<a href="%s"%s>%s</a>' % (href, cls, p["name"]))
-    for slug, label in (("playlists", "Playlists"), ("engine", "Engine")):
+    for slug, label in (("playlists", "Playlists"), ("set", "Set"), ("engine", "Engine")):
         cls = ' class="on"' if slug == active else ""
         items.append('<a href="/%s/"%s>%s</a>' % (slug, cls, label))
     return "\n".join(items)
@@ -1071,6 +1071,7 @@ def render_site(payload):
 
     render_playlists(playlists)
     render_engine(payload, playlists)
+    render_set(payload)
 
     # the published snapshot carries the playlists too, so everything a page shows
     # can be read back from one file
@@ -1079,7 +1080,7 @@ def render_site(payload):
         with open(target, "w", encoding="utf-8") as f:
             json.dump(payload, f, ensure_ascii=False, indent=1)
 
-    for name in ("style.css", "app.js", "engine.js", "favicon.svg"):
+    for name in ("style.css", "app.js", "engine.js", "set.js", "favicon.svg"):
         src = os.path.join(WEB, name)
         if os.path.exists(src):
             with open(src, encoding="utf-8") as f:
@@ -1222,6 +1223,63 @@ def render_engine(payload, playlists):
         "Seed a song, artist or city and get picks from the chart data, each with the reason it was chosen.",
         body, "engine", root="../",
         extra_script='<script src="../engine.js" defer></script>'))
+
+
+def render_set(payload):
+    """The room picker. web/set.js orders the set and plays it; this is its form."""
+    def pick(kind, name, value, label, on):
+        return ('<label class="pick"><input type="%s" name="%s" value="%s"%s><span>%s</span>'
+                '</label>' % (kind, name, esc(value), " checked" if on else "", label))
+    # a city page reads the India chart, so only the charts that differ are offered
+    charts = "".join(pick("checkbox", "c", p["slug"], "%s <b>%d</b>" % (esc(p["name"]), len(p["songs"])), True)
+                     for p in payload["places"] if p["kind"] != "city")
+    sizes = "".join(pick("radio", "n", n, "%d songs" % n, n == 20) for n in (10, 20, 30))
+    body = f"""
+<section class="phead">
+  <p class="kick">From this data only</p>
+  <h1>Set</h1>
+  <p class="sub">Tell it the room and it lines up a set from today's charts: whose
+  charts, what kind, who has to be on it, how long. Every song carries the reason it
+  is there. Then it plays the 30 second previews back to back, each one fading into
+  the next.</p>
+</section>
+<section class="block">
+  <form class="setf" id="set-form">
+    <fieldset><legend>1 &middot; Whose charts</legend>{charts}</fieldset>
+    <fieldset><legend>2 &middot; What kind <span>optional</span></legend><div id="set-kinds"></div></fieldset>
+    <fieldset><legend>3 &middot; From when <span>optional</span></legend><div id="set-eras"></div></fieldset>
+    <fieldset><legend>4 &middot; Guest list <span>optional, their songs go in first</span></legend><div id="set-guests"></div></fieldset>
+    <fieldset><legend>5 &middot; How long</legend>{sizes}</fieldset>
+    <fieldset><legend>6 &middot; Which way</legend>{pick("radio", "o", "down", "Biggest song first", True)}
+      {pick("radio", "o", "up", "Biggest song last", False)}</fieldset>
+  </form>
+  <p class="bl" id="set-status" aria-live="polite">Loading the charts.</p>
+  <div class="ex" id="set-actions" hidden>
+    <button class="btn" id="set-play">Play the set</button>
+    <button class="btn ghost" id="set-next" hidden>Next</button>
+    <a class="btn ghost" id="set-yt" target="_blank" rel="noopener" hidden>Open as YouTube playlist</a>
+    <button class="btn ghost" data-addall>Add all to my playlist</button>
+    <button class="btn ghost" id="set-share">Copy link to this set</button>
+  </div>
+  <ol class="tracks" id="set-out"></ol>
+</section>
+<section class="src">
+  <p><strong>How the set is ordered:</strong> songs from the charts you pick, filtered by
+  the genre tag and release decade Apple gives them. Guest list songs go in first, the
+  rest follow by chart position, and no lead artist plays twice in a row while another
+  song is left. The link in the address bar holds your picks, not the songs, so a
+  shared link builds from that day's charts.
+  <strong>What it cannot do:</strong> order by tempo or energy, because no free source
+  gives a tempo for most of these songs and none for the India chart, or know how big
+  the room is. The excerpt you hear is the 30 seconds Apple chose for the preview; full
+  songs open on YouTube.</p>
+</section>
+"""
+    write_page(os.path.join("set", "index.html"), page_shell(
+        "Set - offchart",
+        "Pick charts, kinds, decades and artists, and get an ordered set from today's charts with crossfaded previews.",
+        body, "set", root="../",
+        extra_script='<script src="../set.js" defer></script>'))
 
 
 def write_page(rel, html):

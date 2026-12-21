@@ -63,6 +63,28 @@ working, in which case the buttons simply do not appear. Ids are kept in
 There is no one-click save to Spotify or Apple Music. Both need a registered developer
 app and a signed-in user, and this project has neither.
 
+## Set
+
+`/set/` lines up a set for a room from the day's charts. You pick whose charts
+(World, India), what kind (the genre tags on those charts), from when (release
+decade), a guest list (artists with more than one song there), how long, and whether
+the biggest song opens or closes. `web/set.js` then:
+
+- pools the chosen charts, one entry per song, at its best chart position;
+- keeps the kinds and decades you ticked;
+- puts guest list songs first and the rest after, by chart position;
+- never plays the same lead artist twice in a row while another song is left;
+- shows the reason beside every song.
+
+**Play the set** runs the 30 second previews back to back on two players, so each
+one fades into the next over three seconds. Full songs open as a YouTube playlist,
+and the picks live in the page address, so the link can be shared; it rebuilds from
+that day's charts.
+
+It does not order by tempo or energy: Deezer gives a tempo for about half of the
+World chart and none of the India chart, so that order would be a guess. Check the
+ordering with `node test_set.js`.
+
 ## What does not exist
 
 No city-level listening chart is published for any Indian city, free or paid, and no
