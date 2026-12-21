@@ -287,6 +287,302 @@ def youtube_id(artist, title):
     return get_json(url, tries=2, polite=1.0, parse=yt_first_video) or ""
 
 
+# ---------------------------------------------------------------- cuts
+# Hook cuts: where a track should start and stop so it lands on the part people
+# wait for. Derived from LRCLIB's synced lyrics, which time every sung line.
+# Nothing here is copied from another site: the lines come from LRCLIB and the
+# rule below is ours. A track we cannot place confidently gets no cut at all and
+# goes to the correction queue on /tune, where listeners vote on it.
+
+CUTS = os.path.join(DATA, "cuts.json")
+CUT_TARGET = 56        # seconds of song a cut should hold, about a minute
+CUT_MIN = 30           # a window shorter than this is not a cut
+CUT_LEAD = 3           # do not start on the first breath of the track
+
+
+def lrclib_synced(artist, title):
+    """Synced lyric lines for a track, timed, or None.
+
+    LRCLIB is free and keyless. A miss here is normal: the track has no timed
+    lyrics in their database, and we say so rather than guessing a position."""
+    url = "https://lrclib.net/api/search?" + urllib.parse.urlencode(
+        {"track_name": title, "artist_name": artist})
+    d = get_json(url, tries=3, polite=0.4)
+    if d is None:
+        # a failed fetch is not the same as "no lyrics": leave the track alone and
+        # ask again next run rather than marking it unsure for good
+        return {"status": "failed"}
+    if not isinstance(d, list):
+        return {"status": "none"}
+    best = None
+    for rec in d:
+        s = rec.get("syncedLyrics") or ""
+        if rec.get("instrumental"):
+            continue
+        lines = []
+        for m in re.finditer(r"\[(\d+):(\d+(?:\.\d+)?)\]\s*(.*)", s):
+            text = m.group(3).strip()
+            if not text or text.startswith("["):
+                continue
+            lines.append((int(m.group(1)) * 60 + float(m.group(2)), text))
+        lines.sort(key=lambda x: x[0])
+        if len(lines) >= 6 and (best is None or len(lines) > len(best["lines"])):
+            best = {"status": "ok", "lines": lines, "duration": rec.get("duration") or 0,
+                    "track": rec.get("trackName", title), "artist": rec.get("artistName", artist)}
+    return best or {"status": "none"}
+
+
+def _line_id(text):
+    """A line reduced to something comparable, so a chorus matches itself."""
+    t = unicodedata.normalize("NFKD", text or "").lower()
+    t = re.sub(r"[^\w\s]", " ", t, flags=re.UNICODE)
+    return re.sub(r"\s+", " ", t).strip()
+
+
+def pick_cut(lines, duration):
+    """Entry and exit for one track, or a reason we will not place it.
+
+    The hook is the line the song keeps coming back to: the one whose text repeats
+    most. Its first appearance, once past the opening bar, is where the track
+    starts. The exit is the start of the first line at or past a minute of song,
+    so the cut ends on a phrase rather than mid-word."""
+    if not lines:
+        return {"unsure": True, "why": "no synced lyrics"}
+    if not duration or not (45 <= duration <= 900):
+        return {"unsure": True, "why": "no usable duration"}
+
+    seen = {}
+    for t, text in lines:
+        k = _line_id(text)
+        if len(k) < 8:          # "oh", "yeah", ad libs, do not make a hook
+            continue
+        seen.setdefault(k, []).append(t)
+    if not seen:
+        return {"unsure": True, "why": "no usable lyric lines"}
+
+    # the most repeated line is the chorus; ties go to the one that comes first
+    best_key, best_at = None, []
+    for k, at in seen.items():
+        if len(at) >= 2 and (best_key is None or len(at) > len(best_at)
+                             or (len(at) == len(best_at) and at[0] < best_at[0])):
+            best_key, best_at = k, at
+    if best_key is None:
+        return {"unsure": True, "why": "nothing repeats, so no hook to find"}
+
+    entry = min(t for t in best_at if t >= CUT_LEAD) if any(
+        t >= CUT_LEAD for t in best_at) else best_at[0]
+    if entry < CUT_LEAD:
+        return {"unsure": True, "why": "hook starts before the track does"}
+
+    # end on the last line that begins inside the target window
+    target = min(duration - 2, entry + CUT_TARGET)
+    inside = [t for t, _ in lines if entry + CUT_MIN <= t <= target]
+    exit_at = round(max(inside)) if inside else round(target)
+    if exit_at - entry < CUT_MIN:
+        return {"unsure": True, "why": "the hook runs too short to cut"}
+
+    confidence = "high" if (len(best_at) >= 3 and len(lines) >= 12) else "medium"
+    return {"unsure": False, "entry": int(round(entry)), "exit": int(exit_at),
+            "confidence": confidence, "hook_repeats": len(best_at),
+            "lines": len(lines), "why": ""}
+
+
+def load_cuts():
+    if os.path.exists(CUTS):
+        with open(CUTS, encoding="utf-8") as f:
+            return json.load(f)
+    return {}
+
+
+def worker_cuts(base):
+    """Accepted cuts from the vote store, if it is reachable.
+
+    The site is static: this runs at build time only. If the Worker is down or slow
+    the build keeps the cuts already committed, so a page never breaks over it."""
+    if not base:
+        return {}
+    try:
+        d = get_json(base.rstrip("/") + "/cuts", tries=1, timeout=10)
+    except Exception as e:
+        log("cuts worker unreachable (%s), keeping the committed cuts" % e)
+        return {}
+    out = {}
+    for k, v in (d or {}).get("cuts", {}).items():
+        if isinstance(v, dict) and isinstance(v.get("entry"), (int, float)):
+            out[k] = v
+    log("cuts worker: %d accepted cuts" % len(out))
+    return out
+
+
+# ---------------------------------------------------------------- party catalogue
+# A party catalogue of our own: the one-time seed, the charts, and the mashups and
+# mixes that only exist on YouTube. Mashups never show up on a chart feed, so they
+# are found by search and kept in data/mashups.json between runs.
+
+SEED = os.path.join(DATA, "seed.json")
+MASH = os.path.join(DATA, "mashups.json")
+WORKER = os.environ.get("CUTS_WORKER", "")
+
+# Indian first, then the rest of the world. Kept short on purpose: each query is one
+# page of YouTube results, and the point is a starter shelf the crowd can extend.
+MASH_QUERIES = [
+    "punjabi mashup", "bollywood party mashup", "hindi remix mashup",
+    "punjabi party mix dj", "bollywood dj remix party", "tamil kuthu mashup",
+    "telugu mass mashup", "marathi party mashup", "gujarati garba mashup",
+    "bhojpuri party mashup", "hindi party mashup 2026", "punjabi mashup 2026",
+    "party mashup", "throwback party mashup", "hip hop party mix",
+]
+
+
+def load_seed():
+    """The one-time seed, keyed the same way as everything else in this build."""
+    if not os.path.exists(SEED):
+        return {}
+    with open(SEED, encoding="utf-8") as f:
+        raw = json.load(f)
+    out = {}
+    for sid, s in (raw.get("songs") or {}).items():
+        if not s.get("title") or not s.get("artist"):
+            continue
+        out[song_key(s["artist"], s["title"])] = {
+            "id": sid, "title": s["title"], "artist": s["artist"],
+            "youtube": (s.get("youtube_ids") or [""])[0],
+            "duration": s.get("duration_sec") or 0,
+            "entry": s.get("entry_sec"), "exit": s.get("exit_sec"),
+            "unsure": bool(s.get("unsure")), "language": s.get("language") or "",
+            "subtype": s.get("subtype") or "", "energy": s.get("energy") or 0,
+            "era": s.get("era") or "", "style": s.get("style") or "",
+            "tags": s.get("tags") or [], "heat": s.get("heat") or [],
+            "source": "seed",
+        }
+    return out
+
+
+def _yt_text(raw):
+    """Undo the JSON escaping YouTube puts inside its own page."""
+    def sub(m):
+        try:
+            return chr(int(m.group(1), 16))
+        except Exception:
+            return m.group(0)
+    raw = re.sub(r"\\u([0-9a-fA-F]{4})", sub, raw)
+    return raw.replace('\\"', '"').replace("\\\\", "\\").strip()
+
+
+def yt_search_items(html):
+    """Video id, title, channel and length from a YouTube results page."""
+    out = []
+    for part in html.split('"videoRenderer":{')[1:]:
+        chunk = part[:3000]
+        v = re.search(r'"videoId":"([\w-]{11})"', chunk)
+        if not v:
+            continue
+        t = re.search(r'"title":\{"runs":\[\{"text":"((?:[^"\\]|\\.)*)"', chunk)
+        ch = re.search(r'"ownerText":\{"runs":\[\{"text":"((?:[^"\\]|\\.)*)"', chunk)
+        ln = re.search(r'"simpleText":"(\d+:\d+(?::\d+)?)"', chunk)
+        secs = 0
+        if ln:
+            for p in [int(x) for x in ln.group(1).split(":")]:
+                secs = secs * 60 + p
+        if not t:
+            continue
+        out.append({"video": v.group(1), "title": _yt_text(t.group(1)),
+                    "channel": _yt_text(ch.group(1)) if ch else "", "duration": secs})
+    return out
+
+
+def split_title(raw):
+    """A YouTube title is usually 'Artist - Song' or 'Song | Artist'. Try both."""
+    for sep in (" - ", " \u2013 ", " | ", " by "):
+        if sep in raw:
+            a, _, b = raw.partition(sep)
+            if a.strip() and b.strip():
+                return b.strip(), a.strip()
+    return raw.strip(), ""
+
+
+def fetch_mashups(known_videos):
+    """Mashups and party mixes, found on YouTube and cached between runs.
+
+    A mashup has no released track behind it, so it never reaches the charts and
+    LRCLIB has no lyrics for it. That is why these carry a default start and are
+    marked unsure from the first build: the crowd queue is the only thing that can
+    place them honestly."""
+    cache = {}
+    if os.path.exists(MASH):
+        with open(MASH, encoding="utf-8") as f:
+            cache = json.load(f)
+    new = 0
+    for q in MASH_QUERIES:
+        if q in cache:
+            continue
+        url = "https://www.youtube.com/results?" + urllib.parse.urlencode({"search_query": q})
+        items = get_json(url, tries=2, polite=0.8, parse=yt_search_items) or []
+        cache[q] = [i for i in items if i.get("video") and 60 <= (i.get("duration") or 0) <= 900][:20]
+        new += len(cache[q])
+        log("  mashups: %-28s %d" % (q, len(cache[q])))
+    with open(MASH, "w", encoding="utf-8") as f:
+        json.dump(cache, f, ensure_ascii=False, indent=1)
+    out = {}
+    seen = set(known_videos)
+    for q, items in cache.items():
+        for i in items:
+            v = i["video"]
+            if v in seen:
+                continue
+            seen.add(v)
+            title, artist = split_title(i["title"])
+            if not artist:
+                artist = i.get("channel") or "YouTube"
+            out["yt|" + v] = {
+                "id": "yt-" + v, "title": title.strip() or i["title"], "artist": artist.strip(),
+                "youtube": v, "duration": i["duration"], "entry": None, "exit": None,
+                "unsure": True, "language": "mashup", "subtype": "mashup",
+                "energy": 7, "era": "post2020", "style": "mashup", "tags": [q],
+                "heat": [], "source": "youtube",
+            }
+    return out
+
+
+def cut_for_seed(rec):
+    """The seed already carries a cut, including the ones marked unsure there."""
+    if rec.get("entry") is None:
+        return {"unsure": True, "why": "seed carries no cut", "source": "seed"}
+    return {"unsure": bool(rec.get("unsure")), "entry": rec["entry"], "exit": rec["exit"],
+            "confidence": "low" if rec.get("unsure") else "high", "source": "seed"}
+
+
+def cut_for_lyrics(song, cache):
+    """A cut from LRCLIB's timed lyrics, for a chart song the seed does not cover."""
+    k = song_key(song["artist"], song["title"])
+    if k in cache:
+        return cache[k]
+    got = lrclib_synced(song["artist"], song["title"])
+    if got.get("status") == "failed":
+        return {"unsure": True, "why": "lookup failed, retry next run", "source": "lyrics",
+                "retry": True}
+    if got.get("status") != "ok":
+        return {"unsure": True, "why": "no synced lyrics", "source": "lyrics"}
+    out = pick_cut(got["lines"], got["duration"])
+    out["source"] = "lyrics"
+    return out
+
+
+def cut_for_mashup(rec):
+    """A mashup gets a default start, not a detected one.
+
+    There is no audio analysis in this build and no lyrics for a mix, so we cannot
+    know where the drop is. A fixed offset, marked unsure, is the honest placeholder:
+    the tune page is where it gets fixed by listeners."""
+    dur = rec.get("duration") or 0
+    if dur < 90:
+        return {"unsure": True, "why": "too short to place", "source": "default"}
+    entry = min(20, max(5, dur // 8))
+    exit_at = min(dur - 2, entry + CUT_TARGET)
+    return {"unsure": True, "entry": entry, "exit": exit_at, "confidence": "default",
+            "source": "default", "why": "no lyrics for a mix, default start"}
+
+
 def deezer_artist(name):
     url = "https://api.deezer.com/search/artist?" + urllib.parse.urlencode(
         {"q": name, "limit": 3})
@@ -522,6 +818,37 @@ def build():
     with open(yt_path, "w", encoding="utf-8") as f:
         json.dump({k: v for k, v in sorted(yt.items()) if v}, f, ensure_ascii=False, indent=1)
 
+    # ---- cuts, and the party catalogue built on top of them
+    seed = load_seed()
+    log("seed: %d tracks" % len(seed))
+    chart_keys = [song_key(pool[k]["artist"], pool[k]["title"]) for k in keys]
+    known_videos = {pool[k].get("youtube") for k in keys if pool[k].get("youtube")}
+    known_videos |= {s["youtube"] for s in seed.values() if s.get("youtube")}
+    mash = fetch_mashups(known_videos)
+    log("mashups: %d videos on the shelf" % len(mash))
+
+    cuts = {}
+    for k, s in seed.items():
+        cuts[k] = cut_for_seed(s)
+    need = [k for k in chart_keys if k not in cuts]
+    log("cuts from timed lyrics: %d chart tracks the seed does not cover" % len(need))
+    for k, c in pmap(lambda k: (k, cut_for_lyrics(pool[k], {})), need, workers=2):
+        cuts[k] = c
+    for k, rec in mash.items():
+        cuts[k] = cut_for_mashup(rec)
+    for k, v in worker_cuts(WORKER).items():
+        cuts[k] = {"unsure": False, "entry": v["entry"], "exit": v.get("exit"),
+                   "confidence": "voted", "source": "vote", "votes": v.get("votes")}
+    with open(CUTS, "w", encoding="utf-8") as f:
+        json.dump({k: v for k, v in sorted(cuts.items())}, f, ensure_ascii=False, indent=1)
+    placed = sum(1 for c in cuts.values() if not c.get("unsure"))
+    log("cuts: %d placed, %d unsure" % (placed, len(cuts) - placed))
+    for k in keys:
+        c = cuts.get(song_key(pool[k]["artist"], pool[k]["title"])) or {}
+        pool[k]["entry"] = c.get("entry")
+        pool[k]["exit"] = c.get("exit")
+        pool[k]["cut_unsure"] = bool(c.get("unsure", True))
+
     # ---- one lyric line for the top of each chart, once
     targets = {}
     for r in world_rows[:12]:
@@ -632,8 +959,11 @@ def build():
     for p in places_out:
         write_exports(p)
     render_site(payload)
+    party = write_party(seed, mash, places_out, cuts)
+    render_tune(party)
 
-    log("done: %d places, %d countries" % (len(places_out), len(COUNTRIES) - len(missing)))
+    log("done: %d places, %d countries, %d party tracks" % (len(places_out),
+        len(COUNTRIES) - len(missing), len(party)))
 
 
 # ---------------------------------------------------------------- exports
@@ -776,7 +1106,8 @@ def nav(active):
         cls = ' class="on"' if p["slug"] == active else ""
         href = "/" if p["slug"] == "world" else "/%s/" % p["slug"]
         items.append('<a href="%s"%s>%s</a>' % (href, cls, p["name"]))
-    for slug, label in (("playlists", "Playlists"), ("set", "Set"), ("engine", "Engine")):
+    for slug, label in (("playlists", "Playlists"), ("set", "Set"), ("tune", "Tune"),
+                        ("engine", "Engine")):
         cls = ' class="on"' if slug == active else ""
         items.append('<a href="/%s/"%s>%s</a>' % (slug, cls, label))
     return "\n".join(items)
@@ -1098,7 +1429,7 @@ def render_site(payload):
         with open(target, "w", encoding="utf-8") as f:
             json.dump(payload, f, ensure_ascii=False, indent=1)
 
-    for name in ("style.css", "app.js", "engine.js", "set.js", "hook-player.js", "favicon.svg"):
+    for name in ("style.css", "app.js", "engine.js", "set.js", "tune.js", "favicon.svg"):
         src = os.path.join(WEB, name)
         if os.path.exists(src):
             with open(src, encoding="utf-8") as f:
@@ -1288,21 +1619,10 @@ def render_set(payload):
     <button class="btn" id="set-party">Party screen</button>
     <button class="btn ghost" id="set-play">Play the set</button>
     <button class="btn ghost" id="set-next" hidden>Next</button>
-    <button class="btn ghost" type="button" id="set-hook" hidden>YouTube set</button>
     <a class="btn ghost" id="set-yt" target="_blank" rel="noopener" hidden>Open as YouTube playlist</a>
     <button class="btn ghost" data-addall>Add all to my playlist</button>
     <button class="btn ghost" id="set-share">Copy link to this set</button>
   </div>
-  <section class="hook-panel" id="hook-panel" aria-labelledby="hook-title" hidden>
-    <h2 id="hook-title">YouTube set</h2>
-    <p>Verified cues start at the hook. Other videos start at the beginning.</p>
-    <div class="hook-host"></div>
-    <p class="hook-status" role="status"></p>
-    <button class="btn hook-resume" type="button" disabled>Play video</button>
-    <button class="btn ghost hook-next" type="button" disabled>Next video</button>
-    <button class="btn ghost hook-stop" type="button">Close video player</button>
-    <a class="btn ghost hook-link" target="_blank" rel="noopener" hidden>Watch on YouTube</a>
-  </section>
   <ol class="tracks" id="set-out"></ol>
 </section>
 <div class="party" id="party" role="dialog" aria-modal="true" aria-label="Party screen" hidden>
@@ -1345,8 +1665,8 @@ def render_set(payload):
   shared link builds from that day's charts.
   <strong>What it cannot do:</strong> order by tempo or energy, because no free source
   gives a tempo for most of these songs and none for the India chart, or know how big
-  the room is. The excerpt you hear is the 30 seconds Apple chose for the preview. The optional YouTube set opens matching
-  videos in a separate player; a chart match can be wrong. A request on the party screen goes into this browser's set
+  the room is. The excerpt you hear is the 30 seconds Apple chose for the preview; full
+  songs open on YouTube. A request on the party screen goes into this browser's set
   only: there is no server, so guests cannot send one from their phones.</p>
 </section>
 """
@@ -1354,8 +1674,114 @@ def render_set(payload):
         "Set - offchart",
         "Pick charts, kinds, decades and artists, and get an ordered set from today's charts with crossfaded previews.",
         body, "set", root="../",
-        extra_script='<script src="../hook-player.js" defer></script>'
-                     '<script src="../set.js" defer></script>'))
+        extra_script='<script src="../set.js" defer></script>'))
+
+
+def write_party(seed, mash, places_out, cuts):
+    """The party catalogue: seed, mashups and chart songs, each with its cut.
+
+    This is what /set/ and /tune read. It is written once per run and served as a
+    static file, so nothing on the site ever calls another service at page time."""
+    tracks = {}
+    counts = {"seed": 0, "youtube": 0, "charts": 0}
+    for k, s in seed.items():
+        c = cuts.get(k, {})
+        tracks[k] = {"key": k, "title": s["title"], "artist": s["artist"],
+                     "youtube": s["youtube"], "duration": s["duration"],
+                     "entry": c.get("entry"), "exit": c.get("exit"),
+                     "unsure": bool(c.get("unsure")), "language": s["language"],
+                     "subtype": s["subtype"], "energy": s["energy"], "era": s["era"],
+                     "source": "seed"}
+        counts["seed"] += 1
+    for k, r in mash.items():
+        c = cuts.get(k, {})
+        tracks[k] = {"key": k, "title": r["title"], "artist": r["artist"],
+                     "youtube": r["youtube"], "duration": r["duration"],
+                     "entry": c.get("entry"), "exit": c.get("exit"),
+                     "unsure": bool(c.get("unsure")), "language": r["language"],
+                     "subtype": r["subtype"], "energy": r["energy"], "era": r["era"],
+                     "source": "youtube"}
+        counts["youtube"] += 1
+    for p in places_out:
+        for s in p["songs"]:
+            k = song_key(s["artist"], s["title"])
+            if k in tracks:
+                continue
+            c = cuts.get(k, {})
+            tracks[k] = {"key": k, "title": s["title"], "artist": s["artist"],
+                         "youtube": s.get("youtube", ""), "preview": s.get("preview", ""),
+                         "duration": 0, "entry": c.get("entry"), "exit": c.get("exit"),
+                         "unsure": bool(c.get("unsure")), "language": "chart",
+                         "subtype": s.get("genre", ""), "energy": 7,
+                         "era": "pre2020" if (s.get("released") or "2")[:4] < "2020" else "post2020",
+                         "source": "charts"}
+            counts["charts"] += 1
+    unsure = sum(1 for t in tracks.values() if t["unsure"])
+    payload = {"generated": NOW.isoformat(timespec="seconds"),
+               "counts": dict(counts, total=len(tracks), placed=len(tracks) - unsure,
+                              unsure=unsure),
+               "tracks": [tracks[k] for k in sorted(tracks)]}
+    with open(os.path.join(PUB, "data", "party.json"), "w", encoding="utf-8") as f:
+        json.dump(payload, f, ensure_ascii=False, separators=(",", ":"))
+    log("party catalogue: %d tracks (%d seed, %d youtube, %d charts), %d unsure"
+        % (len(tracks), counts["seed"], counts["youtube"], counts["charts"], unsure))
+    return payload
+
+
+def render_tune(party):
+    """The correction queue. Only tracks the machine could not place, in full.
+
+    A vote here changes nothing on its own: five listeners have to agree before a cut
+    moves, and until then the proposed cut stays exactly as it is."""
+    queue = [t for t in party["tracks"] if t["unsure"] and t.get("youtube")]
+    with open(os.path.join(PUB, "data", "config.json"), "w", encoding="utf-8") as f:
+        json.dump({"cuts_worker": WORKER}, f)
+    with open(os.path.join(PUB, "data", "tune.json"), "w", encoding="utf-8") as f:
+        json.dump({"generated": party["generated"], "waiting": len(queue),
+                   "tracks": queue[:600]}, f, ensure_ascii=False, separators=(",", ":"))
+    body = f"""
+<section class="phead">
+  <p class="kick">{len(queue)} tracks waiting</p>
+  <h1>Tune</h1>
+  <p class="sub">These are the tracks the build could not place: no timed lyrics, or a
+  mashup with nothing to read. Listen, then say where it should start and where it should
+  stop. A cut only moves when five listeners agree, and until then nothing changes.</p>
+</section>
+<section class="block">
+  <div id="tune" class="tune">
+    <p class="bl" id="tune-status">Loading the queue.</p>
+    <div id="tune-card" hidden>
+      <p class="np-n" id="t-pos"></p>
+      <h2 id="t-title"></h2>
+      <p class="np-a" id="t-artist"></p>
+      <div class="tune-frame"><div id="t-player"></div></div>
+      <div class="prog"><i id="t-bar"></i></div>
+      <p class="bl" id="t-where">Listen first.</p>
+      <div class="tune-btns">
+        <button class="btn" id="t-play">Start listening</button>
+        <button class="btn ghost" id="t-yes" disabled>That's the start</button>
+        <button class="btn ghost" id="t-fix" disabled>Not quite, drag it</button>
+        <button class="btn ghost" id="t-skip">Next track</button>
+      </div>
+      <input type="range" id="t-scrub" min="0" max="100" value="0" hidden>
+      <p class="tune-vote" id="t-vote"></p>
+    </div>
+  </div>
+</section>
+<section class="src">
+  <p><strong>How this works.</strong> A cut is two numbers: where the track starts and
+  where it stops, about a minute apart. Five listeners agreeing on a change is what
+  moves it; one vote on its own does not. Nothing here is guessed: a track with no timed
+  lyrics and no votes keeps the cut it came with, and the page says so.
+  <strong>What it cannot do:</strong> hear the audio itself. There is no audio analysis
+  in this build, so a mashup starts from a fixed offset until people fix it by ear.</p>
+</section>
+"""
+    write_page(os.path.join("tune", "index.html"), page_shell(
+        "Tune - offchart",
+        "Help place the tracks the build could not: listen, then say where each one should start and stop.",
+        body, "tune", root="../",
+        extra_script='<script src="../tune.js" defer></script>'))
 
 
 def write_page(rel, html):

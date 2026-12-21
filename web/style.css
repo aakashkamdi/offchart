@@ -1,6 +1,6 @@
 :root{
-  --bg:#04060b; --panel:#0a0e17; --line:#1f2b3e; --ink:#eaf4ff;
-  --mut:#93a4b8; --dim:#7d8fa4; --acc:#ff2d46; --warm:#ffb347; --cy:#3be7ff;
+  --bg:#0b0b0d; --panel:#121216; --line:#232329; --ink:#ece9e3;
+  --mut:#8e8a83; --dim:#807c75; --acc:#c8ff4d; --warm:#ff6b3d;
 }
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
@@ -18,7 +18,7 @@ img{display:block}
 .top{
   display:flex;align-items:center;justify-content:space-between;gap:16px;
   padding:18px 24px;border-bottom:1px solid var(--line);
-  position:sticky;top:0;background:rgba(4,6,11,.86);backdrop-filter:blur(8px);z-index:20;
+  position:sticky;top:0;background:rgba(11,11,13,.92);backdrop-filter:blur(8px);z-index:20;
 }
 .mark{font-weight:800;letter-spacing:-.04em;font-size:22px}
 .mark .dot{color:var(--acc)}
@@ -236,7 +236,7 @@ button.cov.on::after,.tr.playing button.cov::after{content:"\25A0";padding-left:
 .occ b{font-weight:500;opacity:.7;margin-left:4px;text-transform:none;letter-spacing:0}
 .occ-xmas{background:linear-gradient(100deg,#ff4d5e,#d61f3a);color:#fff;box-shadow:0 0 24px rgba(255,77,94,.35)}
 .occ-bolly{background:linear-gradient(100deg,#ffc23d,#ff7a1a);box-shadow:0 0 24px rgba(255,160,40,.35)}
-.occ-tamil{background:linear-gradient(100deg,var(--cy),#8f7dff);box-shadow:0 0 24px rgba(59,231,255,.3)}
+.occ-tamil{background:linear-gradient(100deg,var(--acc),#7dff9a);box-shadow:0 0 24px rgba(200,255,77,.3)}
 .occ::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 30%,rgba(255,255,255,.55) 50%,transparent 70%);transform:translateX(-120%)}
 
 /* the party screen */
@@ -305,7 +305,7 @@ body.partying{overflow:hidden}
   .ticker:hover .tk{animation-play-state:paused}
   @keyframes tick{to{transform:translateX(-100%)}}
   .now{animation:land .9s .12s cubic-bezier(.2,.9,.2,1) both,glow 2.8s 1s ease-in-out infinite}
-  @keyframes glow{50%{box-shadow:0 0 0 1px var(--acc),0 0 36px rgba(255,45,70,.22)}}
+  @keyframes glow{50%{box-shadow:0 0 0 1px var(--acc),0 0 36px rgba(200,255,77,.22)}}
   .btn:not(.ghost){position:relative;overflow:hidden}
   .btn:not(.ghost)::after,.occ::after{content:"";position:absolute;inset:0;pointer-events:none;
     background:linear-gradient(100deg,transparent 30%,rgba(255,255,255,.55) 50%,transparent 70%);
@@ -318,7 +318,7 @@ body.partying{overflow:hidden}
   @keyframes pop{40%{transform:scale(1.12)}}
   .card,.ac{transition:transform .2s,border-color .15s}
   .card:hover,.ac:hover{transform:translateY(-3px)}
-  .tr.playing{background:linear-gradient(90deg,rgba(255,45,70,.08),transparent 70%)}
+  .tr.playing{background:linear-gradient(90deg,rgba(200,255,77,.08),transparent 70%)}
   @supports (animation-timeline:view()){
     .tracks .tr,.ac,.card{animation:rowin linear both;animation-timeline:view();animation-range:entry 0% entry 60%}
     @keyframes rowin{from{opacity:0;transform:translateY(24px) scale(.98)}}
@@ -328,7 +328,7 @@ body.partying{overflow:hidden}
   @keyframes open{from{opacity:0;transform:scale(1.04)}}
   .party.live .disc{animation:spin 6s linear infinite}
   @keyframes spin{to{transform:rotate(1turn)}}
-  .party.live .disc{box-shadow:0 0 0 1px var(--line),0 0 70px rgba(255,45,70,.25)}
+  .party.live .disc{box-shadow:0 0 0 1px var(--line),0 0 70px rgba(200,255,77,.25)}
   .np h2.land{animation:land .8s cubic-bezier(.2,.9,.2,1) both}
   .booth span.in{animation:type .5s steps(18) both}
   @keyframes type{from{clip-path:inset(0 100% 0 0)}}
@@ -345,68 +345,14 @@ body.partying{overflow:hidden}
   @keyframes drift{to{transform:translate(18vmax,-12vmax) scale(1.2)}}
 }
 
-/* Keep the full YouTube frame visible and unobstructed. */
-.hook-panel { margin: 1.5rem 0; }
-.hook-panel[hidden], .hook-panel [hidden] { display: none !important; }
-.hook-host { width: 100%; max-width: 760px; }
-.hook-host iframe { display: block; width: 100%; min-height: 200px; aspect-ratio: 16 / 9; height: auto; border: 0; }
-
-/* ---- grid theme: neon red lines on a dark grid, sharp edges ---- */
-body{background:radial-gradient(120% 55% at 50% -12%,rgba(255,45,70,.18),transparent 60%) var(--bg) fixed}
-/* the floor: a grid in perspective, fading out toward the horizon */
-body::before{content:"";position:fixed;left:-50%;right:-50%;bottom:-12vh;height:68vh;z-index:-1;pointer-events:none;
-  background:linear-gradient(rgba(255,45,70,.38) 1px,transparent 1px) 0 0/64px 64px,
-    linear-gradient(90deg,rgba(59,231,255,.16) 1px,transparent 1px) 0 0/64px 64px;
-  transform:perspective(420px) rotateX(62deg);transform-origin:50% 100%;opacity:.5;
-  -webkit-mask-image:linear-gradient(transparent,#000 75%);mask-image:linear-gradient(transparent,#000 75%)}
-/* faint scanlines over everything */
-body::after{content:"";position:fixed;inset:0;z-index:300;pointer-events:none;
-  background:repeating-linear-gradient(transparent 0 2px,rgba(255,255,255,.022) 2px 3px)}
-
-.top{border-bottom-color:rgba(255,45,70,.45);box-shadow:0 10px 30px -18px rgba(255,45,70,.7);overflow-x:clip}
-.mark{text-transform:uppercase;letter-spacing:.14em;font-size:19px;text-shadow:0 0 14px rgba(255,45,70,.7)}
-h1{text-shadow:0 0 26px rgba(255,45,70,.45)}
-.kick,.nl,.cc2,.mt,.pill,.decks,.ticker,.setf legend,.pl a,.lnk,.btn,.new,.gn{
-  font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace}
-.kick{text-shadow:0 0 10px rgba(255,45,70,.6)}
-
-/* sharp corners everywhere the old design was round */
-.pl a,.btn,.btn.big,.lnk,.pick span,.req input,.eng input,.pill,.occ,.gs,.card,.now,.now img,.add,.x,.new,.gbar span{border-radius:2px}
-
-/* panels: a red tint at the top, glow on hover, and corner brackets */
-.card,.now,.gs{position:relative;border-color:#24324a;
-  background:linear-gradient(180deg,rgba(255,45,70,.06),transparent 45%) var(--panel)}
-.card:hover,.now:hover{border-color:var(--acc);
-  box-shadow:0 0 0 1px var(--acc),0 0 28px rgba(255,45,70,.35),inset 0 0 22px rgba(255,45,70,.1)}
-.card::before,.now::before,.gs::before{content:"";position:absolute;inset:-1px;pointer-events:none;
-  --c:linear-gradient(var(--acc),var(--acc));
-  background:var(--c) top left/16px 2px no-repeat,var(--c) top left/2px 16px no-repeat,
-    var(--c) bottom right/16px 2px no-repeat,var(--c) bottom right/2px 16px no-repeat}
-
-.btn{text-transform:uppercase;letter-spacing:.12em;font-size:12px;box-shadow:0 0 18px rgba(255,45,70,.45)}
-.btn.ghost{box-shadow:none}
-.btn:disabled{opacity:.4;cursor:default;box-shadow:none}
-.hook-panel .btn{display:inline-block;margin:0 6px 8px 0}
-.btn.ghost:hover{box-shadow:0 0 16px rgba(255,45,70,.35)}
-.pl a.on{box-shadow:0 0 16px rgba(255,45,70,.6)}
-.pick input:checked+span{box-shadow:0 0 14px rgba(255,45,70,.5)}
-.lnk:hover,.add[aria-pressed=true]{box-shadow:0 0 12px rgba(255,45,70,.5)}
-.tk b,.tr.playing .ti,.decks .on{text-shadow:0 0 10px rgba(255,45,70,.7)}
-.ticker{border-bottom-color:rgba(255,45,70,.35)}
-.new{box-shadow:0 0 12px rgba(255,45,70,.6)}
-
-.party{background:radial-gradient(90% 60% at 50% -10%,rgba(255,45,70,.2),transparent 70%) #03040a}
-.disc{box-shadow:0 0 0 2px var(--acc),0 0 40px rgba(255,45,70,.35)}
-.hook-host iframe{box-shadow:0 0 0 1px var(--acc),0 0 30px rgba(255,45,70,.3)}
-
-@media (prefers-reduced-motion:no-preference){
-  /* the floor rolls toward you, and a light trail runs along the header */
-  body::before{animation:floor 2.4s linear infinite}
-  @keyframes floor{to{background-position:0 64px,0 64px}}
-  .top::after{content:"";position:absolute;left:0;bottom:-1px;width:140px;height:2px;pointer-events:none;
-    background:linear-gradient(90deg,transparent,var(--acc) 70%,#fff);box-shadow:0 0 14px var(--acc);
-    animation:trail 7s linear infinite}
-  @keyframes trail{from{transform:translateX(-140px)}to{transform:translateX(100vw)}}
-  h1{animation:land .9s cubic-bezier(.2,.9,.2,1) both,flick 6s 1.2s steps(1) infinite}
-  @keyframes flick{0%,96%,100%{opacity:1}97%{opacity:.55}98%{opacity:1}99%{opacity:.7}}
-}
+/* the tune page and the hidden decks */
+.decks-hidden{position:fixed;left:-9999px;top:0;width:320px;height:180px;overflow:hidden}
+.tune{max-width:820px}
+.tune-frame{position:relative;aspect-ratio:16/9;margin:1rem 0;border-radius:14px;overflow:hidden;background:#000}
+.tune-frame iframe{width:100%;height:100%;border:0}
+.tune-btns{display:flex;flex-wrap:wrap;gap:.6rem;margin:1rem 0}
+.tune-vote{min-height:2.6em;font-size:.95rem;line-height:1.5;opacity:.9}
+#t-scrub{width:100%;margin:.6rem 0 1rem}
+.tune .np-n{font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;opacity:.6;margin:0}
+.tune h2{margin:.2rem 0 .1rem;font-size:clamp(1.4rem,3vw,2.2rem)}
+.tune .np-a{margin:0 0 .4rem;opacity:.75}
