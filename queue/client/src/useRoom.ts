@@ -1,10 +1,10 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
-import type { PlaybackSync, Track, Vote } from '../../shared/aux-core';
-import type { ClientMsg, RoomView, ServerMsg } from '../../shared/protocol';
+import type { PlaybackState } from '../../shared/aux-core';
+import type { ClientMsg, FoundTrack, QueueView, RoomView, ServerMsg, VoteDir } from '../../shared/protocol';
 import { identity, rid } from './identity';
 
 export type Status = 'connecting' | 'online' | 'offline';
-export type PendingAdd = { itemId: string; msgId: string; track: Track; error?: string; retryable?: boolean };
+export type PendingAdd = { itemId: string; msgId: string; track: FoundTrack; error?: string; retryable?: boolean };
 type Change = Exclude<ClientMsg, { type: 'hello' | 'ping' }>;
 
 /**
@@ -18,9 +18,10 @@ export function useRoom(code: string) {
   const [room, setRoom] = useState<RoomView | null>(null);
   const [status, setStatus] = useState<Status>('connecting');
   const [retryIn, setRetryIn] = useState(0);
-  const [sync, setSync] = useState<PlaybackSync | null>(null);
-  const [votes, setVotes] = useState<Record<string, { value: Vote | 0; msgId: string }>>({});
-  const [skipMine, setSkipMine] = useState<{ on: boolean; msgId: string } | null>(null);
+  const [sync, setSync] = useState<PlaybackState | null>(null);
+  const [votes, setVotes] = useState<Record<string, { dir: VoteDir; msgId: string }>>({});
+  // the engine takes one skip vote per listener per song and has no way to take it back
+  const [skipped, setSkipped] = useState<{ trackId: string; msgId: string | null } | null>(null);
   const [adds, setAdds] = useState<PendingAdd[]>([]);
   const [notice, setNotice] = useState('');
 
@@ -31,11 +32,9 @@ export function useRoom(code: string) {
   const timer = useRef<number | undefined>(undefined);
   const connectRef = useRef<() => void>(() => {});
 
-  /** Server time: this clock plus the offset from the ping with the shortest round trip. */
-  const serverNow = useCallback(() => {
-    const best = offset.current.reduce((a, b) => (b.rtt < a.rtt ? b : a), { rtt: Infinity, offset: 0 });
-    return Date.now() + best.offset;
-  }, []);
+  /** Server clock minus this clock, from the ping with the shortest round trip. */
+  const serverOffset = useCallback(() =>
+    offset.current.reduce((a, b) => (b.rtt < a.rtt ? b : a), { rtt: Infinity, offset: 0 }).offset, []);
 
   const onMessage = useCallback((msg: ServerMsg) => {
     switch (msg.type) {
@@ -56,7 +55,8 @@ export function useRoom(code: string) {
         outbox.current.delete(msg.msgId);
         if (!sent) return;
         if (sent.type === 'vote') setVotes(({ [sent.itemId]: v, ...rest }) => (v?.msgId === msg.msgId ? rest : { ...rest, [sent.itemId]: v }));
-        if (sent.type === 'skip') setSkipMine((s) => (s?.msgId === msg.msgId ? null : s));
+        if (sent.type === 'skip')
+          setSkipped((s) => (s?.msgId !== msg.msgId ? s : msg.ok ? { ...s, msgId: null } : null));
         if (sent.type === 'add')
           setAdds((a) => msg.ok ? a.filter((x) => x.msgId !== msg.msgId)
             : a.map((x) => x.msgId === msg.msgId ? { ...x, error: msg.error, retryable: msg.retryable } : x));
@@ -114,25 +114,32 @@ export function useRoom(code: string) {
     if (ws.current?.readyState === WebSocket.OPEN) ws.current.send(JSON.stringify(m));
   }, []);
 
+  const serverVote = (q: QueueView): VoteDir => (q.up.includes(me.id) ? 'up' : q.down.includes(me.id) ? 'down' : 'clear');
   /** What I voted on an item, my unconfirmed vote first. */
-  const myVote = useCallback((itemId: string, server: Record<string, Vote>): Vote | 0 =>
-    votes[itemId]?.value ?? server[me.id] ?? 0, [votes, me.id]);
+  const myVote = useCallback((q: QueueView): VoteDir => votes[q.id]?.dir ?? serverVote(q), [votes, me.id]);
+  /** The net votes as they will be once my unconfirmed vote lands. */
+  const net = useCallback((q: QueueView) => {
+    const v = (d: VoteDir) => (d === 'up' ? 1 : d === 'down' ? -1 : 0);
+    return q.net - v(serverVote(q)) + v(myVote(q));
+  }, [myVote, me.id]);
 
-  const vote = useCallback((itemId: string, server: Record<string, Vote>, value: Vote) => {
-    const next = myVote(itemId, server) === value ? 0 : value; // pressing it again takes it back
+  const vote = useCallback((q: QueueView, dir: 'up' | 'down') => {
+    const next: VoteDir = myVote(q) === dir ? 'clear' : dir; // pressing it again takes it back
     const msgId = rid();
-    setVotes((v) => ({ ...v, [itemId]: { value: next, msgId } }));
-    send({ type: 'vote', msgId, itemId, value: next });
+    setVotes((v) => ({ ...v, [q.id]: { dir: next, msgId } }));
+    send({ type: 'vote', msgId, itemId: q.id, dir: next });
   }, [myVote, send]);
 
-  const skipping = skipMine ? skipMine.on : !!room?.skip.votes.includes(me.id);
-  const toggleSkip = useCallback(() => {
+  const nowId = room?.nowPlaying?.id;
+  const skipping = !!nowId && skipped?.trackId === nowId;
+  const skip = useCallback(() => {
+    if (!nowId || skipping) return;
     const msgId = rid();
-    setSkipMine({ on: !skipping, msgId });
-    send({ type: 'skip', msgId, on: !skipping });
-  }, [skipping, send]);
+    setSkipped({ trackId: nowId, msgId });
+    send({ type: 'skip', msgId, trackId: nowId });
+  }, [nowId, skipping, send]);
 
-  const add = useCallback((track: Track) => {
+  const add = useCallback((track: FoundTrack) => {
     const p = { itemId: rid(), msgId: rid(), track };
     setAdds((a) => [...a, p]);
     send({ type: 'add', msgId: p.msgId, itemId: p.itemId, trackId: track.id });
@@ -146,10 +153,9 @@ export function useRoom(code: string) {
     setAdds((a) => a.filter((x) => x.msgId !== p.msgId));
   }, []);
 
-  // the server's skip count, with my unconfirmed skip vote folded in
-  const serverMine = !!room?.skip.votes.includes(me.id);
-  const skipCount = (room?.skip.count ?? 0) + (skipping === serverMine ? 0 : skipping ? 1 : -1);
+  // the server's skip count, plus my skip vote while it is on its way
+  const skipCount = (room?.skip.count ?? 0) + (skipping && skipped?.msgId ? 1 : 0);
 
-  return { me, room, status, retryIn, retryNow: connect, sync, serverNow, myVote, vote,
-    skipping, skipCount, toggleSkip, adds, add, retryAdd, dropAdd, notice, clearNotice: () => setNotice('') };
+  return { me, room, status, retryIn, retryNow: connect, sync, serverOffset, myVote, net, vote,
+    skipping, skipCount, skip, adds, add, retryAdd, dropAdd, notice, clearNotice: () => setNotice('') };
 }

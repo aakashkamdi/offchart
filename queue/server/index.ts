@@ -4,12 +4,13 @@ import { extname, join, normalize } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { WebSocketServer, type WebSocket } from 'ws';
 import { ID, ROOM_CODE, type ClientMsg } from '../shared/protocol';
-import { MockCatalog, withRetry, type CatalogAdapter } from './catalog';
+import { withRetry } from '../shared/aux-core';
+import { linkId, MockCatalog, type LookupCatalog } from './catalog';
 import { Room } from './room';
 
 const PORT = Number(process.env.PORT ?? 8787);
 const DIST = fileURLToPath(new URL('../dist/', import.meta.url));
-const catalog: CatalogAdapter = new MockCatalog({ failRate: Number(process.env.MOCK_FAIL_RATE ?? 0) });
+const catalog: LookupCatalog = new MockCatalog({ failRate: Number(process.env.MOCK_FAIL_RATE ?? 0) });
 const rooms = new Map<string, Room>();
 
 function room(code: string) {
@@ -36,9 +37,9 @@ export function parse(raw: string): ClientMsg | null {
     case 'hello': return id(m.userId) && str(m.name, 64) ? { type: 'hello', userId: m.userId, name: m.name } : null;
     case 'add': return id(m.msgId) && id(m.itemId) && str(m.trackId, 128)
       ? { type: 'add', msgId: m.msgId, itemId: m.itemId, trackId: m.trackId } : null;
-    case 'vote': return id(m.msgId) && id(m.itemId) && [1, -1, 0].includes(m.value)
-      ? { type: 'vote', msgId: m.msgId, itemId: m.itemId, value: m.value } : null;
-    case 'skip': return id(m.msgId) && typeof m.on === 'boolean' ? { type: 'skip', msgId: m.msgId, on: m.on } : null;
+    case 'vote': return id(m.msgId) && id(m.itemId) && ['up', 'down', 'clear'].includes(m.dir)
+      ? { type: 'vote', msgId: m.msgId, itemId: m.itemId, dir: m.dir } : null;
+    case 'skip': return id(m.msgId) && id(m.trackId) ? { type: 'skip', msgId: m.msgId, trackId: m.trackId } : null;
     case 'ping': return Number.isFinite(m.t0) ? { type: 'ping', t0: m.t0 } : null;
   }
   return null;
@@ -58,10 +59,11 @@ const server = createServer(async (req, res) => {
   if (url.pathname === '/api/search' || url.pathname === '/api/resolve') {
     const q = (url.searchParams.get(url.pathname === '/api/search' ? 'q' : 'link') ?? '').slice(0, 200);
     try {
-      const out = url.pathname === '/api/search'
-        ? await withRetry(() => catalog.search(q))
-        : await withRetry(() => catalog.resolveLink(q));
-      return json(res, 200, { tracks: Array.isArray(out) ? out : out ? [out] : [] });
+      const found = url.pathname === '/api/search' ? await withRetry(() => catalog.search(q))
+        : linkId(q) ? [await withRetry(() => catalog.get(linkId(q)!))] : [];
+      const tracks = found.filter((t) => t !== null)
+        .map(({ id, title, artist, durationMs, energy }) => ({ id, title, artist, durationMs, energy }));
+      return json(res, 200, { tracks });
     } catch {
       return json(res, 503, { error: 'The catalog did not answer', retryable: true });
     }

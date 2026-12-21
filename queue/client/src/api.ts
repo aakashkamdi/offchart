@@ -1,8 +1,8 @@
-import type { Track } from '../../shared/aux-core';
+import type { FoundTrack } from '../../shared/protocol';
 
 /** Search or resolve a link. The server already retries the catalog with backoff;
  *  a failure that survives that is thrown, and the UI shows it with a retry button. */
-export async function findTracks(input: string, signal?: AbortSignal): Promise<Track[]> {
+export async function findTracks(input: string, signal?: AbortSignal): Promise<FoundTrack[]> {
   const link = /^(https?:\/\/|mock:)/i.test(input.trim());
   const url = link ? '/api/resolve?link=' + encodeURIComponent(input.trim()) : '/api/search?q=' + encodeURIComponent(input);
   let res: Response;

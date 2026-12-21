@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { expectedPosition, needsSeek, type PlaybackSync } from '../../shared/aux-core';
+import { syncAudioElement, type PlaybackState } from '../../shared/aux-core';
 
 const fmt = (ms: number) => {
   const s = Math.max(0, Math.floor(ms / 1000));
@@ -7,42 +7,43 @@ const fmt = (ms: number) => {
 };
 
 /**
- * A local playhead that runs on its own and is pulled back to the server's clock
- * only when it is more than 250 ms off.
- * shortcut: the mock catalog has no audio, so the playhead is a clock; with real
- * audio, read audio.currentTime as `local` and set it on a seek.
+ * A playhead that runs on its own and is pulled back to the server's clock by
+ * aux-core's syncAudioElement, which seeks only past 250 ms of drift.
+ * shortcut: the mock catalog has no audio, so the playhead is a plain object with
+ * the one field syncAudioElement reads and writes (currentTime, in seconds); with
+ * real audio, pass the <audio> element instead.
  */
-export function PlaybackBar({ sync, durationMs, serverNow }:
-  { sync: PlaybackSync; durationMs: number; serverNow: () => number }) {
-  const head = useRef({ pos: 0, at: 0, track: '' });
+export function PlaybackBar({ sync, durationMs, serverOffset }:
+  { sync: PlaybackState; durationMs: number; serverOffset: () => number }) {
+  const head = useRef({ currentTime: 0, track: '', last: 0 });
   const [pos, setPos] = useState(0);
   const [seeks, setSeeks] = useState(0);
 
   useEffect(() => {
-    let raf = 0, lastCheck = 0;
+    let raf = 0, lastCheck = -Infinity;
+    const asAudio = head.current as unknown as HTMLAudioElement;
     const frame = (t: number) => {
       const h = head.current;
       if (h.track !== sync.trackId) {
         h.track = sync.trackId;
-        h.pos = expectedPosition(sync, serverNow());
-        h.at = t;
+        h.currentTime = 0;
+        h.last = t;
+        lastCheck = -Infinity; // a new song: the first sync below is its start, not a correction
       }
-      const local = h.pos + (t - h.at);
+      h.currentTime += (t - h.last) / 1000;
+      h.last = t;
       if (t - lastCheck > 1000) { // check drift once a second, not every frame
+        const before = h.currentTime;
+        syncAudioElement(asAudio, sync, serverOffset());
+        if (h.currentTime !== before && lastCheck !== -Infinity) setSeeks((n) => n + 1);
         lastCheck = t;
-        const expected = expectedPosition(sync, serverNow());
-        if (needsSeek(local, expected)) {
-          h.pos = expected;
-          h.at = t;
-          setSeeks((n) => n + 1);
-        }
       }
-      setPos(Math.min(durationMs, h.pos + (t - h.at)));
+      setPos(Math.min(durationMs, h.currentTime * 1000));
       raf = requestAnimationFrame(frame);
     };
     raf = requestAnimationFrame(frame);
     return () => cancelAnimationFrame(raf);
-  }, [sync, durationMs, serverNow]);
+  }, [sync, durationMs, serverOffset]);
 
   const pct = Math.min(100, (100 * pos) / durationMs);
   return (

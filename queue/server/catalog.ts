@@ -1,28 +1,13 @@
-import type { Track } from '../shared/aux-core';
-
-/** Where tracks come from. Swap the mock for a real catalog by implementing this. */
-export interface CatalogAdapter {
-  search(query: string): Promise<Track[]>;
-  get(id: string): Promise<Track | null>;
-  /** A pasted link, or null when it is not one of this catalog's links. */
-  resolveLink(link: string): Promise<Track | null>;
-}
+import type { CatalogAdapter, Track } from '../shared/aux-core';
 
 export class UpstreamError extends Error {}
 
-/** Exponential backoff with full jitter: waits up to 200, 400, 800 ms between tries. */
-export async function withRetry<T>(fn: () => Promise<T>,
-  { tries = 4, baseMs = 200, maxMs = 2000, sleep = (ms: number) => new Promise((r) => setTimeout(r, ms)) } = {}): Promise<T> {
-  let last: unknown;
-  for (let i = 0; i < tries; i++) {
-    try {
-      return await fn();
-    } catch (e) {
-      last = e;
-      if (i < tries - 1) await sleep(Math.random() * Math.min(maxMs, baseMs * 2 ** i));
-    }
-  }
-  throw last;
+/** A catalog track: the queue's Track before anyone has added it. */
+export type CatalogTrack = Omit<Track, 'addedBy' | 'addedAt'>;
+
+/** CatalogAdapter only searches; adding by id or by pasted link also needs a lookup. */
+export interface LookupCatalog extends CatalogAdapter {
+  get(id: string): Promise<CatalogTrack | null>;
 }
 
 // Made-up artists and titles, so the demo plays nobody's real catalogue.
@@ -40,30 +25,32 @@ const MOCK: [string, string, number, number][] = [
   ['Tin Roof Choir', 'Rain on Tin', 272, 0.18], ['Tin Roof Choir', 'Lantern Walk', 229, 0.26],
   ['Grid Sundar', 'Metro Lines', 188, 0.79], ['Grid Sundar', 'Platform 9', 174, 0.74],
 ];
-export const MOCK_TRACKS: Track[] = MOCK.map(([artist, title, sec, energy]) => ({
+export const MOCK_TRACKS: CatalogTrack[] = MOCK.map(([artist, title, sec, energy]) => ({
   id: (artist + '-' + title).toLowerCase().replace(/[^a-z0-9]+/g, '-'),
   artist, title, durationMs: sec * 1000, energy,
 }));
 
 /** Answers from MOCK_TRACKS. failRate makes calls fail on purpose, to show retries. */
-export class MockCatalog implements CatalogAdapter {
+export class MockCatalog implements LookupCatalog {
   constructor(private opts: { failRate?: number; latencyMs?: number } = {}) {}
   private async upstream() {
     await new Promise((r) => setTimeout(r, this.opts.latencyMs ?? 120));
     if (Math.random() < (this.opts.failRate ?? 0)) throw new UpstreamError('mock catalog is down');
   }
-  async search(query: string) {
+  async search(query: string): Promise<Track[]> {
     await this.upstream();
     const q = query.trim().toLowerCase();
-    return MOCK_TRACKS.filter((t) => !q || (t.title + ' ' + t.artist).toLowerCase().includes(q)).slice(0, 12);
+    return MOCK_TRACKS.filter((t) => !q || (t.title + ' ' + t.artist).toLowerCase().includes(q))
+      .slice(0, 12).map((t) => ({ ...t, addedBy: '', addedAt: 0 }));
   }
   async get(id: string) {
     await this.upstream();
     return MOCK_TRACKS.find((t) => t.id === id) ?? null;
   }
-  async resolveLink(link: string) {
-    // accepts mock:<id> or any URL ending in /track/<id>
-    const m = link.trim().match(/^mock:([a-z0-9-]+)$|\/track\/([a-z0-9-]+)\/?$/);
-    return m ? this.get(m[1] ?? m[2]) : null;
-  }
+}
+
+/** mock:<id>, or any URL ending in /track/<id>; null when it is not a link at all. */
+export function linkId(link: string): string | null {
+  const m = link.trim().match(/^mock:([a-z0-9-]+)$|\/track\/([a-z0-9-]+)\/?$/);
+  return m ? (m[1] ?? m[2]) : null;
 }

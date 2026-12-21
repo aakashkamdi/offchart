@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import type { Track } from '../../shared/aux-core';
+import type { FoundTrack } from '../../shared/protocol';
 import { findTracks } from './api';
 import { PlaybackBar } from './PlaybackBar';
 import { useRoom } from './useRoom';
@@ -41,15 +41,15 @@ export function Room({ code }: { code: string }) {
       )}
 
       <section className={`${box} mt-6 p-4`} aria-label="Now playing">
-        <p className={label}>Now playing{room?.nowPlaying?.fairPick ? ' · fair pick' : ''}</p>
+        <p className={label}>Now playing</p>
         {room?.nowPlaying && r.sync ? (
           <>
-            <h1 className="mt-2 text-3xl font-black leading-tight sm:text-5xl">{room.nowPlaying.track.title}</h1>
-            <p className="mb-4 text-lg">{room.nowPlaying.track.artist} <span className="text-sm">· added by {room.nowPlaying.addedByName}</span></p>
-            <PlaybackBar sync={r.sync} durationMs={room.nowPlaying.track.durationMs} serverNow={r.serverNow} />
+            <h1 className="mt-2 text-3xl font-black leading-tight sm:text-5xl">{room.nowPlaying.title}</h1>
+            <p className="mb-4 text-lg">{room.nowPlaying.artist} <span className="text-sm">· added by {room.nowPlaying.addedByName}</span></p>
+            <PlaybackBar sync={r.sync} durationMs={room.nowPlaying.durationMs} serverOffset={r.serverOffset} />
             <div className="mt-4 flex items-center gap-3">
               <button className={`${btn} ${r.skipping ? 'bg-black text-white' : 'bg-white'}`}
-                aria-pressed={r.skipping} onClick={r.toggleSkip}>
+                aria-pressed={r.skipping} disabled={r.skipping} onClick={r.skip}>
                 {r.skipping ? 'Voted skip' : 'Vote skip'}
               </button>
               <span className="font-mono text-sm">{r.skipCount} / {room.skip.needed} to skip</span>
@@ -82,29 +82,26 @@ export function Room({ code }: { code: string }) {
       <section className="mt-8" aria-label="Queue">
         <div className="mb-3 flex items-baseline justify-between">
           <h2 className="text-xl font-black uppercase">Up next</h2>
-          {room && <span className={label}>{room.fairTurnNext ? 'next pick is a fair pick' : `fair pick every 4th song`}</span>}
+          {room && <span className={label}>every 4th song: the longest-waiting person's pick</span>}
         </div>
         {room && !room.queue.length && <p className="font-mono text-sm">Queue is empty.</p>}
         <ol className="space-y-3">
           {room?.queue.map((q, i) => {
-            const mine = r.myVote(q.id, q.votes);
-            const net = q.net - (q.votes[r.me.id] ?? 0) + mine;
+            const mine = r.myVote(q);
             return (
-              <li key={q.id} className={`${box} flex items-center gap-3 p-3 ${q.next ? 'bg-[#ffe500]' : ''}`}>
+              <li key={q.id} className={`${box} flex items-center gap-3 p-3 ${i === 0 ? 'bg-[#ffe500]' : ''}`}>
                 <span className="w-6 text-right font-mono text-sm">{i + 1}</span>
                 <div className="min-w-0 flex-1">
-                  <p className="truncate font-bold">{q.track.title}</p>
-                  <p className="truncate text-sm">{q.track.artist} · {q.addedByName}</p>
-                  <p className={`${label} mt-0.5`}>
-                    score {q.score.toFixed(2)}{q.next ? (q.fairPick ? ' · plays next: fair pick' : ' · plays next') : ''}
-                  </p>
+                  <p className="truncate font-bold">{q.title}</p>
+                  <p className="truncate text-sm">{q.artist} · {q.addedByName}</p>
+                  <p className={`${label} mt-0.5`}>score {q.score.toFixed(2)}</p>
                 </div>
                 <div className="flex items-center gap-1">
-                  <button aria-label={`Vote up ${q.track.title}`} aria-pressed={mine === 1}
-                    className={`${btn} px-2 ${mine === 1 ? 'bg-black text-white' : 'bg-white'}`} onClick={() => r.vote(q.id, q.votes, 1)}>▲</button>
-                  <span className="w-8 text-center font-mono font-bold" aria-label="net votes">{net}</span>
-                  <button aria-label={`Vote down ${q.track.title}`} aria-pressed={mine === -1}
-                    className={`${btn} px-2 ${mine === -1 ? 'bg-black text-white' : 'bg-white'}`} onClick={() => r.vote(q.id, q.votes, -1)}>▼</button>
+                  <button aria-label={`Vote up ${q.title}`} aria-pressed={mine === 'up'}
+                    className={`${btn} px-2 ${mine === 'up' ? 'bg-black text-white' : 'bg-white'}`} onClick={() => r.vote(q, 'up')}>▲</button>
+                  <span className="w-8 text-center font-mono font-bold" aria-label="net votes">{r.net(q)}</span>
+                  <button aria-label={`Vote down ${q.title}`} aria-pressed={mine === 'down'}
+                    className={`${btn} px-2 ${mine === 'down' ? 'bg-black text-white' : 'bg-white'}`} onClick={() => r.vote(q, 'down')}>▼</button>
                 </div>
               </li>
             );
@@ -121,9 +118,9 @@ export function Room({ code }: { code: string }) {
   );
 }
 
-function AddTracks({ onAdd }: { onAdd: (t: Track) => void }) {
+function AddTracks({ onAdd }: { onAdd: (t: FoundTrack) => void }) {
   const [q, setQ] = useState('');
-  const [res, setRes] = useState<{ tracks?: Track[]; error?: string; loading?: boolean }>({});
+  const [res, setRes] = useState<{ tracks?: FoundTrack[]; error?: string; loading?: boolean }>({});
   const ctl = useRef<AbortController | undefined>(undefined);
 
   const run = (query: string) => {

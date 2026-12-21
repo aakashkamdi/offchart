@@ -5,9 +5,9 @@ gets a random name. Everyone adds songs, votes them up or down, and votes to ski
 
 ```
 queue/
-  shared/aux-core.ts          the rules: state, scoring, fairness, skip consensus, drift sync (pure, no I/O)
+  shared/aux-core.ts          the reference engine: scoring, fairness, skip consensus, drift sync, retry
   shared/protocol.ts          WebSocket messages, both directions
-  server/catalog.ts           CatalogAdapter interface, mock catalog, withRetry (exponential backoff)
+  server/catalog.ts           mock catalog behind CatalogAdapter, plus a get(id) for adds and links
   server/room.ts              the room actor: one per code, holds state, sockets and the song timer
   server/index.ts             HTTP (/api/search, /api/resolve, the built client) and the /ws wiring
   client/src/useRoom.ts       connection, reconnect with backoff, outbox, optimistic votes, clock offset
@@ -31,23 +31,33 @@ the retries and the inline Retry button.
 
 ## The rules (`shared/aux-core.ts`)
 
+`shared/aux-core.ts` is the reference engine, `AuxRoomEngine`, used as given. The
+server keeps one engine per room and adds only what the engine leaves to its host:
+sockets, names, the timer that ends each song, and handling each message once.
+
 `score = 2.0·netVotes + 0.4·recencyBoost − 3.0·recentArtistPenalty + 1.0·energyFit`
 
+- `netVotes`: up minus down. Adding a song counts as the adder's up vote.
 - `recencyBoost = 1 / (1 + ageMinutes / 10)`
-- `recentArtistPenalty = (lastIndexInLast5Plays + 1) / 5`, 0 if not in the last 5.
-  The last five plays are a window of five slots, oldest in slot 0 and newest in
-  slot 4, so the artist who just played always costs 1.0, even with a short history.
-- `energyFit = 1 − |energy − targetEnergy|`; a track with no energy counts as 0.5.
-  `targetEnergy` is the mean energy of the last 3 plays, 0.5 before any play.
-- Fairness: the 4th, 8th, 12th... play is the highest-scored song of the contributor
-  who has waited longest, counted from when their last song started, or from their
-  first waiting add if none of theirs has played.
-- Skip when votes ≥ max(2, ceil(0.5 · activeListeners)). Only active listeners'
-  votes count, so leaving takes your vote with you. With one listener a skip never
-  passes, because the minimum is 2.
-- Playback: the server sends `{ trackId, startedAtServerMs, positionOffsetMs }`.
-  Clients estimate server time from ping round trips (the shortest of the last 8),
-  compute `expectedPos = now − startedAt + offset`, and seek only past 250 ms.
+- `recentArtistPenalty = (lastIndexInLast5Plays + 1) / 5` over the last five
+  finished songs, oldest first.
+- `energyFit = 1 − |energy − 0.7|`, or 0.5 for a track with no energy.
+- Every 4th pick goes to the contributor whose last song finished longest ago
+  (never played counts as longest), their highest-scored song.
+- Skip at max(2, ceil(0.5 · listeners)), one vote per listener per song; leaving
+  drops your vote. With one listener a skip never passes.
+- Playback: the server sends `{ trackId, startedAtServerMs, positionOffsetMs }`;
+  the client's `syncAudioElement` seeks only past 250 ms of drift. The client
+  estimates the server clock from ping round trips (the shortest of the last 8).
+
+What the room adds around the engine:
+
+- Each add gets its own `Track.id` (the client's item id). The engine finds, votes on
+  and removes entries by `Track.id`, so two entries sharing an id would share votes
+  and leave the queue together. The same song twice is refused.
+- A skip vote names the song it is for, so a late vote cannot skip the next song.
+- When a listener leaves, the room checks the skip count again; the engine checks it
+  only on a new vote.
 
 ## Offline and retries
 
@@ -56,7 +66,7 @@ the retries and the inline Retry button.
 - Votes and skips show at once and roll back with a notice if the server refuses.
 - The socket reconnects at 1, 2, 4 ... 30 s with jitter, and on the browser's
   `online` event; "Retry now" skips the wait.
-- Catalog calls retry 4 times with backoff on the server. If they still fail, search
+- Catalog calls go through `withRetry` (3 tries, 400/800/1600 ms) on the server. If they still fail, search
   shows the error with Retry, and a failed add keeps its row with Retry and Dismiss.
 
 ## Limits
