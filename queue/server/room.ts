@@ -16,13 +16,15 @@ export class Room {
   private names = new Map<string, string>();
   private open = new Map<string, number>(); // member id -> sockets open
   private songOf = new Map<string, string>(); // queue entry id -> catalog id
+  private videoOf = new Map<string, string[]>(); // catalog id -> YouTube ids, best first
   private done = new Map<string, Ack | 'pending'>(); // msgId -> answer, for resends
   private endTimer: NodeJS.Timeout | undefined;
   private syncTimer: NodeJS.Timeout;
   private playing: string | null = null; // the track id the end timer is for
   emptySince: number | null = Date.now();
 
-  constructor(readonly code: string, private catalog: LookupCatalog) {
+  constructor(readonly code: string, private catalog: LookupCatalog,
+    private findVideo: ((artist: string, title: string) => Promise<string[]>) | null = null) {
     // scores age with time and clocks drift, so both are re-sent now and then
     this.syncTimer = setInterval(() => { this.sendPlayback(); this.sendState(); }, 5000).unref();
   }
@@ -104,6 +106,11 @@ export class Room {
     if (waiting.filter((q) => q.track.addedBy === who).length >= 10) return 'You have 10 songs waiting already';
     this.songOf.set(itemId, song.id);
     this.engine.addTrack({ ...song, id: itemId, addedBy: who, addedAt: Date.now() });
+    // found in the background, so a slow or failed lookup never holds up the add
+    if (this.findVideo && !this.videoOf.has(song.id)) {
+      this.videoOf.set(song.id, []);
+      this.findVideo(song.artist, song.title).then((v) => { if (v.length) { this.videoOf.set(song.id, v); this.sendState(); } });
+    }
     return null;
   }
 
@@ -135,7 +142,8 @@ export class Room {
         up: [...q.votes], down: [...q.downvotes],
       })),
       nowPlaying: s.nowPlaying && { id: s.nowPlaying.id, title: s.nowPlaying.title, artist: s.nowPlaying.artist,
-        durationMs: s.nowPlaying.durationMs, addedByName: name(s.nowPlaying.addedBy) },
+        durationMs: s.nowPlaying.durationMs, addedByName: name(s.nowPlaying.addedBy),
+        youtubeIds: this.videoOf.get(this.songOf.get(s.nowPlaying.id) ?? '') ?? [] },
       skip: { count: s.skipCount, needed: skipNeeded(s.activeListeners) },
       listeners: [...this.open].filter(([, n]) => n > 0).map(([id]) => ({ id, name: name(id) })),
     };
