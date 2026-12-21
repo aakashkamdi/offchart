@@ -31,7 +31,7 @@ export type QueueView = {
 export type RoomView = {
   code: string;
   queue: QueueView[]; // ranked, best first
-  nowPlaying: { id: string; title: string; artist: string; durationMs: number; addedByName: string } | null;
+  nowPlaying: { id: string; title: string; artist: string; durationMs: number; addedByName: string; youtubeIds: string[] } | null;
   skip: { count: number; needed: number };
   listeners: { id: string; name: string }[];
 };

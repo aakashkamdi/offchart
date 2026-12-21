@@ -6,6 +6,7 @@ import { WebSocketServer, type WebSocket } from 'ws';
 import { ID, ROOM_CODE, type ClientMsg } from '../shared/protocol';
 import { withRetry } from '../shared/aux-core';
 import { DeezerCatalog, linkId, MockCatalog, type LookupCatalog } from './catalog';
+import { youtubeId } from './youtube';
 import { Room } from './room';
 
 const PORT = Number(process.env.PORT ?? 8787);
@@ -16,7 +17,7 @@ const rooms = new Map<string, Room>();
 
 function room(code: string) {
   let r = rooms.get(code);
-  if (!r) rooms.set(code, (r = new Room(code, catalog)));
+  if (!r) rooms.set(code, (r = new Room(code, catalog, process.env.CATALOG === 'mock' ? null : youtubeId)));
   return r;
 }
 // a room nobody has been in for 10 minutes is dropped

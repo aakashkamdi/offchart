@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import type { FoundTrack } from '../../shared/protocol';
 import { findTracks } from './api';
+import { YouTubePlayer } from './YouTubePlayer';
 import { PlaybackBar } from './PlaybackBar';
 import { useRoom } from './useRoom';
 
@@ -47,6 +48,7 @@ export function Room({ code }: { code: string }) {
             <h1 className="mt-2 text-3xl font-black leading-tight sm:text-5xl">{room.nowPlaying.title}</h1>
             <p className="mb-4 text-lg">{room.nowPlaying.artist} <span className="text-sm">· added by {room.nowPlaying.addedByName}</span></p>
             <PlaybackBar sync={r.sync} durationMs={room.nowPlaying.durationMs} serverOffset={r.serverOffset} />
+            <YouTubePlayer videoIds={room.nowPlaying.youtubeIds} sync={r.sync} serverOffset={r.serverOffset} />
             <div className="mt-4 flex items-center gap-3">
               <button className={`${btn} ${r.skipping ? 'bg-black text-white' : 'bg-white'}`}
                 aria-pressed={r.skipping} disabled={r.skipping} onClick={r.skip}>
