@@ -1,85 +1,85 @@
 {
- "generated": "2026-12-21T14:39:53+00:00",
+ "generated": "2026-12-21T15:00:44+00:00",
  "countries": [
   {
    "code": "us",
    "name": "United States",
-   "updated": "Mon, 21 Dec 2026 14:39:54 +0000"
+   "updated": "Mon, 21 Dec 2026 15:00:44 +0000"
   },
   {
    "code": "gb",
    "name": "United Kingdom",
-   "updated": "Mon, 21 Dec 2026 14:39:54 +0000"
+   "updated": "Mon, 21 Dec 2026 15:00:44 +0000"
   },
   {
    "code": "ca",
    "name": "Canada",
-   "updated": "Mon, 21 Dec 2026 14:39:54 +0000"
+   "updated": "Mon, 21 Dec 2026 15:00:44 +0000"
   },
   {
    "code": "au",
    "name": "Australia",
-   "updated": "Mon, 21 Dec 2026 14:39:54 +0000"
+   "updated": "Mon, 21 Dec 2026 15:00:45 +0000"
   },
   {
    "code": "de",
    "name": "Germany",
-   "updated": "Mon, 21 Dec 2026 14:39:54 +0000"
+   "updated": "Mon, 21 Dec 2026 15:00:44 +0000"
   },
   {
    "code": "fr",
    "name": "France",
-   "updated": "Mon, 21 Dec 2026 14:39:54 +0000"
+   "updated": "Mon, 21 Dec 2026 15:00:44 +0000"
   },
   {
    "code": "es",
    "name": "Spain",
-   "updated": "Mon, 21 Dec 2026 14:39:54 +0000"
+   "updated": "Mon, 21 Dec 2026 15:00:45 +0000"
   },
   {
    "code": "it",
    "name": "Italy",
-   "updated": "Mon, 21 Dec 2026 14:39:55 +0000"
+   "updated": "Mon, 21 Dec 2026 15:00:45 +0000"
   },
   {
    "code": "br",
    "name": "Brazil",
-   "updated": "Mon, 21 Dec 2026 14:39:55 +0000"
+   "updated": "Mon, 21 Dec 2026 15:00:45 +0000"
   },
   {
    "code": "mx",
    "name": "Mexico",
-   "updated": "Mon, 21 Dec 2026 14:39:55 +0000"
+   "updated": "Mon, 21 Dec 2026 15:00:45 +0000"
   },
   {
    "code": "jp",
    "name": "Japan",
-   "updated": "Mon, 21 Dec 2026 14:39:55 +0000"
+   "updated": "Mon, 21 Dec 2026 15:00:45 +0000"
   },
   {
    "code": "kr",
    "name": "South Korea",
-   "updated": "Mon, 21 Dec 2026 14:39:55 +0000"
+   "updated": "Mon, 21 Dec 2026 15:00:45 +0000"
   },
   {
    "code": "id",
    "name": "Indonesia",
-   "updated": "Mon, 21 Dec 2026 14:39:55 +0000"
+   "updated": "Mon, 21 Dec 2026 15:00:45 +0000"
   },
   {
    "code": "ng",
    "name": "Nigeria",
-   "updated": "Mon, 21 Dec 2026 14:39:55 +0000"
+   "updated": "Mon, 21 Dec 2026 15:00:45 +0000"
   },
   {
    "code": "za",
    "name": "South Africa",
-   "updated": "Mon, 21 Dec 2026 14:39:55 +0000"
+   "updated": "Mon, 21 Dec 2026 15:00:45 +0000"
   },
   {
    "code": "in",
    "name": "India",
-   "updated": "Mon, 21 Dec 2026 14:39:55 +0000"
+   "updated": "Mon, 21 Dec 2026 15:00:45 +0000"
   }
  ],
  "missing": [],
@@ -1232,7 +1232,7 @@
      "latest": null,
      "fans": null,
      "deezer": "",
-     "place": "Canada"
+     "place": ""
     },
     {
      "name": "Olivia Dean",
@@ -1280,7 +1280,7 @@
      "latest": null,
      "fans": null,
      "deezer": "",
-     "place": "Puerto Rico"
+     "place": ""
     },
     {
      "name": "Ariana Grande",
@@ -1421,10 +1421,10 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/6d/78/f76d78c5-cc9c-f2d6-8603-ba690eaa5c7d/5064089826918_cover.jpg/200x200bb.jpg",
      "genre": "Hip-Hop/Rap",
      "released": "2026-09-25",
-     "album": "AUJLA SZN 1",
+     "album": "",
      "n_countries": 1,
-     "isrc": "GXLEL2633345",
-     "deezer": "https://www.deezer.com/track/4300751442",
+     "isrc": "",
+     "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20MXRCI%20Straight%20Up",
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/29/ab/17/29ab1762-e621-dcd1-45f9-cfea31d346e7/mzaf_6277928135385171838.plus.aac.p.m4a",
@@ -2323,10 +2323,10 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/6d/78/f76d78c5-cc9c-f2d6-8603-ba690eaa5c7d/5064089826918_cover.jpg/200x200bb.jpg",
      "genre": "Hip-Hop/Rap",
      "released": "2026-09-25",
-     "album": "AUJLA SZN 1",
+     "album": "",
      "n_countries": 1,
-     "isrc": "GXLEL2633345",
-     "deezer": "https://www.deezer.com/track/4300751442",
+     "isrc": "",
+     "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20MXRCI%20Straight%20Up",
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/29/ab/17/29ab1762-e621-dcd1-45f9-cfea31d346e7/mzaf_6277928135385171838.plus.aac.p.m4a",
@@ -2839,10 +2839,10 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/6d/78/f76d78c5-cc9c-f2d6-8603-ba690eaa5c7d/5064089826918_cover.jpg/200x200bb.jpg",
      "genre": "Hip-Hop/Rap",
      "released": "2026-09-25",
-     "album": "AUJLA SZN 1",
+     "album": "",
      "n_countries": 1,
-     "isrc": "GXLEL2633345",
-     "deezer": "https://www.deezer.com/track/4300751442",
+     "isrc": "",
+     "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20MXRCI%20Straight%20Up",
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/29/ab/17/29ab1762-e621-dcd1-45f9-cfea31d346e7/mzaf_6277928135385171838.plus.aac.p.m4a",
@@ -3741,10 +3741,10 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/6d/78/f76d78c5-cc9c-f2d6-8603-ba690eaa5c7d/5064089826918_cover.jpg/200x200bb.jpg",
      "genre": "Hip-Hop/Rap",
      "released": "2026-09-25",
-     "album": "AUJLA SZN 1",
+     "album": "",
      "n_countries": 1,
-     "isrc": "GXLEL2633345",
-     "deezer": "https://www.deezer.com/track/4300751442",
+     "isrc": "",
+     "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20MXRCI%20Straight%20Up",
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/29/ab/17/29ab1762-e621-dcd1-45f9-cfea31d346e7/mzaf_6277928135385171838.plus.aac.p.m4a",
@@ -4051,10 +4051,10 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/6d/78/f76d78c5-cc9c-f2d6-8603-ba690eaa5c7d/5064089826918_cover.jpg/200x200bb.jpg",
      "genre": "Hip-Hop/Rap",
      "released": "2026-09-25",
-     "album": "AUJLA SZN 1",
+     "album": "",
      "n_countries": 1,
-     "isrc": "GXLEL2633345",
-     "deezer": "https://www.deezer.com/track/4300751442",
+     "isrc": "",
+     "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20MXRCI%20Straight%20Up",
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/29/ab/17/29ab1762-e621-dcd1-45f9-cfea31d346e7/mzaf_6277928135385171838.plus.aac.p.m4a",
@@ -4953,10 +4953,10 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/6d/78/f76d78c5-cc9c-f2d6-8603-ba690eaa5c7d/5064089826918_cover.jpg/200x200bb.jpg",
      "genre": "Hip-Hop/Rap",
      "released": "2026-09-25",
-     "album": "AUJLA SZN 1",
+     "album": "",
      "n_countries": 1,
-     "isrc": "GXLEL2633345",
-     "deezer": "https://www.deezer.com/track/4300751442",
+     "isrc": "",
+     "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20MXRCI%20Straight%20Up",
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/29/ab/17/29ab1762-e621-dcd1-45f9-cfea31d346e7/mzaf_6277928135385171838.plus.aac.p.m4a",
@@ -5095,20 +5095,6 @@
    "only_label": "On the India chart, and on no other country's chart we read",
    "artists": [
     {
-     "id": "c68b5992-5a74-4fbc-b839-b01d653d2444",
-     "name": "Dhvani Bhanushali",
-     "type": "Person",
-     "dis": "",
-     "fans": 1773,
-     "albums": 125,
-     "deezer": "https://www.deezer.com/artist/12788789",
-     "latest": {
-      "title": "Parivarik ManuRanjan",
-      "date": "2026-11-12",
-      "type": "Album"
-     }
-    },
-    {
      "id": "27edb505-8564-493b-96b5-b8b205af61da",
      "name": "4lienetic",
      "type": "Person",
@@ -5119,6 +5105,34 @@
      "latest": {
       "title": "AC25",
       "date": "2026-06-05",
+      "type": "Single"
+     }
+    },
+    {
+     "id": "06de7d6b-72fc-43a6-88b4-dc4c495e5607",
+     "name": "Lucky Ali",
+     "type": "Person",
+     "dis": "",
+     "fans": 3854,
+     "albums": 46,
+     "deezer": "https://www.deezer.com/artist/71349",
+     "latest": {
+      "title": "Tu Jaane Hai Kahan",
+      "date": "2026-02-02",
+      "type": "Single"
+     }
+    },
+    {
+     "id": "7bbe50a3-110d-4a65-8823-b7d1d9f242ed",
+     "name": "AKASA",
+     "type": "Person",
+     "dis": "Punjabi Singer Akasa Singh",
+     "fans": 1922,
+     "albums": 56,
+     "deezer": "https://www.deezer.com/artist/126631",
+     "latest": {
+      "title": "MTV Splitsvilla X5",
+      "date": "2024-03-01",
       "type": "Single"
      }
     },
@@ -5147,20 +5161,6 @@
      "latest": {
       "title": "Fear From the Skies",
       "date": "2015-05-20",
-      "type": "Album"
-     }
-    },
-    {
-     "id": "d9bb0f7b-3f20-4951-8b20-3c6f5b3cab0d",
-     "name": "Kishori Amonkar",
-     "type": "Person",
-     "dis": "",
-     "fans": 470,
-     "albums": 53,
-     "deezer": "https://www.deezer.com/artist/103821",
-     "latest": {
-      "title": "Vocal Recital - Vol. 2",
-      "date": "2012",
       "type": "Album"
      }
     }
@@ -5263,10 +5263,10 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/6d/78/f76d78c5-cc9c-f2d6-8603-ba690eaa5c7d/5064089826918_cover.jpg/200x200bb.jpg",
      "genre": "Hip-Hop/Rap",
      "released": "2026-09-25",
-     "album": "AUJLA SZN 1",
+     "album": "",
      "n_countries": 1,
-     "isrc": "GXLEL2633345",
-     "deezer": "https://www.deezer.com/track/4300751442",
+     "isrc": "",
+     "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20MXRCI%20Straight%20Up",
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/29/ab/17/29ab1762-e621-dcd1-45f9-cfea31d346e7/mzaf_6277928135385171838.plus.aac.p.m4a",
@@ -6165,10 +6165,10 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/6d/78/f76d78c5-cc9c-f2d6-8603-ba690eaa5c7d/5064089826918_cover.jpg/200x200bb.jpg",
      "genre": "Hip-Hop/Rap",
      "released": "2026-09-25",
-     "album": "AUJLA SZN 1",
+     "album": "",
      "n_countries": 1,
-     "isrc": "GXLEL2633345",
-     "deezer": "https://www.deezer.com/track/4300751442",
+     "isrc": "",
+     "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20MXRCI%20Straight%20Up",
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/29/ab/17/29ab1762-e621-dcd1-45f9-cfea31d346e7/mzaf_6277928135385171838.plus.aac.p.m4a",
@@ -6363,6 +6363,20 @@
      }
     },
     {
+     "id": "6011a648-f3a2-4bb3-82da-1668f73c854e",
+     "name": "Bhuvan Bam",
+     "type": "Person",
+     "dis": "",
+     "fans": 197,
+     "albums": 20,
+     "deezer": "https://www.deezer.com/artist/10962392",
+     "latest": {
+      "title": "Taaza Khabar",
+      "date": "2023-01-03",
+      "type": "Album"
+     }
+    },
+    {
      "id": "2cd0cdf4-8a57-468a-a882-7ce0322ad9be",
      "name": "ATREOUS",
      "type": "Person",
@@ -6388,6 +6402,20 @@
       "title": "Aatmvishvas",
       "date": "2021-02-17",
       "type": "Single"
+     }
+    },
+    {
+     "id": "5d206b42-409b-47e5-a4eb-2527b5d0e28e",
+     "name": "Wasifuddin Dagar",
+     "type": "Person",
+     "dis": "",
+     "fans": 44,
+     "albums": 4,
+     "deezer": "https://www.deezer.com/artist/110016",
+     "latest": {
+      "title": "The Art of Dagarvani Dhrupad: 9 Ragas of Night and Day",
+      "date": "2016-05-10",
+      "type": "Album"
      }
     },
     {
