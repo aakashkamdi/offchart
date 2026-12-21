@@ -9,7 +9,7 @@ const fmt = (ms: number) => {
 /**
  * A playhead that runs on its own and is pulled back to the server's clock by
  * aux-core's syncAudioElement, which seeks only past 250 ms of drift.
- * shortcut: the mock catalog has no audio, so the playhead is a plain object with
+ * shortcut: the catalogs give no full-length audio, so the playhead is a plain object with
  * the one field syncAudioElement reads and writes (currentTime, in seconds); with
  * real audio, pass the <audio> element instead.
  */
