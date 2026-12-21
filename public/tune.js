@@ -32,6 +32,7 @@
 
   var queue = [], at = 0, track = null, player = null, ready = false, apiReady = false;
   var listened = 0, gate = 6, timer = 0, step = 'start', picked = null, worker = '';
+  var pendingLoad = null;
   var votes = {}, last = 0;
 
   function withApi(fn) {
@@ -94,20 +95,35 @@
           width: '100%', height: '100%',
           playerVars: { controls: 0, disablekb: 1, rel: 0, playsinline: 1, origin: location.origin },
           events: {
-            onReady: function (e) { ready = true; e.target.setVolume(100); },
+            onReady: function (e) {
+              ready = true;
+              try { e.target.setVolume(100); } catch (err) {}
+              if (pendingLoad) { var f = pendingLoad; pendingLoad = null; try { f(e.target); } catch (err) {} }
+            },
             onError: function () { say('That video will not play here. Skip it.'); }
           }
         });
       } else if (ready) {
         player.loadVideoById({ videoId: track.youtube, startSeconds: Math.max(0, c.start - 5) });
         player.pauseVideo();
+      } else {
+        pendingLoad = function (p) {
+          p.loadVideoById({ videoId: track.youtube, startSeconds: Math.max(0, c.start - 5) });
+          p.pauseVideo();
+        };
       }
     });
   }
   function play() {
     withApi(function () {
-      if (!ready) return;
       var c = cut();
+      if (!ready) {
+        pendingLoad = function (p) {
+          p.loadVideoById({ videoId: track.youtube, startSeconds: Math.max(0, c.start - 5) });
+          p.playVideo();
+        };
+        return;
+      }
       player.loadVideoById({ videoId: track.youtube, startSeconds: Math.max(0, c.start - 5) });
       player.playVideo();
       clearInterval(timer);

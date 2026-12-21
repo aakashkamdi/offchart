@@ -1,85 +1,85 @@
 {
- "generated": "2026-12-21T14:39:53+00:00",
+ "generated": "2026-12-21T15:23:36+00:00",
  "countries": [
   {
    "code": "us",
    "name": "United States",
-   "updated": "Mon, 21 Dec 2026 14:39:54 +0000"
+   "updated": "Mon, 21 Dec 2026 15:23:37 +0000"
   },
   {
    "code": "gb",
    "name": "United Kingdom",
-   "updated": "Mon, 21 Dec 2026 14:39:54 +0000"
+   "updated": "Mon, 21 Dec 2026 15:23:37 +0000"
   },
   {
    "code": "ca",
    "name": "Canada",
-   "updated": "Mon, 21 Dec 2026 14:39:54 +0000"
+   "updated": "Mon, 21 Dec 2026 15:23:37 +0000"
   },
   {
    "code": "au",
    "name": "Australia",
-   "updated": "Mon, 21 Dec 2026 14:39:54 +0000"
+   "updated": "Mon, 21 Dec 2026 15:23:37 +0000"
   },
   {
    "code": "de",
    "name": "Germany",
-   "updated": "Mon, 21 Dec 2026 14:39:54 +0000"
+   "updated": "Mon, 21 Dec 2026 15:23:37 +0000"
   },
   {
    "code": "fr",
    "name": "France",
-   "updated": "Mon, 21 Dec 2026 14:39:54 +0000"
+   "updated": "Mon, 21 Dec 2026 15:23:37 +0000"
   },
   {
    "code": "es",
    "name": "Spain",
-   "updated": "Mon, 21 Dec 2026 14:39:54 +0000"
+   "updated": "Mon, 21 Dec 2026 15:23:37 +0000"
   },
   {
    "code": "it",
    "name": "Italy",
-   "updated": "Mon, 21 Dec 2026 14:39:55 +0000"
+   "updated": "Mon, 21 Dec 2026 15:23:38 +0000"
   },
   {
    "code": "br",
    "name": "Brazil",
-   "updated": "Mon, 21 Dec 2026 14:39:55 +0000"
+   "updated": "Mon, 21 Dec 2026 15:23:38 +0000"
   },
   {
    "code": "mx",
    "name": "Mexico",
-   "updated": "Mon, 21 Dec 2026 14:39:55 +0000"
+   "updated": "Mon, 21 Dec 2026 15:23:38 +0000"
   },
   {
    "code": "jp",
    "name": "Japan",
-   "updated": "Mon, 21 Dec 2026 14:39:55 +0000"
+   "updated": "Mon, 21 Dec 2026 15:23:38 +0000"
   },
   {
    "code": "kr",
    "name": "South Korea",
-   "updated": "Mon, 21 Dec 2026 14:39:55 +0000"
+   "updated": "Mon, 21 Dec 2026 15:23:38 +0000"
   },
   {
    "code": "id",
    "name": "Indonesia",
-   "updated": "Mon, 21 Dec 2026 14:39:55 +0000"
+   "updated": "Mon, 21 Dec 2026 15:23:38 +0000"
   },
   {
    "code": "ng",
    "name": "Nigeria",
-   "updated": "Mon, 21 Dec 2026 14:39:55 +0000"
+   "updated": "Mon, 21 Dec 2026 15:23:38 +0000"
   },
   {
    "code": "za",
    "name": "South Africa",
-   "updated": "Mon, 21 Dec 2026 14:39:55 +0000"
+   "updated": "Mon, 21 Dec 2026 15:23:38 +0000"
   },
   {
    "code": "in",
    "name": "India",
-   "updated": "Mon, 21 Dec 2026 14:39:55 +0000"
+   "updated": "Mon, 21 Dec 2026 15:23:38 +0000"
   }
  ],
  "missing": [],
@@ -108,8 +108,8 @@
      "gender": "female",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/df/93/49/df93491d-65a6-bb2d-eb03-9ad3b3d62438/mzaf_10792594730801509593.plus.aac.p.m4a",
      "youtube": "aAkMkVFwAoo",
-     "entry": 28,
-     "exit": 83,
+     "entry": 82,
+     "exit": 146,
      "cut_unsure": false
     },
     {
@@ -444,8 +444,8 @@
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/80/38/8f/80388fe0-4216-8c97-7418-6f7bc3f99dff/mzaf_169641992222543390.plus.aac.p.m4a",
      "youtube": "LUjn3RpkcKY",
-     "entry": 27,
-     "exit": 81,
+     "entry": 4,
+     "exit": 40,
      "cut_unsure": false
     },
     {
@@ -612,7 +612,7 @@
      "gender": "",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/88/4e/30/884e30b6-0aca-aa0a-104e-00ad6871542f/mzaf_4599357113525773661.plus.aac.p.m4a",
      "youtube": "E8gmARGvPlI",
-     "entry": 55,
+     "entry": 18,
      "exit": 108,
      "cut_unsure": false
     },
@@ -675,9 +675,9 @@
      "gender": "",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/88/46/96/88469686-df97-ed5f-f77d-e0b9d145b4a5/mzaf_13808921652563433889.plus.aac.p.m4a",
      "youtube": "tIyE3IrC7r0",
-     "entry": null,
-     "exit": null,
-     "cut_unsure": true
+     "entry": 59,
+     "exit": 115,
+     "cut_unsure": false
     },
     {
      "rank": 28,
@@ -696,9 +696,9 @@
      "gender": "female",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f2/5b/f7/f25bf72b-3eaa-4f4e-76bd-00d5fd9ea2b9/mzaf_15368875546218592546.plus.aac.p.m4a",
      "youtube": "nJ7RYGHIxcI",
-     "entry": null,
-     "exit": null,
-     "cut_unsure": true
+     "entry": 52,
+     "exit": 107,
+     "cut_unsure": false
     },
     {
      "rank": 17,
@@ -1074,9 +1074,9 @@
      "gender": "",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c6/71/40/c6714094-4515-ae90-e98a-025784bd1dd9/mzaf_9434244892187138848.plus.aac.p.m4a",
      "youtube": "RH-xd5bPKTA",
-     "entry": null,
-     "exit": null,
-     "cut_unsure": true
+     "entry": 155,
+     "exit": 209,
+     "cut_unsure": false
     },
     {
      "rank": 47,
@@ -1262,14 +1262,17 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/6d/78/f76d78c5-cc9c-f2d6-8603-ba690eaa5c7d/5064089826918_cover.jpg/200x200bb.jpg",
      "genre": "Hip-Hop/Rap",
      "released": "2026-09-25",
-     "album": "AUJLA SZN 1",
+     "album": "",
      "n_countries": 1,
-     "isrc": "GXLEL2633343",
-     "deezer": "https://www.deezer.com/track/4300751422",
+     "isrc": "",
+     "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20MXRCI%20Ashke",
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ab/d7/c0/abd7c047-6d91-8278-7e2d-29c8c861ba6b/mzaf_4654636851560936713.plus.aac.p.m4a",
-     "youtube": "Pd1yGW_g2T8"
+     "youtube": "Pd1yGW_g2T8",
+     "entry": 106,
+     "exit": 164,
+     "cut_unsure": true
     },
     {
      "rank": 2,
@@ -1398,7 +1401,7 @@
      "latest": null,
      "fans": null,
      "deezer": "",
-     "place": "United States"
+     "place": ""
     },
     {
      "name": "SIENNA SPIRO",
@@ -1422,7 +1425,7 @@
      "latest": null,
      "fans": null,
      "deezer": "",
-     "place": "United States"
+     "place": ""
     },
     {
      "name": "Anuel AA",
@@ -1438,7 +1441,7 @@
      "latest": null,
      "fans": null,
      "deezer": "",
-     "place": "United States"
+     "place": ""
     },
     {
      "name": "Ashe",
@@ -1462,7 +1465,7 @@
      "latest": null,
      "fans": null,
      "deezer": "",
-     "place": "London"
+     "place": ""
     },
     {
      "name": "Bobby Helms",
@@ -1476,32 +1479,11 @@
    "artists_label": "Artists on this chart, with the place MusicBrainz records for them",
    "lines": [
     {
-     "line": "I don't want a lot for Christmas",
-     "track": "All I Want for Christmas Is You",
-     "artist": "Mariah Carey",
-     "apple_url": "https://music.apple.com/us/album/all-i-want-for-christmas-is-you/585972750?i=585972803",
-     "link": "https://lrclib.net/search?q=Mariah+Carey+All+I+Want+for+Christmas+Is+You"
-    },
-    {
-     "line": "Last Christmas, I gave you my heart",
-     "track": "Last Christmas (Single Version)",
-     "artist": "Wham!",
-     "apple_url": "https://music.apple.com/us/album/last-christmas-single-version/202117886?i=202117984",
-     "link": "https://lrclib.net/search?q=Wham%21+Last+Christmas+%28Single+Version%29"
-    },
-    {
      "line": "We see the sun rise into another day",
      "track": "Flower In A Hurricane",
      "artist": "Justice, SZA, King Gizzard & The Lizard Wizard & Tame Impala",
      "apple_url": "https://music.apple.com/gb/album/flower-in-a-hurricane/6812476961?i=6812477273",
      "link": "https://lrclib.net/search?q=Justice%2C+SZA%2C+King+Gizzard+%26+The+Lizard+Wizard+%26+Tame+Impala+Flower+In+A+Hurricane"
-    },
-    {
-     "line": "Santa, tell me if you're really there",
-     "track": "Santa Tell Me",
-     "artist": "Ariana Grande",
-     "apple_url": "https://music.apple.com/us/album/santa-tell-me/1444319981?i=1444319982",
-     "link": "https://lrclib.net/search?q=Ariana+Grande+Santa+Tell+Me"
     },
     {
      "line": "It's beginning to look a lot like Christmas",
@@ -1516,6 +1498,20 @@
      "artist": "Kelly Clarkson",
      "apple_url": "https://music.apple.com/us/album/underneath-the-tree/1537216364?i=1537216368",
      "link": "https://lrclib.net/search?q=Kelly+Clarkson+Underneath+the+Tree"
+    },
+    {
+     "line": "Jingle bell, jingle bell, jingle bell rock",
+     "track": "Jingle Bell Rock",
+     "artist": "Bobby Helms",
+     "apple_url": "https://music.apple.com/us/album/jingle-bell-rock/1358462130?i=1358462132",
+     "link": "https://lrclib.net/search?q=Bobby+Helms+Jingle+Bell+Rock"
+    },
+    {
+     "line": "Don't cry, snowman, not in front of me",
+     "track": "Snowman",
+     "artist": "Sia",
+     "apple_url": "https://music.apple.com/us/album/snowman/1440098012?i=1440098017",
+     "link": "https://lrclib.net/search?q=Sia+Snowman"
     }
    ]
   },
@@ -1535,10 +1531,10 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/6d/78/f76d78c5-cc9c-f2d6-8603-ba690eaa5c7d/5064089826918_cover.jpg/200x200bb.jpg",
      "genre": "Hip-Hop/Rap",
      "released": "2026-09-25",
-     "album": "AUJLA SZN 1",
+     "album": "",
      "n_countries": 1,
-     "isrc": "GXLEL2633343",
-     "deezer": "https://www.deezer.com/track/4300751422",
+     "isrc": "",
+     "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20MXRCI%20Ashke",
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ab/d7/c0/abd7c047-6d91-8278-7e2d-29c8c861ba6b/mzaf_4654636851560936713.plus.aac.p.m4a",
@@ -1577,10 +1573,10 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/6d/78/f76d78c5-cc9c-f2d6-8603-ba690eaa5c7d/5064089826918_cover.jpg/200x200bb.jpg",
      "genre": "Hip-Hop/Rap",
      "released": "2026-09-25",
-     "album": "AUJLA SZN 1",
+     "album": "",
      "n_countries": 1,
-     "isrc": "GXLEL2633345",
-     "deezer": "https://www.deezer.com/track/4300751442",
+     "isrc": "",
+     "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20MXRCI%20Straight%20Up",
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/29/ab/17/29ab1762-e621-dcd1-45f9-cfea31d346e7/mzaf_6277928135385171838.plus.aac.p.m4a",
@@ -1606,9 +1602,9 @@
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/22/c7/61/22c761d0-9334-3d67-b1a2-fa2f5d03ac5a/mzaf_1459023243236221324.plus.aac.p.m4a",
      "youtube": "2kvtJL8Keog",
-     "entry": null,
-     "exit": null,
-     "cut_unsure": true
+     "entry": 25,
+     "exit": 78,
+     "cut_unsure": false
     },
     {
      "rank": 5,
@@ -1669,8 +1665,8 @@
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/83/fd/0a/83fd0a07-7fc9-e07e-520f-ce8ca4327acc/mzaf_14841514026491120213.plus.aac.p.m4a",
      "youtube": "GYRiW1LI6DI",
-     "entry": 34,
-     "exit": 89,
+     "entry": 19,
+     "exit": 49,
      "cut_unsure": false
     },
     {
@@ -1774,9 +1770,9 @@
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1b/fd/5b/1bfd5b4d-899b-0044-e173-38170c90f83c/mzaf_18266218034844482283.plus.aac.p.m4a",
      "youtube": "9asQCHyZo_M",
-     "entry": null,
-     "exit": null,
-     "cut_unsure": true
+     "entry": 54,
+     "exit": 109,
+     "cut_unsure": false
     },
     {
      "rank": 13,
@@ -1837,8 +1833,8 @@
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/88/c6/5b/88c65b26-c766-69d3-2603-4857e66903d4/mzaf_7154011662261729475.plus.aac.p.m4a",
      "youtube": "-YlmnPh-6rE",
-     "entry": 25,
-     "exit": 79,
+     "entry": 86,
+     "exit": 161,
      "cut_unsure": false
     },
     {
@@ -1942,8 +1938,8 @@
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/38/d5/7a/38d57a99-39fc-e901-7c45-fa6260ec83c1/mzaf_8083696285926392389.plus.aac.p.m4a",
      "youtube": "mH_LFkWxpI0",
-     "entry": 47,
-     "exit": 102,
+     "entry": 15,
+     "exit": 63,
      "cut_unsure": false
     },
     {
@@ -2005,8 +2001,8 @@
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d0/7d/37/d07d3767-640b-8ef5-bb09-3158add717d2/mzaf_5291182584280425882.plus.aac.p.m4a",
      "youtube": "K9R7KcaettM",
-     "entry": 30,
-     "exit": 86,
+     "entry": 28,
+     "exit": 88,
      "cut_unsure": false
     },
     {
@@ -2026,8 +2022,8 @@
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cf/8b/2c/cf8b2c02-308f-fc18-2923-f2ad53767189/mzaf_9192924391156277201.plus.aac.p.m4a",
      "youtube": "cWMxCE2HTag",
-     "entry": 28,
-     "exit": 83,
+     "entry": 6,
+     "exit": 68,
      "cut_unsure": false
     },
     {
@@ -2089,9 +2085,9 @@
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e7/d5/65/e7d56521-7bc5-ebfd-2077-b1dce8f86e77/mzaf_9775375529226454017.plus.aac.p.m4a",
      "youtube": "3j7bhOvW6jw",
-     "entry": null,
-     "exit": null,
-     "cut_unsure": true
+     "entry": 19,
+     "exit": 74,
+     "cut_unsure": false
     },
     {
      "rank": 28,
@@ -2110,9 +2106,9 @@
      "gender": "female + male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/73/32/0e/73320ed3-e5e9-a3b8-97dd-50a5c51d6bb5/mzaf_618715842837216635.plus.aac.p.m4a",
      "youtube": "WK_PlcL8Tzo",
-     "entry": null,
-     "exit": null,
-     "cut_unsure": true
+     "entry": 54,
+     "exit": 108,
+     "cut_unsure": false
     },
     {
      "rank": 29,
@@ -2257,8 +2253,8 @@
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5f/5e/84/5f5e8495-bd71-97f1-bc2d-8e9bf4591868/mzaf_11556782856079892040.plus.aac.p.m4a",
      "youtube": "XTp5jaRU3Ws",
-     "entry": 30,
-     "exit": 85,
+     "entry": 54,
+     "exit": 97,
      "cut_unsure": false
     },
     {
@@ -2320,9 +2316,9 @@
      "gender": "",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/07/3e/9b/073e9b86-f18f-f88a-8cf4-aa1173bbea4c/mzaf_1018658659811187633.plus.aac.p.m4a",
      "youtube": "cmMiyZaSELo",
-     "entry": 189,
-     "exit": 245,
-     "cut_unsure": true
+     "entry": 84,
+     "exit": 137,
+     "cut_unsure": false
     },
     {
      "rank": 39,
@@ -2362,9 +2358,9 @@
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3a/fd/6c/3afd6c59-09a1-8587-795c-537fdb807e5f/mzaf_14422382797970666821.plus.aac.p.m4a",
      "youtube": "kPtn26x8TZM",
-     "entry": 85,
-     "exit": 122,
-     "cut_unsure": true
+     "entry": 60,
+     "exit": 113,
+     "cut_unsure": false
     },
     {
      "rank": 41,
@@ -2587,14 +2583,17 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/6d/78/f76d78c5-cc9c-f2d6-8603-ba690eaa5c7d/5064089826918_cover.jpg/200x200bb.jpg",
      "genre": "Hip-Hop/Rap",
      "released": "2026-09-25",
-     "album": "AUJLA SZN 1",
+     "album": "",
      "n_countries": 1,
-     "isrc": "GXLEL2633343",
-     "deezer": "https://www.deezer.com/track/4300751422",
+     "isrc": "",
+     "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20MXRCI%20Ashke",
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ab/d7/c0/abd7c047-6d91-8278-7e2d-29c8c861ba6b/mzaf_4654636851560936713.plus.aac.p.m4a",
-     "youtube": "Pd1yGW_g2T8"
+     "youtube": "Pd1yGW_g2T8",
+     "entry": 106,
+     "exit": 164,
+     "cut_unsure": true
     },
     {
      "rank": 2,
@@ -2612,7 +2611,10 @@
      "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20Luxury",
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/30/49/e4/3049e409-8724-20ce-9f8e-36d704cdfc11/mzaf_1160221507768938598.plus.aac.p.m4a",
-     "youtube": "214_iL5BQrI"
+     "youtube": "214_iL5BQrI",
+     "entry": 47,
+     "exit": 102,
+     "cut_unsure": true
     },
     {
      "rank": 3,
@@ -2623,14 +2625,17 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/6d/78/f76d78c5-cc9c-f2d6-8603-ba690eaa5c7d/5064089826918_cover.jpg/200x200bb.jpg",
      "genre": "Hip-Hop/Rap",
      "released": "2026-09-25",
-     "album": "AUJLA SZN 1",
+     "album": "",
      "n_countries": 1,
-     "isrc": "GXLEL2633345",
-     "deezer": "https://www.deezer.com/track/4300751442",
+     "isrc": "",
+     "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20MXRCI%20Straight%20Up",
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/29/ab/17/29ab1762-e621-dcd1-45f9-cfea31d346e7/mzaf_6277928135385171838.plus.aac.p.m4a",
-     "youtube": "78iVnV4HU9Y"
+     "youtube": "78iVnV4HU9Y",
+     "entry": null,
+     "exit": null,
+     "cut_unsure": true
     },
     {
      "rank": 4,
@@ -2648,7 +2653,10 @@
      "spotify": "https://open.spotify.com/search/Shashwat%20Sachdev%2C%20Arijit%20Singh%2C%20Irshad%20Kamil%20%26%20Armaan%20Khan%20Gehra%20Hua",
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/22/c7/61/22c761d0-9334-3d67-b1a2-fa2f5d03ac5a/mzaf_1459023243236221324.plus.aac.p.m4a",
-     "youtube": "2kvtJL8Keog"
+     "youtube": "2kvtJL8Keog",
+     "entry": 25,
+     "exit": 78,
+     "cut_unsure": false
     },
     {
      "rank": 5,
@@ -2666,7 +2674,10 @@
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20On%20Top",
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/de/8a/d6/de8ad640-b63a-4c66-7fe2-bd554b603890/mzaf_8128986367196844935.plus.aac.p.m4a",
-     "youtube": "aFWDOFg7X2A"
+     "youtube": "aFWDOFg7X2A",
+     "entry": 13,
+     "exit": 68,
+     "cut_unsure": false
     },
     {
      "rank": 6,
@@ -2684,7 +2695,10 @@
      "spotify": "https://open.spotify.com/search/Sachin-Jigar%2C%20Arijit%20Singh%2C%20Ed%20Sheeran%2C%20Madhubanti%20Bagchi%20%26%20Kumaar%20Tu%20Mil%20Jaaye%20%28From%20%22KING%22%29",
      "gender": "female + male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bf/12/a1/bf12a140-0047-6e21-c6aa-ac41717e98cb/mzaf_2837695838683751140.plus.aac.p.m4a",
-     "youtube": "BPZkZpGMpXA"
+     "youtube": "BPZkZpGMpXA",
+     "entry": null,
+     "exit": null,
+     "cut_unsure": true
     },
     {
      "rank": 7,
@@ -2702,7 +2716,10 @@
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20Antidote",
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/83/fd/0a/83fd0a07-7fc9-e07e-520f-ce8ca4327acc/mzaf_14841514026491120213.plus.aac.p.m4a",
-     "youtube": "GYRiW1LI6DI"
+     "youtube": "GYRiW1LI6DI",
+     "entry": 19,
+     "exit": 49,
+     "cut_unsure": false
     },
     {
      "rank": 8,
@@ -2720,7 +2737,10 @@
      "spotify": "https://open.spotify.com/search/Paal%20Dabba%20Aeroplane%20%28From%20%22Think%20Indie%22%29",
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a5/75/b4/a575b413-0bbc-609a-ec4a-cfa725329eac/mzaf_11030545500268933846.plus.aac.p.m4a",
-     "youtube": "LT9kzvUfvsk"
+     "youtube": "LT9kzvUfvsk",
+     "entry": 17,
+     "exit": 69,
+     "cut_unsure": false
     },
     {
      "rank": 9,
@@ -2738,7 +2758,10 @@
      "spotify": "https://open.spotify.com/search/Sai%20Abhyankkar%2C%20Tippu%20%26%20Arun%20Srinivasan%20Veezha%20Veera%20%28From%20%22OM%20Chapter%201%3A%20Udhiram%20%20-%20The%20Blood%20Wood%22%29%20%5BTamil%5D",
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6e/3f/60/6e3f6069-7c7b-07c0-9c9c-30200180552c/mzaf_10723764435175811110.plus.aac.p.m4a",
-     "youtube": "-ZnYdmreOrk"
+     "youtube": "-ZnYdmreOrk",
+     "entry": 80,
+     "exit": 133,
+     "cut_unsure": false
     },
     {
      "rank": 10,
@@ -2756,7 +2779,10 @@
      "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20Brownie",
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a2/09/28/a209283e-418b-9856-637e-3272e6b4ea65/mzaf_11325299167237205117.plus.aac.p.m4a",
-     "youtube": "RA6R22nedK0"
+     "youtube": "RA6R22nedK0",
+     "entry": 23,
+     "exit": 78,
+     "cut_unsure": false
     },
     {
      "rank": 11,
@@ -2774,7 +2800,10 @@
      "spotify": "https://open.spotify.com/search/Rito%20Riba%20%26%20Siddhant%20Kaushal%20Dilruba%20Dilnasheen",
      "gender": "",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/31/32/9e/31329e93-cc60-df8c-152a-28cbe31c5e57/mzaf_11876332998341388059.plus.aac.p.m4a",
-     "youtube": "Ddm7VUgw5Vw"
+     "youtube": "Ddm7VUgw5Vw",
+     "entry": 66,
+     "exit": 119,
+     "cut_unsure": false
     },
     {
      "rank": 12,
@@ -2792,7 +2821,10 @@
      "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20Louie%20V%20%28feat.%20Gurlez%20Akhtar%29",
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1b/fd/5b/1bfd5b4d-899b-0044-e173-38170c90f83c/mzaf_18266218034844482283.plus.aac.p.m4a",
-     "youtube": "9asQCHyZo_M"
+     "youtube": "9asQCHyZo_M",
+     "entry": 54,
+     "exit": 109,
+     "cut_unsure": false
     },
     {
      "rank": 13,
@@ -2810,7 +2842,10 @@
      "spotify": "https://open.spotify.com/search/Sai%20Abhyankkar%2C%20Nargis%20Teji%2C%20Asma%20Teji%20%26%20Vivek%20Radhimaa%20%28feat.%20Sai%20Smriti%29%20%5BFrom%20%22Think%20Indie%22%5D",
      "gender": "",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2e/a9/63/2ea9632f-7efc-4f92-e114-9f35acf6aacd/mzaf_14556452155563338848.plus.aac.p.m4a",
-     "youtube": "jR3rWCBeO6M"
+     "youtube": "jR3rWCBeO6M",
+     "entry": 4,
+     "exit": 60,
+     "cut_unsure": false
     },
     {
      "rank": 14,
@@ -2828,7 +2863,10 @@
      "spotify": "https://open.spotify.com/search/Sai%20Abhyankkar%20%26%20Thamizh%20Aadhavan%20FA%20FA%20FA%20%28From%20%22O.M%3A%20Operation%20Mole%22%29",
      "gender": "",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6f/e8/25/6fe8253b-eb6a-f4a9-8c04-6d9f2bae948a/mzaf_1737049833039329423.plus.aac.p.m4a",
-     "youtube": "AZ3U1PkKpYo"
+     "youtube": "AZ3U1PkKpYo",
+     "entry": 39,
+     "exit": 91,
+     "cut_unsure": false
     },
     {
      "rank": 15,
@@ -2846,7 +2884,10 @@
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20Ikky%20For%20A%20Reason",
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/88/c6/5b/88c65b26-c766-69d3-2603-4857e66903d4/mzaf_7154011662261729475.plus.aac.p.m4a",
-     "youtube": "-YlmnPh-6rE"
+     "youtube": "-YlmnPh-6rE",
+     "entry": 86,
+     "exit": 161,
+     "cut_unsure": false
     },
     {
      "rank": 16,
@@ -2864,7 +2905,10 @@
      "spotify": "https://open.spotify.com/search/Anuv%20Jain%20Arz%20Kiya%20Hai%20%20Coke%20Studio%20Bharat",
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e7/37/24/e73724af-35c2-505c-5caa-9bb1b3b7c37c/mzaf_15804261838668939498.plus.aac.p.m4a",
-     "youtube": "bP8ATWCvqzw"
+     "youtube": "bP8ATWCvqzw",
+     "entry": 48,
+     "exit": 101,
+     "cut_unsure": false
     },
     {
      "rank": 17,
@@ -2882,7 +2926,10 @@
      "spotify": "https://open.spotify.com/search/Bintu%20Pabra%20%26%20Manisha%20Sharma%20Kya%20Baat%20Hai%20%28feat.%20Pranjal%20Dahiya%29",
      "gender": "",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f2/e7/09/f2e7091c-7852-ec9f-959f-7dbc899b2c35/mzaf_10468624709606355861.plus.aac.p.m4a",
-     "youtube": "uPEW0H0J-YQ"
+     "youtube": "uPEW0H0J-YQ",
+     "entry": 10,
+     "exit": 64,
+     "cut_unsure": false
     },
     {
      "rank": 18,
@@ -2900,7 +2947,10 @@
      "spotify": "https://open.spotify.com/search/Niyam%20Tum%20Se%20Tum%20Tak",
      "gender": "",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0c/6b/d4/0c6bd4c5-2d76-d8c8-0b53-0ba44e33789d/mzaf_8699417771237482318.plus.aac.p.m4a",
-     "youtube": "im9GvHgQEsE"
+     "youtube": "im9GvHgQEsE",
+     "entry": 60,
+     "exit": 115,
+     "cut_unsure": false
     },
     {
      "rank": 19,
@@ -2918,7 +2968,10 @@
      "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20Baba%20Marley",
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cf/84/24/cf8424b4-c971-571d-5a4b-6a20238f40b6/mzaf_17724053930642629505.plus.aac.p.m4a",
-     "youtube": "IOoPL_zmLqk"
+     "youtube": "IOoPL_zmLqk",
+     "entry": 26,
+     "exit": 71,
+     "cut_unsure": true
     },
     {
      "rank": 20,
@@ -2936,7 +2989,10 @@
      "spotify": "https://open.spotify.com/search/Diljit%20Dosanjh%20Lover",
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/38/d5/7a/38d57a99-39fc-e901-7c45-fa6260ec83c1/mzaf_8083696285926392389.plus.aac.p.m4a",
-     "youtube": "mH_LFkWxpI0"
+     "youtube": "mH_LFkWxpI0",
+     "entry": 15,
+     "exit": 63,
+     "cut_unsure": false
     }
    ],
    "only_total": 50,
@@ -3103,10 +3159,10 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/6d/78/f76d78c5-cc9c-f2d6-8603-ba690eaa5c7d/5064089826918_cover.jpg/200x200bb.jpg",
      "genre": "Hip-Hop/Rap",
      "released": "2026-09-25",
-     "album": "AUJLA SZN 1",
+     "album": "",
      "n_countries": 1,
-     "isrc": "GXLEL2633343",
-     "deezer": "https://www.deezer.com/track/4300751422",
+     "isrc": "",
+     "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20MXRCI%20Ashke",
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ab/d7/c0/abd7c047-6d91-8278-7e2d-29c8c861ba6b/mzaf_4654636851560936713.plus.aac.p.m4a",
@@ -3145,10 +3201,10 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/6d/78/f76d78c5-cc9c-f2d6-8603-ba690eaa5c7d/5064089826918_cover.jpg/200x200bb.jpg",
      "genre": "Hip-Hop/Rap",
      "released": "2026-09-25",
-     "album": "AUJLA SZN 1",
+     "album": "",
      "n_countries": 1,
-     "isrc": "GXLEL2633345",
-     "deezer": "https://www.deezer.com/track/4300751442",
+     "isrc": "",
+     "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20MXRCI%20Straight%20Up",
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/29/ab/17/29ab1762-e621-dcd1-45f9-cfea31d346e7/mzaf_6277928135385171838.plus.aac.p.m4a",
@@ -3174,9 +3230,9 @@
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/22/c7/61/22c761d0-9334-3d67-b1a2-fa2f5d03ac5a/mzaf_1459023243236221324.plus.aac.p.m4a",
      "youtube": "2kvtJL8Keog",
-     "entry": null,
-     "exit": null,
-     "cut_unsure": true
+     "entry": 25,
+     "exit": 78,
+     "cut_unsure": false
     },
     {
      "rank": 5,
@@ -3237,8 +3293,8 @@
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/83/fd/0a/83fd0a07-7fc9-e07e-520f-ce8ca4327acc/mzaf_14841514026491120213.plus.aac.p.m4a",
      "youtube": "GYRiW1LI6DI",
-     "entry": 34,
-     "exit": 89,
+     "entry": 19,
+     "exit": 49,
      "cut_unsure": false
     },
     {
@@ -3342,9 +3398,9 @@
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1b/fd/5b/1bfd5b4d-899b-0044-e173-38170c90f83c/mzaf_18266218034844482283.plus.aac.p.m4a",
      "youtube": "9asQCHyZo_M",
-     "entry": null,
-     "exit": null,
-     "cut_unsure": true
+     "entry": 54,
+     "exit": 109,
+     "cut_unsure": false
     },
     {
      "rank": 13,
@@ -3405,8 +3461,8 @@
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/88/c6/5b/88c65b26-c766-69d3-2603-4857e66903d4/mzaf_7154011662261729475.plus.aac.p.m4a",
      "youtube": "-YlmnPh-6rE",
-     "entry": 25,
-     "exit": 79,
+     "entry": 86,
+     "exit": 161,
      "cut_unsure": false
     },
     {
@@ -3510,8 +3566,8 @@
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/38/d5/7a/38d57a99-39fc-e901-7c45-fa6260ec83c1/mzaf_8083696285926392389.plus.aac.p.m4a",
      "youtube": "mH_LFkWxpI0",
-     "entry": 47,
-     "exit": 102,
+     "entry": 15,
+     "exit": 63,
      "cut_unsure": false
     },
     {
@@ -3573,8 +3629,8 @@
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d0/7d/37/d07d3767-640b-8ef5-bb09-3158add717d2/mzaf_5291182584280425882.plus.aac.p.m4a",
      "youtube": "K9R7KcaettM",
-     "entry": 30,
-     "exit": 86,
+     "entry": 28,
+     "exit": 88,
      "cut_unsure": false
     },
     {
@@ -3594,8 +3650,8 @@
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cf/8b/2c/cf8b2c02-308f-fc18-2923-f2ad53767189/mzaf_9192924391156277201.plus.aac.p.m4a",
      "youtube": "cWMxCE2HTag",
-     "entry": 28,
-     "exit": 83,
+     "entry": 6,
+     "exit": 68,
      "cut_unsure": false
     },
     {
@@ -3657,9 +3713,9 @@
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e7/d5/65/e7d56521-7bc5-ebfd-2077-b1dce8f86e77/mzaf_9775375529226454017.plus.aac.p.m4a",
      "youtube": "3j7bhOvW6jw",
-     "entry": null,
-     "exit": null,
-     "cut_unsure": true
+     "entry": 19,
+     "exit": 74,
+     "cut_unsure": false
     },
     {
      "rank": 28,
@@ -3678,9 +3734,9 @@
      "gender": "female + male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/73/32/0e/73320ed3-e5e9-a3b8-97dd-50a5c51d6bb5/mzaf_618715842837216635.plus.aac.p.m4a",
      "youtube": "WK_PlcL8Tzo",
-     "entry": null,
-     "exit": null,
-     "cut_unsure": true
+     "entry": 54,
+     "exit": 108,
+     "cut_unsure": false
     },
     {
      "rank": 29,
@@ -3825,8 +3881,8 @@
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5f/5e/84/5f5e8495-bd71-97f1-bc2d-8e9bf4591868/mzaf_11556782856079892040.plus.aac.p.m4a",
      "youtube": "XTp5jaRU3Ws",
-     "entry": 30,
-     "exit": 85,
+     "entry": 54,
+     "exit": 97,
      "cut_unsure": false
     },
     {
@@ -3888,9 +3944,9 @@
      "gender": "",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/07/3e/9b/073e9b86-f18f-f88a-8cf4-aa1173bbea4c/mzaf_1018658659811187633.plus.aac.p.m4a",
      "youtube": "cmMiyZaSELo",
-     "entry": 189,
-     "exit": 245,
-     "cut_unsure": true
+     "entry": 84,
+     "exit": 137,
+     "cut_unsure": false
     },
     {
      "rank": 39,
@@ -3930,9 +3986,9 @@
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3a/fd/6c/3afd6c59-09a1-8587-795c-537fdb807e5f/mzaf_14422382797970666821.plus.aac.p.m4a",
      "youtube": "kPtn26x8TZM",
-     "entry": 85,
-     "exit": 122,
-     "cut_unsure": true
+     "entry": 60,
+     "exit": 113,
+     "cut_unsure": false
     },
     {
      "rank": 41,
@@ -4155,14 +4211,17 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/6d/78/f76d78c5-cc9c-f2d6-8603-ba690eaa5c7d/5064089826918_cover.jpg/200x200bb.jpg",
      "genre": "Hip-Hop/Rap",
      "released": "2026-09-25",
-     "album": "AUJLA SZN 1",
+     "album": "",
      "n_countries": 1,
-     "isrc": "GXLEL2633343",
-     "deezer": "https://www.deezer.com/track/4300751422",
+     "isrc": "",
+     "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20MXRCI%20Ashke",
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ab/d7/c0/abd7c047-6d91-8278-7e2d-29c8c861ba6b/mzaf_4654636851560936713.plus.aac.p.m4a",
-     "youtube": "Pd1yGW_g2T8"
+     "youtube": "Pd1yGW_g2T8",
+     "entry": 106,
+     "exit": 164,
+     "cut_unsure": true
     },
     {
      "rank": 2,
@@ -4180,7 +4239,10 @@
      "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20Luxury",
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/30/49/e4/3049e409-8724-20ce-9f8e-36d704cdfc11/mzaf_1160221507768938598.plus.aac.p.m4a",
-     "youtube": "214_iL5BQrI"
+     "youtube": "214_iL5BQrI",
+     "entry": 47,
+     "exit": 102,
+     "cut_unsure": true
     },
     {
      "rank": 3,
@@ -4191,14 +4253,17 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/6d/78/f76d78c5-cc9c-f2d6-8603-ba690eaa5c7d/5064089826918_cover.jpg/200x200bb.jpg",
      "genre": "Hip-Hop/Rap",
      "released": "2026-09-25",
-     "album": "AUJLA SZN 1",
+     "album": "",
      "n_countries": 1,
-     "isrc": "GXLEL2633345",
-     "deezer": "https://www.deezer.com/track/4300751442",
+     "isrc": "",
+     "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20MXRCI%20Straight%20Up",
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/29/ab/17/29ab1762-e621-dcd1-45f9-cfea31d346e7/mzaf_6277928135385171838.plus.aac.p.m4a",
-     "youtube": "78iVnV4HU9Y"
+     "youtube": "78iVnV4HU9Y",
+     "entry": null,
+     "exit": null,
+     "cut_unsure": true
     },
     {
      "rank": 4,
@@ -4216,7 +4281,10 @@
      "spotify": "https://open.spotify.com/search/Shashwat%20Sachdev%2C%20Arijit%20Singh%2C%20Irshad%20Kamil%20%26%20Armaan%20Khan%20Gehra%20Hua",
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/22/c7/61/22c761d0-9334-3d67-b1a2-fa2f5d03ac5a/mzaf_1459023243236221324.plus.aac.p.m4a",
-     "youtube": "2kvtJL8Keog"
+     "youtube": "2kvtJL8Keog",
+     "entry": 25,
+     "exit": 78,
+     "cut_unsure": false
     },
     {
      "rank": 5,
@@ -4234,7 +4302,10 @@
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20On%20Top",
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/de/8a/d6/de8ad640-b63a-4c66-7fe2-bd554b603890/mzaf_8128986367196844935.plus.aac.p.m4a",
-     "youtube": "aFWDOFg7X2A"
+     "youtube": "aFWDOFg7X2A",
+     "entry": 13,
+     "exit": 68,
+     "cut_unsure": false
     },
     {
      "rank": 6,
@@ -4252,7 +4323,10 @@
      "spotify": "https://open.spotify.com/search/Sachin-Jigar%2C%20Arijit%20Singh%2C%20Ed%20Sheeran%2C%20Madhubanti%20Bagchi%20%26%20Kumaar%20Tu%20Mil%20Jaaye%20%28From%20%22KING%22%29",
      "gender": "female + male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bf/12/a1/bf12a140-0047-6e21-c6aa-ac41717e98cb/mzaf_2837695838683751140.plus.aac.p.m4a",
-     "youtube": "BPZkZpGMpXA"
+     "youtube": "BPZkZpGMpXA",
+     "entry": null,
+     "exit": null,
+     "cut_unsure": true
     },
     {
      "rank": 7,
@@ -4270,7 +4344,10 @@
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20Antidote",
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/83/fd/0a/83fd0a07-7fc9-e07e-520f-ce8ca4327acc/mzaf_14841514026491120213.plus.aac.p.m4a",
-     "youtube": "GYRiW1LI6DI"
+     "youtube": "GYRiW1LI6DI",
+     "entry": 19,
+     "exit": 49,
+     "cut_unsure": false
     },
     {
      "rank": 8,
@@ -4288,7 +4365,10 @@
      "spotify": "https://open.spotify.com/search/Paal%20Dabba%20Aeroplane%20%28From%20%22Think%20Indie%22%29",
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a5/75/b4/a575b413-0bbc-609a-ec4a-cfa725329eac/mzaf_11030545500268933846.plus.aac.p.m4a",
-     "youtube": "LT9kzvUfvsk"
+     "youtube": "LT9kzvUfvsk",
+     "entry": 17,
+     "exit": 69,
+     "cut_unsure": false
     },
     {
      "rank": 9,
@@ -4306,7 +4386,10 @@
      "spotify": "https://open.spotify.com/search/Sai%20Abhyankkar%2C%20Tippu%20%26%20Arun%20Srinivasan%20Veezha%20Veera%20%28From%20%22OM%20Chapter%201%3A%20Udhiram%20%20-%20The%20Blood%20Wood%22%29%20%5BTamil%5D",
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6e/3f/60/6e3f6069-7c7b-07c0-9c9c-30200180552c/mzaf_10723764435175811110.plus.aac.p.m4a",
-     "youtube": "-ZnYdmreOrk"
+     "youtube": "-ZnYdmreOrk",
+     "entry": 80,
+     "exit": 133,
+     "cut_unsure": false
     },
     {
      "rank": 10,
@@ -4324,7 +4407,10 @@
      "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20Brownie",
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a2/09/28/a209283e-418b-9856-637e-3272e6b4ea65/mzaf_11325299167237205117.plus.aac.p.m4a",
-     "youtube": "RA6R22nedK0"
+     "youtube": "RA6R22nedK0",
+     "entry": 23,
+     "exit": 78,
+     "cut_unsure": false
     }
    ],
    "only_total": 50,
@@ -4386,6 +4472,20 @@
       "title": "Why Cheat India",
       "date": "2019-03",
       "type": "Album"
+     }
+    },
+    {
+     "id": "7815ec9c-3694-47b1-8a36-350fd0795de9",
+     "name": "OM",
+     "type": "Person",
+     "dis": "\"Singer\" \"Sober\" \"Reezons\"",
+     "fans": 10727,
+     "albums": 9,
+     "deezer": "https://www.deezer.com/artist/11628779",
+     "latest": {
+      "title": "Sober",
+      "date": "2018-08-30",
+      "type": "Single"
      }
     },
     {
@@ -4465,10 +4565,10 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/6d/78/f76d78c5-cc9c-f2d6-8603-ba690eaa5c7d/5064089826918_cover.jpg/200x200bb.jpg",
      "genre": "Hip-Hop/Rap",
      "released": "2026-09-25",
-     "album": "AUJLA SZN 1",
+     "album": "",
      "n_countries": 1,
-     "isrc": "GXLEL2633343",
-     "deezer": "https://www.deezer.com/track/4300751422",
+     "isrc": "",
+     "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20MXRCI%20Ashke",
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ab/d7/c0/abd7c047-6d91-8278-7e2d-29c8c861ba6b/mzaf_4654636851560936713.plus.aac.p.m4a",
@@ -4507,10 +4607,10 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/6d/78/f76d78c5-cc9c-f2d6-8603-ba690eaa5c7d/5064089826918_cover.jpg/200x200bb.jpg",
      "genre": "Hip-Hop/Rap",
      "released": "2026-09-25",
-     "album": "AUJLA SZN 1",
+     "album": "",
      "n_countries": 1,
-     "isrc": "GXLEL2633345",
-     "deezer": "https://www.deezer.com/track/4300751442",
+     "isrc": "",
+     "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20MXRCI%20Straight%20Up",
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/29/ab/17/29ab1762-e621-dcd1-45f9-cfea31d346e7/mzaf_6277928135385171838.plus.aac.p.m4a",
@@ -4536,9 +4636,9 @@
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/22/c7/61/22c761d0-9334-3d67-b1a2-fa2f5d03ac5a/mzaf_1459023243236221324.plus.aac.p.m4a",
      "youtube": "2kvtJL8Keog",
-     "entry": null,
-     "exit": null,
-     "cut_unsure": true
+     "entry": 25,
+     "exit": 78,
+     "cut_unsure": false
     },
     {
      "rank": 5,
@@ -4599,8 +4699,8 @@
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/83/fd/0a/83fd0a07-7fc9-e07e-520f-ce8ca4327acc/mzaf_14841514026491120213.plus.aac.p.m4a",
      "youtube": "GYRiW1LI6DI",
-     "entry": 34,
-     "exit": 89,
+     "entry": 19,
+     "exit": 49,
      "cut_unsure": false
     },
     {
@@ -4704,9 +4804,9 @@
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1b/fd/5b/1bfd5b4d-899b-0044-e173-38170c90f83c/mzaf_18266218034844482283.plus.aac.p.m4a",
      "youtube": "9asQCHyZo_M",
-     "entry": null,
-     "exit": null,
-     "cut_unsure": true
+     "entry": 54,
+     "exit": 109,
+     "cut_unsure": false
     },
     {
      "rank": 13,
@@ -4767,8 +4867,8 @@
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/88/c6/5b/88c65b26-c766-69d3-2603-4857e66903d4/mzaf_7154011662261729475.plus.aac.p.m4a",
      "youtube": "-YlmnPh-6rE",
-     "entry": 25,
-     "exit": 79,
+     "entry": 86,
+     "exit": 161,
      "cut_unsure": false
     },
     {
@@ -4872,8 +4972,8 @@
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/38/d5/7a/38d57a99-39fc-e901-7c45-fa6260ec83c1/mzaf_8083696285926392389.plus.aac.p.m4a",
      "youtube": "mH_LFkWxpI0",
-     "entry": 47,
-     "exit": 102,
+     "entry": 15,
+     "exit": 63,
      "cut_unsure": false
     },
     {
@@ -4935,8 +5035,8 @@
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d0/7d/37/d07d3767-640b-8ef5-bb09-3158add717d2/mzaf_5291182584280425882.plus.aac.p.m4a",
      "youtube": "K9R7KcaettM",
-     "entry": 30,
-     "exit": 86,
+     "entry": 28,
+     "exit": 88,
      "cut_unsure": false
     },
     {
@@ -4956,8 +5056,8 @@
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cf/8b/2c/cf8b2c02-308f-fc18-2923-f2ad53767189/mzaf_9192924391156277201.plus.aac.p.m4a",
      "youtube": "cWMxCE2HTag",
-     "entry": 28,
-     "exit": 83,
+     "entry": 6,
+     "exit": 68,
      "cut_unsure": false
     },
     {
@@ -5019,9 +5119,9 @@
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e7/d5/65/e7d56521-7bc5-ebfd-2077-b1dce8f86e77/mzaf_9775375529226454017.plus.aac.p.m4a",
      "youtube": "3j7bhOvW6jw",
-     "entry": null,
-     "exit": null,
-     "cut_unsure": true
+     "entry": 19,
+     "exit": 74,
+     "cut_unsure": false
     },
     {
      "rank": 28,
@@ -5040,9 +5140,9 @@
      "gender": "female + male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/73/32/0e/73320ed3-e5e9-a3b8-97dd-50a5c51d6bb5/mzaf_618715842837216635.plus.aac.p.m4a",
      "youtube": "WK_PlcL8Tzo",
-     "entry": null,
-     "exit": null,
-     "cut_unsure": true
+     "entry": 54,
+     "exit": 108,
+     "cut_unsure": false
     },
     {
      "rank": 29,
@@ -5187,8 +5287,8 @@
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5f/5e/84/5f5e8495-bd71-97f1-bc2d-8e9bf4591868/mzaf_11556782856079892040.plus.aac.p.m4a",
      "youtube": "XTp5jaRU3Ws",
-     "entry": 30,
-     "exit": 85,
+     "entry": 54,
+     "exit": 97,
      "cut_unsure": false
     },
     {
@@ -5250,9 +5350,9 @@
      "gender": "",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/07/3e/9b/073e9b86-f18f-f88a-8cf4-aa1173bbea4c/mzaf_1018658659811187633.plus.aac.p.m4a",
      "youtube": "cmMiyZaSELo",
-     "entry": 189,
-     "exit": 245,
-     "cut_unsure": true
+     "entry": 84,
+     "exit": 137,
+     "cut_unsure": false
     },
     {
      "rank": 39,
@@ -5292,9 +5392,9 @@
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3a/fd/6c/3afd6c59-09a1-8587-795c-537fdb807e5f/mzaf_14422382797970666821.plus.aac.p.m4a",
      "youtube": "kPtn26x8TZM",
-     "entry": 85,
-     "exit": 122,
-     "cut_unsure": true
+     "entry": 60,
+     "exit": 113,
+     "cut_unsure": false
     },
     {
      "rank": 41,
@@ -5517,14 +5617,17 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/6d/78/f76d78c5-cc9c-f2d6-8603-ba690eaa5c7d/5064089826918_cover.jpg/200x200bb.jpg",
      "genre": "Hip-Hop/Rap",
      "released": "2026-09-25",
-     "album": "AUJLA SZN 1",
+     "album": "",
      "n_countries": 1,
-     "isrc": "GXLEL2633343",
-     "deezer": "https://www.deezer.com/track/4300751422",
+     "isrc": "",
+     "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20MXRCI%20Ashke",
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ab/d7/c0/abd7c047-6d91-8278-7e2d-29c8c861ba6b/mzaf_4654636851560936713.plus.aac.p.m4a",
-     "youtube": "Pd1yGW_g2T8"
+     "youtube": "Pd1yGW_g2T8",
+     "entry": 106,
+     "exit": 164,
+     "cut_unsure": true
     },
     {
      "rank": 2,
@@ -5542,7 +5645,10 @@
      "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20Luxury",
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/30/49/e4/3049e409-8724-20ce-9f8e-36d704cdfc11/mzaf_1160221507768938598.plus.aac.p.m4a",
-     "youtube": "214_iL5BQrI"
+     "youtube": "214_iL5BQrI",
+     "entry": 47,
+     "exit": 102,
+     "cut_unsure": true
     },
     {
      "rank": 3,
@@ -5553,14 +5659,17 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/6d/78/f76d78c5-cc9c-f2d6-8603-ba690eaa5c7d/5064089826918_cover.jpg/200x200bb.jpg",
      "genre": "Hip-Hop/Rap",
      "released": "2026-09-25",
-     "album": "AUJLA SZN 1",
+     "album": "",
      "n_countries": 1,
-     "isrc": "GXLEL2633345",
-     "deezer": "https://www.deezer.com/track/4300751442",
+     "isrc": "",
+     "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20MXRCI%20Straight%20Up",
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/29/ab/17/29ab1762-e621-dcd1-45f9-cfea31d346e7/mzaf_6277928135385171838.plus.aac.p.m4a",
-     "youtube": "78iVnV4HU9Y"
+     "youtube": "78iVnV4HU9Y",
+     "entry": null,
+     "exit": null,
+     "cut_unsure": true
     },
     {
      "rank": 4,
@@ -5578,7 +5687,10 @@
      "spotify": "https://open.spotify.com/search/Shashwat%20Sachdev%2C%20Arijit%20Singh%2C%20Irshad%20Kamil%20%26%20Armaan%20Khan%20Gehra%20Hua",
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/22/c7/61/22c761d0-9334-3d67-b1a2-fa2f5d03ac5a/mzaf_1459023243236221324.plus.aac.p.m4a",
-     "youtube": "2kvtJL8Keog"
+     "youtube": "2kvtJL8Keog",
+     "entry": 25,
+     "exit": 78,
+     "cut_unsure": false
     },
     {
      "rank": 5,
@@ -5596,7 +5708,10 @@
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20On%20Top",
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/de/8a/d6/de8ad640-b63a-4c66-7fe2-bd554b603890/mzaf_8128986367196844935.plus.aac.p.m4a",
-     "youtube": "aFWDOFg7X2A"
+     "youtube": "aFWDOFg7X2A",
+     "entry": 13,
+     "exit": 68,
+     "cut_unsure": false
     },
     {
      "rank": 6,
@@ -5614,7 +5729,10 @@
      "spotify": "https://open.spotify.com/search/Sachin-Jigar%2C%20Arijit%20Singh%2C%20Ed%20Sheeran%2C%20Madhubanti%20Bagchi%20%26%20Kumaar%20Tu%20Mil%20Jaaye%20%28From%20%22KING%22%29",
      "gender": "female + male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bf/12/a1/bf12a140-0047-6e21-c6aa-ac41717e98cb/mzaf_2837695838683751140.plus.aac.p.m4a",
-     "youtube": "BPZkZpGMpXA"
+     "youtube": "BPZkZpGMpXA",
+     "entry": null,
+     "exit": null,
+     "cut_unsure": true
     },
     {
      "rank": 7,
@@ -5632,7 +5750,10 @@
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20Antidote",
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/83/fd/0a/83fd0a07-7fc9-e07e-520f-ce8ca4327acc/mzaf_14841514026491120213.plus.aac.p.m4a",
-     "youtube": "GYRiW1LI6DI"
+     "youtube": "GYRiW1LI6DI",
+     "entry": 19,
+     "exit": 49,
+     "cut_unsure": false
     },
     {
      "rank": 8,
@@ -5650,7 +5771,10 @@
      "spotify": "https://open.spotify.com/search/Paal%20Dabba%20Aeroplane%20%28From%20%22Think%20Indie%22%29",
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a5/75/b4/a575b413-0bbc-609a-ec4a-cfa725329eac/mzaf_11030545500268933846.plus.aac.p.m4a",
-     "youtube": "LT9kzvUfvsk"
+     "youtube": "LT9kzvUfvsk",
+     "entry": 17,
+     "exit": 69,
+     "cut_unsure": false
     },
     {
      "rank": 9,
@@ -5668,7 +5792,10 @@
      "spotify": "https://open.spotify.com/search/Sai%20Abhyankkar%2C%20Tippu%20%26%20Arun%20Srinivasan%20Veezha%20Veera%20%28From%20%22OM%20Chapter%201%3A%20Udhiram%20%20-%20The%20Blood%20Wood%22%29%20%5BTamil%5D",
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6e/3f/60/6e3f6069-7c7b-07c0-9c9c-30200180552c/mzaf_10723764435175811110.plus.aac.p.m4a",
-     "youtube": "-ZnYdmreOrk"
+     "youtube": "-ZnYdmreOrk",
+     "entry": 80,
+     "exit": 133,
+     "cut_unsure": false
     },
     {
      "rank": 10,
@@ -5686,7 +5813,10 @@
      "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20Brownie",
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a2/09/28/a209283e-418b-9856-637e-3272e6b4ea65/mzaf_11325299167237205117.plus.aac.p.m4a",
-     "youtube": "RA6R22nedK0"
+     "youtube": "RA6R22nedK0",
+     "entry": 23,
+     "exit": 78,
+     "cut_unsure": false
     }
    ],
    "only_total": 50,
@@ -5694,20 +5824,6 @@
    "multi_country": 0,
    "only_label": "On the India chart, and on no other country's chart we read",
    "artists": [
-    {
-     "id": "c68b5992-5a74-4fbc-b839-b01d653d2444",
-     "name": "Dhvani Bhanushali",
-     "type": "Person",
-     "dis": "",
-     "fans": 1773,
-     "albums": 125,
-     "deezer": "https://www.deezer.com/artist/12788789",
-     "latest": {
-      "title": "Parivarik ManuRanjan",
-      "date": "2026-11-12",
-      "type": "Album"
-     }
-    },
     {
      "id": "27edb505-8564-493b-96b5-b8b205af61da",
      "name": "4lienetic",
@@ -5719,6 +5835,34 @@
      "latest": {
       "title": "AC25",
       "date": "2026-06-05",
+      "type": "Single"
+     }
+    },
+    {
+     "id": "06de7d6b-72fc-43a6-88b4-dc4c495e5607",
+     "name": "Lucky Ali",
+     "type": "Person",
+     "dis": "",
+     "fans": 3854,
+     "albums": 46,
+     "deezer": "https://www.deezer.com/artist/71349",
+     "latest": {
+      "title": "Tu Jaane Hai Kahan",
+      "date": "2026-02-02",
+      "type": "Single"
+     }
+    },
+    {
+     "id": "7bbe50a3-110d-4a65-8823-b7d1d9f242ed",
+     "name": "AKASA",
+     "type": "Person",
+     "dis": "Punjabi Singer Akasa Singh",
+     "fans": 1922,
+     "albums": 56,
+     "deezer": "https://www.deezer.com/artist/126631",
+     "latest": {
+      "title": "MTV Splitsvilla X5",
+      "date": "2024-03-01",
       "type": "Single"
      }
     },
@@ -5747,20 +5891,6 @@
      "latest": {
       "title": "Fear From the Skies",
       "date": "2015-05-20",
-      "type": "Album"
-     }
-    },
-    {
-     "id": "d9bb0f7b-3f20-4951-8b20-3c6f5b3cab0d",
-     "name": "Kishori Amonkar",
-     "type": "Person",
-     "dis": "",
-     "fans": 470,
-     "albums": 53,
-     "deezer": "https://www.deezer.com/artist/103821",
-     "latest": {
-      "title": "Vocal Recital - Vol. 2",
-      "date": "2012",
       "type": "Album"
      }
     }
@@ -5827,10 +5957,10 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/6d/78/f76d78c5-cc9c-f2d6-8603-ba690eaa5c7d/5064089826918_cover.jpg/200x200bb.jpg",
      "genre": "Hip-Hop/Rap",
      "released": "2026-09-25",
-     "album": "AUJLA SZN 1",
+     "album": "",
      "n_countries": 1,
-     "isrc": "GXLEL2633343",
-     "deezer": "https://www.deezer.com/track/4300751422",
+     "isrc": "",
+     "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20MXRCI%20Ashke",
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ab/d7/c0/abd7c047-6d91-8278-7e2d-29c8c861ba6b/mzaf_4654636851560936713.plus.aac.p.m4a",
@@ -5869,10 +5999,10 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/6d/78/f76d78c5-cc9c-f2d6-8603-ba690eaa5c7d/5064089826918_cover.jpg/200x200bb.jpg",
      "genre": "Hip-Hop/Rap",
      "released": "2026-09-25",
-     "album": "AUJLA SZN 1",
+     "album": "",
      "n_countries": 1,
-     "isrc": "GXLEL2633345",
-     "deezer": "https://www.deezer.com/track/4300751442",
+     "isrc": "",
+     "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20MXRCI%20Straight%20Up",
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/29/ab/17/29ab1762-e621-dcd1-45f9-cfea31d346e7/mzaf_6277928135385171838.plus.aac.p.m4a",
@@ -5898,9 +6028,9 @@
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/22/c7/61/22c761d0-9334-3d67-b1a2-fa2f5d03ac5a/mzaf_1459023243236221324.plus.aac.p.m4a",
      "youtube": "2kvtJL8Keog",
-     "entry": null,
-     "exit": null,
-     "cut_unsure": true
+     "entry": 25,
+     "exit": 78,
+     "cut_unsure": false
     },
     {
      "rank": 5,
@@ -5961,8 +6091,8 @@
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/83/fd/0a/83fd0a07-7fc9-e07e-520f-ce8ca4327acc/mzaf_14841514026491120213.plus.aac.p.m4a",
      "youtube": "GYRiW1LI6DI",
-     "entry": 34,
-     "exit": 89,
+     "entry": 19,
+     "exit": 49,
      "cut_unsure": false
     },
     {
@@ -6066,9 +6196,9 @@
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1b/fd/5b/1bfd5b4d-899b-0044-e173-38170c90f83c/mzaf_18266218034844482283.plus.aac.p.m4a",
      "youtube": "9asQCHyZo_M",
-     "entry": null,
-     "exit": null,
-     "cut_unsure": true
+     "entry": 54,
+     "exit": 109,
+     "cut_unsure": false
     },
     {
      "rank": 13,
@@ -6129,8 +6259,8 @@
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/88/c6/5b/88c65b26-c766-69d3-2603-4857e66903d4/mzaf_7154011662261729475.plus.aac.p.m4a",
      "youtube": "-YlmnPh-6rE",
-     "entry": 25,
-     "exit": 79,
+     "entry": 86,
+     "exit": 161,
      "cut_unsure": false
     },
     {
@@ -6234,8 +6364,8 @@
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/38/d5/7a/38d57a99-39fc-e901-7c45-fa6260ec83c1/mzaf_8083696285926392389.plus.aac.p.m4a",
      "youtube": "mH_LFkWxpI0",
-     "entry": 47,
-     "exit": 102,
+     "entry": 15,
+     "exit": 63,
      "cut_unsure": false
     },
     {
@@ -6297,8 +6427,8 @@
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d0/7d/37/d07d3767-640b-8ef5-bb09-3158add717d2/mzaf_5291182584280425882.plus.aac.p.m4a",
      "youtube": "K9R7KcaettM",
-     "entry": 30,
-     "exit": 86,
+     "entry": 28,
+     "exit": 88,
      "cut_unsure": false
     },
     {
@@ -6318,8 +6448,8 @@
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cf/8b/2c/cf8b2c02-308f-fc18-2923-f2ad53767189/mzaf_9192924391156277201.plus.aac.p.m4a",
      "youtube": "cWMxCE2HTag",
-     "entry": 28,
-     "exit": 83,
+     "entry": 6,
+     "exit": 68,
      "cut_unsure": false
     },
     {
@@ -6381,9 +6511,9 @@
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e7/d5/65/e7d56521-7bc5-ebfd-2077-b1dce8f86e77/mzaf_9775375529226454017.plus.aac.p.m4a",
      "youtube": "3j7bhOvW6jw",
-     "entry": null,
-     "exit": null,
-     "cut_unsure": true
+     "entry": 19,
+     "exit": 74,
+     "cut_unsure": false
     },
     {
      "rank": 28,
@@ -6402,9 +6532,9 @@
      "gender": "female + male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/73/32/0e/73320ed3-e5e9-a3b8-97dd-50a5c51d6bb5/mzaf_618715842837216635.plus.aac.p.m4a",
      "youtube": "WK_PlcL8Tzo",
-     "entry": null,
-     "exit": null,
-     "cut_unsure": true
+     "entry": 54,
+     "exit": 108,
+     "cut_unsure": false
     },
     {
      "rank": 29,
@@ -6549,8 +6679,8 @@
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5f/5e/84/5f5e8495-bd71-97f1-bc2d-8e9bf4591868/mzaf_11556782856079892040.plus.aac.p.m4a",
      "youtube": "XTp5jaRU3Ws",
-     "entry": 30,
-     "exit": 85,
+     "entry": 54,
+     "exit": 97,
      "cut_unsure": false
     },
     {
@@ -6612,9 +6742,9 @@
      "gender": "",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/07/3e/9b/073e9b86-f18f-f88a-8cf4-aa1173bbea4c/mzaf_1018658659811187633.plus.aac.p.m4a",
      "youtube": "cmMiyZaSELo",
-     "entry": 189,
-     "exit": 245,
-     "cut_unsure": true
+     "entry": 84,
+     "exit": 137,
+     "cut_unsure": false
     },
     {
      "rank": 39,
@@ -6654,9 +6784,9 @@
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3a/fd/6c/3afd6c59-09a1-8587-795c-537fdb807e5f/mzaf_14422382797970666821.plus.aac.p.m4a",
      "youtube": "kPtn26x8TZM",
-     "entry": 85,
-     "exit": 122,
-     "cut_unsure": true
+     "entry": 60,
+     "exit": 113,
+     "cut_unsure": false
     },
     {
      "rank": 41,
@@ -6879,14 +7009,17 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/6d/78/f76d78c5-cc9c-f2d6-8603-ba690eaa5c7d/5064089826918_cover.jpg/200x200bb.jpg",
      "genre": "Hip-Hop/Rap",
      "released": "2026-09-25",
-     "album": "AUJLA SZN 1",
+     "album": "",
      "n_countries": 1,
-     "isrc": "GXLEL2633343",
-     "deezer": "https://www.deezer.com/track/4300751422",
+     "isrc": "",
+     "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20MXRCI%20Ashke",
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ab/d7/c0/abd7c047-6d91-8278-7e2d-29c8c861ba6b/mzaf_4654636851560936713.plus.aac.p.m4a",
-     "youtube": "Pd1yGW_g2T8"
+     "youtube": "Pd1yGW_g2T8",
+     "entry": 106,
+     "exit": 164,
+     "cut_unsure": true
     },
     {
      "rank": 2,
@@ -6904,7 +7037,10 @@
      "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20Luxury",
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/30/49/e4/3049e409-8724-20ce-9f8e-36d704cdfc11/mzaf_1160221507768938598.plus.aac.p.m4a",
-     "youtube": "214_iL5BQrI"
+     "youtube": "214_iL5BQrI",
+     "entry": 47,
+     "exit": 102,
+     "cut_unsure": true
     },
     {
      "rank": 3,
@@ -6915,14 +7051,17 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/6d/78/f76d78c5-cc9c-f2d6-8603-ba690eaa5c7d/5064089826918_cover.jpg/200x200bb.jpg",
      "genre": "Hip-Hop/Rap",
      "released": "2026-09-25",
-     "album": "AUJLA SZN 1",
+     "album": "",
      "n_countries": 1,
-     "isrc": "GXLEL2633345",
-     "deezer": "https://www.deezer.com/track/4300751442",
+     "isrc": "",
+     "deezer": "",
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20%26%20MXRCI%20Straight%20Up",
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/29/ab/17/29ab1762-e621-dcd1-45f9-cfea31d346e7/mzaf_6277928135385171838.plus.aac.p.m4a",
-     "youtube": "78iVnV4HU9Y"
+     "youtube": "78iVnV4HU9Y",
+     "entry": null,
+     "exit": null,
+     "cut_unsure": true
     },
     {
      "rank": 4,
@@ -6940,7 +7079,10 @@
      "spotify": "https://open.spotify.com/search/Shashwat%20Sachdev%2C%20Arijit%20Singh%2C%20Irshad%20Kamil%20%26%20Armaan%20Khan%20Gehra%20Hua",
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/22/c7/61/22c761d0-9334-3d67-b1a2-fa2f5d03ac5a/mzaf_1459023243236221324.plus.aac.p.m4a",
-     "youtube": "2kvtJL8Keog"
+     "youtube": "2kvtJL8Keog",
+     "entry": 25,
+     "exit": 78,
+     "cut_unsure": false
     },
     {
      "rank": 5,
@@ -6958,7 +7100,10 @@
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20On%20Top",
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/de/8a/d6/de8ad640-b63a-4c66-7fe2-bd554b603890/mzaf_8128986367196844935.plus.aac.p.m4a",
-     "youtube": "aFWDOFg7X2A"
+     "youtube": "aFWDOFg7X2A",
+     "entry": 13,
+     "exit": 68,
+     "cut_unsure": false
     },
     {
      "rank": 6,
@@ -6976,7 +7121,10 @@
      "spotify": "https://open.spotify.com/search/Sachin-Jigar%2C%20Arijit%20Singh%2C%20Ed%20Sheeran%2C%20Madhubanti%20Bagchi%20%26%20Kumaar%20Tu%20Mil%20Jaaye%20%28From%20%22KING%22%29",
      "gender": "female + male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bf/12/a1/bf12a140-0047-6e21-c6aa-ac41717e98cb/mzaf_2837695838683751140.plus.aac.p.m4a",
-     "youtube": "BPZkZpGMpXA"
+     "youtube": "BPZkZpGMpXA",
+     "entry": null,
+     "exit": null,
+     "cut_unsure": true
     },
     {
      "rank": 7,
@@ -6994,7 +7142,10 @@
      "spotify": "https://open.spotify.com/search/Karan%20Aujla%20Antidote",
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/83/fd/0a/83fd0a07-7fc9-e07e-520f-ce8ca4327acc/mzaf_14841514026491120213.plus.aac.p.m4a",
-     "youtube": "GYRiW1LI6DI"
+     "youtube": "GYRiW1LI6DI",
+     "entry": 19,
+     "exit": 49,
+     "cut_unsure": false
     },
     {
      "rank": 8,
@@ -7012,7 +7163,10 @@
      "spotify": "https://open.spotify.com/search/Paal%20Dabba%20Aeroplane%20%28From%20%22Think%20Indie%22%29",
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a5/75/b4/a575b413-0bbc-609a-ec4a-cfa725329eac/mzaf_11030545500268933846.plus.aac.p.m4a",
-     "youtube": "LT9kzvUfvsk"
+     "youtube": "LT9kzvUfvsk",
+     "entry": 17,
+     "exit": 69,
+     "cut_unsure": false
     },
     {
      "rank": 9,
@@ -7030,7 +7184,10 @@
      "spotify": "https://open.spotify.com/search/Sai%20Abhyankkar%2C%20Tippu%20%26%20Arun%20Srinivasan%20Veezha%20Veera%20%28From%20%22OM%20Chapter%201%3A%20Udhiram%20%20-%20The%20Blood%20Wood%22%29%20%5BTamil%5D",
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6e/3f/60/6e3f6069-7c7b-07c0-9c9c-30200180552c/mzaf_10723764435175811110.plus.aac.p.m4a",
-     "youtube": "-ZnYdmreOrk"
+     "youtube": "-ZnYdmreOrk",
+     "entry": 80,
+     "exit": 133,
+     "cut_unsure": false
     },
     {
      "rank": 10,
@@ -7048,7 +7205,10 @@
      "spotify": "https://open.spotify.com/search/Cheema%20Y%20%26%20Gur%20Sidhu%20Brownie",
      "gender": "male",
      "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a2/09/28/a209283e-418b-9856-637e-3272e6b4ea65/mzaf_11325299167237205117.plus.aac.p.m4a",
-     "youtube": "RA6R22nedK0"
+     "youtube": "RA6R22nedK0",
+     "entry": 23,
+     "exit": 78,
+     "cut_unsure": false
     }
    ],
    "only_total": 50,
@@ -7113,17 +7273,31 @@
      }
     },
     {
-     "id": "2cd0cdf4-8a57-468a-a882-7ce0322ad9be",
-     "name": "ATREOUS",
+     "id": "889947a7-b337-4d74-804a-446bdb708167",
+     "name": "Vardaan Arora",
      "type": "Person",
      "dis": "",
-     "fans": 27,
-     "albums": 33,
-     "deezer": "https://www.deezer.com/artist/71888112",
+     "fans": 132,
+     "albums": 31,
+     "deezer": "https://www.deezer.com/artist/10689657",
      "latest": {
-      "title": "We Are Legends",
-      "date": "2022-05-06",
+      "title": "Pretty Please",
+      "date": "2024-09-27",
       "type": "Single"
+     }
+    },
+    {
+     "id": "6011a648-f3a2-4bb3-82da-1668f73c854e",
+     "name": "Bhuvan Bam",
+     "type": "Person",
+     "dis": "",
+     "fans": 197,
+     "albums": 20,
+     "deezer": "https://www.deezer.com/artist/10962392",
+     "latest": {
+      "title": "Taaza Khabar",
+      "date": "2023-01-03",
+      "type": "Album"
      }
     },
     {
@@ -7141,6 +7315,20 @@
      }
     },
     {
+     "id": "5d206b42-409b-47e5-a4eb-2527b5d0e28e",
+     "name": "Wasifuddin Dagar",
+     "type": "Person",
+     "dis": "",
+     "fans": 44,
+     "albums": 4,
+     "deezer": "https://www.deezer.com/artist/110016",
+     "latest": {
+      "title": "The Art of Dagarvani Dhrupad: 9 Ragas of Night and Day",
+      "date": "2016-05-10",
+      "type": "Album"
+     }
+    },
+    {
      "id": "268c7476-4287-4a72-901f-209daab3f4f4",
      "name": "Them Clones",
      "type": "Group",
@@ -7151,20 +7339,6 @@
      "latest": {
       "title": "Love.Hate.Heroes",
       "date": "2010-03-30",
-      "type": "Album"
-     }
-    },
-    {
-     "id": "34ed22a5-add4-41d6-8538-f303cf277343",
-     "name": "Asad Ali Khan",
-     "type": "Person",
-     "dis": "Indian rudra veena player",
-     "fans": 158,
-     "albums": 28,
-     "deezer": "https://www.deezer.com/artist/98011",
-     "latest": {
-      "title": "Surround Yourself with Hindustani Ragas",
-      "date": "2005-06-14",
       "type": "Album"
      }
     }

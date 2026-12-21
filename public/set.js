@@ -148,6 +148,11 @@
     var s = document.createElement('script');
     s.id = 'yt-api';
     s.src = 'https://www.youtube.com/iframe_api';
+    // if the player never arrives, say so instead of waiting in silence
+    s.onerror = function () { log('YouTube did not load. The previews still play; reopen the set to retry.'); };
+    setTimeout(function () {
+      if (!apiReady) log('YouTube is slow or blocked here. The previews still play.');
+    }, 12000);
     document.head.appendChild(s);
     window.onYouTubeIframeAPIReady = function () {
       apiReady = true;
