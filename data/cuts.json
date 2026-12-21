@@ -27,6 +27,13 @@
   "confidence": "low",
   "source": "seed"
  },
+ "a r rahman alka yagnik|mehndi hai rachnewali": {
+  "unsure": false,
+  "entry": 8,
+  "exit": 93,
+  "confidence": "high",
+  "source": "seed"
+ },
  "a r rahman alphons joseph|aaromale": {
   "unsure": true,
   "entry": 107,
@@ -39,6 +46,20 @@
   "entry": 134,
   "exit": 219,
   "confidence": "low",
+  "source": "seed"
+ },
+ "a r rahman arijit singh irshad kamil|jaane tu": {
+  "unsure": true,
+  "entry": 21,
+  "exit": 61,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "a r rahman arijit singh|enna sona": {
+  "unsure": false,
+  "entry": 88,
+  "exit": 137,
+  "confidence": "high",
   "source": "seed"
  },
  "a r rahman asha bhosle udit narayan vaishali samant|radha kaise na jale": {
@@ -83,6 +104,13 @@
   "confidence": "low",
   "source": "seed"
  },
+ "a r rahman chinmayi sripada murtuza khan qadir khan|tere bina": {
+  "unsure": false,
+  "entry": 160,
+  "exit": 222,
+  "confidence": "high",
+  "source": "seed"
+ },
  "a r rahman daler mehndi k s chithra|rang de basanti": {
   "unsure": true,
   "entry": 63,
@@ -101,6 +129,34 @@
   "unsure": true,
   "entry": 74,
   "exit": 126,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "a r rahman jaswinder singh shiraz uppal|raanjhanaa": {
+  "unsure": true,
+  "entry": 173,
+  "exit": 221,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "a r rahman javed ali mohit chauhan|kun faya kun": {
+  "unsure": true,
+  "entry": 174,
+  "exit": 242,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "a r rahman javed ali pooja vaidyanath keerthi sagathia|tum tak": {
+  "unsure": false,
+  "entry": 195,
+  "exit": 251,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "a r rahman javed ali|jashn e bahaaraa": {
+  "unsure": true,
+  "entry": 114,
+  "exit": 170,
   "confidence": "low",
   "source": "seed"
  },
@@ -146,10 +202,31 @@
   "confidence": "low",
   "source": "seed"
  },
+ "a r rahman mohammed aslam bonnie chakravarty|azeem o shaan shahenshah": {
+  "unsure": true,
+  "entry": 167,
+  "exit": 222,
+  "confidence": "low",
+  "source": "seed"
+ },
  "a r rahman mohit chauhan balaji|chikiri chikiri": {
   "unsure": true,
   "entry": 90,
   "exit": 145,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "a r rahman mohit chauhan|nadaan parinde": {
+  "unsure": true,
+  "entry": 234,
+  "exit": 291,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "a r rahman murtuza khan qadir khan|noor un ala noor": {
+  "unsure": true,
+  "entry": 55,
+  "exit": 95,
   "confidence": "low",
   "source": "seed"
  },
@@ -168,6 +245,13 @@
   "source": "seed"
  },
  "a r rahman s p balasubrahmanyam vairamuthu|kadhal rojave": {
+  "unsure": false,
+  "entry": 0,
+  "exit": null,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "a r rahman sadhana sargam murtuza qadir|chupke se": {
   "unsure": false,
   "entry": 0,
   "exit": null,
@@ -206,6 +290,20 @@
   "unsure": true,
   "entry": 173,
   "exit": 228,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "a r rahman sonu nigam gulzar|saathiya": {
+  "unsure": false,
+  "entry": 0,
+  "exit": null,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "a r rahman sukhwinder singh kmmc sufi ensemble|piya milenge": {
+  "unsure": true,
+  "entry": 146,
+  "exit": 201,
   "confidence": "low",
   "source": "seed"
  },
@@ -251,6 +349,13 @@
   "confidence": "low",
   "source": "seed"
  },
+ "a r rahman|khwaja mere khwaja": {
+  "unsure": true,
+  "entry": 259,
+  "exit": 304,
+  "confidence": "low",
+  "source": "seed"
+ },
  "aadarsh shinde aaboli girhe|jaanata raja": {
   "unsure": true,
   "entry": 100,
@@ -262,6 +367,13 @@
   "unsure": true,
   "entry": 55,
   "exit": 86,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "aadesh shrivastava shashi rosalie nicholson|mora piya": {
+  "unsure": true,
+  "entry": 149,
+  "exit": 213,
   "confidence": "low",
   "source": "seed"
  },
@@ -342,6 +454,20 @@
   "confidence": "low",
   "source": "seed"
  },
+ "abhijeet alka yagnik|tum dil ki dhadkan mein": {
+  "unsure": false,
+  "entry": 0,
+  "exit": null,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "abhijeet bhattacharya|baadshah o baadshah": {
+  "unsure": true,
+  "entry": 254,
+  "exit": 339,
+  "confidence": "low",
+  "source": "seed"
+ },
  "abhijeet june banerjee sudip nandy nilayan chatterjee|haye re biye": {
   "unsure": true,
   "entry": 117,
@@ -382,6 +508,13 @@
   "entry": 97,
   "exit": 185,
   "confidence": "low",
+  "source": "seed"
+ },
+ "abhinandan mahishale judah sandhy shreya sundar iyer k b pavan|alaga alaga": {
+  "unsure": false,
+  "entry": 112,
+  "exit": 164,
+  "confidence": "high",
   "source": "seed"
  },
  "abhishek bachchan sunidhi chauhan vishal shekhar sameeruddin|right here right now bass trap": {
@@ -692,6 +825,13 @@
   "confidence": "low",
   "source": "seed"
  },
+ "afsana khan|bazaar": {
+  "unsure": false,
+  "entry": 57,
+  "exit": 94,
+  "confidence": "high",
+  "source": "seed"
+ },
  "afsana khan|haryane ka saiyaan": {
   "unsure": false,
   "entry": 52,
@@ -699,10 +839,24 @@
   "confidence": "high",
   "source": "seed"
  },
+ "afsana khan|titliaan": {
+  "unsure": false,
+  "entry": 91,
+  "exit": 164,
+  "confidence": "high",
+  "source": "seed"
+ },
  "agri baba|agri koli hip hop": {
   "unsure": false,
   "entry": 89,
   "exit": 128,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "ahmed hussain javed hussain mohd hussain mohd vakil|aaya tere dar par": {
+  "unsure": false,
+  "entry": 371,
+  "exit": 449,
   "confidence": "high",
   "source": "seed"
  },
@@ -748,6 +902,13 @@
   "confidence": "low",
   "source": "seed"
  },
+ "ajay atul|zingaat new": {
+  "unsure": false,
+  "entry": 27,
+  "exit": 95,
+  "confidence": "high",
+  "source": "seed"
+ },
  "ajay gogavale aarya ambekar ilaiyaraaja|chandan": {
   "unsure": true,
   "entry": 157,
@@ -773,6 +934,13 @@
   "unsure": true,
   "entry": 142,
   "exit": 183,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "ajay gogavale atul gogavale|zingaat": {
+  "unsure": true,
+  "entry": 14,
+  "exit": 69,
   "confidence": "low",
   "source": "seed"
  },
@@ -881,6 +1049,34 @@
   "confidence": "high",
   "source": "seed"
  },
+ "akhil sachdeva mansheel gujral|humsafar": {
+  "unsure": false,
+  "entry": 56,
+  "exit": 90,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "akhil sachdeva tulsi kumar|tera ban jaunga": {
+  "unsure": false,
+  "entry": 30,
+  "exit": 82,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "akhil|rukh": {
+  "unsure": false,
+  "entry": 118,
+  "exit": 159,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "akhil|teri kami": {
+  "unsure": false,
+  "entry": 103,
+  "exit": 159,
+  "confidence": "high",
+  "source": "seed"
+ },
  "akon hamsika iyer|chammak challo": {
   "unsure": false,
   "entry": 95,
@@ -986,6 +1182,20 @@
   "confidence": "high",
   "source": "seed"
  },
+ "alfaaz|hai mera dil": {
+  "unsure": false,
+  "entry": 88,
+  "exit": 165,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "ali zafar tanishk bagchi vishal mishra shreya ghoshal gurpreet saini|dil jhoom": {
+  "unsure": true,
+  "entry": 47,
+  "exit": 99,
+  "confidence": "low",
+  "source": "seed"
+ },
  "alisha chinai javed ali shankar mahadevan|kajra re": {
   "unsure": false,
   "entry": 61,
@@ -993,10 +1203,45 @@
   "confidence": "high",
   "source": "seed"
  },
+ "alka yagnik abhijeet|aap mujhe achche lagne lage": {
+  "unsure": true,
+  "entry": 56,
+  "exit": 135,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "alka yagnik anu malik anand bakshi|sajan sajan teri dulhan chillwave": {
+  "unsure": false,
+  "entry": 53,
+  "exit": 136,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "alka yagnik arijit singh|agar tum saath ho": {
+  "unsure": false,
+  "entry": 0,
+  "exit": null,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "alka yagnik hariharan|bahon ke darmiyan": {
+  "unsure": false,
+  "entry": 0,
+  "exit": null,
+  "confidence": "high",
+  "source": "seed"
+ },
  "alka yagnik s p balasubrahmanyam|dekha hai pehli baar": {
   "unsure": false,
   "entry": 0,
   "exit": null,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "alka yagnik shankar ehsaan loy sonu nigam|tumhi dekho naa": {
+  "unsure": false,
+  "entry": 265,
+  "exit": 300,
   "confidence": "high",
   "source": "seed"
  },
@@ -1035,6 +1280,13 @@
   "confidence": "low",
   "source": "seed"
  },
+ "alka yagnik|ek do teen char": {
+  "unsure": false,
+  "entry": 154,
+  "exit": 236,
+  "confidence": "high",
+  "source": "seed"
+ },
  "all ok|maramman disco": {
   "unsure": true,
   "entry": 171,
@@ -1053,6 +1305,13 @@
   "unsure": false,
   "entry": 16,
   "exit": 171,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "amaal mallik arijit singh tulsi kumar|soch na sake new": {
+  "unsure": false,
+  "entry": 222,
+  "exit": 277,
   "confidence": "high",
   "source": "seed"
  },
@@ -1084,6 +1343,13 @@
   "confidence": "low",
   "source": "seed"
  },
+ "amar arshi badshah neha kakkar indeep bakshi|kala chashma": {
+  "unsure": false,
+  "entry": 22,
+  "exit": 129,
+  "confidence": "high",
+  "source": "seed"
+ },
  "ambili adoor bhasi latha raju p bhaskaran|thallu thallu": {
   "unsure": false,
   "entry": 71,
@@ -1095,6 +1361,27 @@
   "unsure": false,
   "entry": 126,
   "exit": 181,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "amir jamal|kaho na kaho": {
+  "unsure": true,
+  "entry": 33,
+  "exit": 148,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "amit kumar jatin lalit sonu nigam alka yagnik udit narayan kavita krishnamurthy|bole chudiyan": {
+  "unsure": false,
+  "entry": 43,
+  "exit": 198,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "amit kumar sapna mukherjee|tirchi topiwale 1": {
+  "unsure": false,
+  "entry": 86,
+  "exit": 150,
   "confidence": "high",
   "source": "seed"
  },
@@ -1140,6 +1427,13 @@
   "confidence": "low",
   "source": "seed"
  },
+ "amit trivedi kavita seth amitabh bhattacharya|iktara": {
+  "unsure": false,
+  "entry": 48,
+  "exit": 94,
+  "confidence": "high",
+  "source": "seed"
+ },
  "amit trivedi osman mir|moti veraana": {
   "unsure": true,
   "entry": 69,
@@ -1165,6 +1459,13 @@
   "unsure": true,
   "entry": 29,
   "exit": 83,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "amit trivedi|naina da kya kasoor": {
+  "unsure": true,
+  "entry": 36,
+  "exit": 91,
   "confidence": "low",
   "source": "seed"
  },
@@ -1228,6 +1529,13 @@
   "unsure": false,
   "entry": 41,
   "exit": 93,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "ammy virk b praak|hath chumme": {
+  "unsure": false,
+  "entry": 144,
+  "exit": 183,
   "confidence": "high",
   "source": "seed"
  },
@@ -1343,11 +1651,32 @@
   "confidence": "high",
   "source": "seed"
  },
+ "ammy virk|main suneya": {
+  "unsure": true,
+  "entry": 103,
+  "exit": 144,
+  "confidence": "low",
+  "source": "seed"
+ },
  "ammy virk|mini cooper": {
   "unsure": false,
   "entry": 21,
   "exit": 54,
   "confidence": "high",
+  "source": "seed"
+ },
+ "ammy virk|qismat": {
+  "unsure": true,
+  "entry": 157,
+  "exit": 216,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "ammy virk|taara": {
+  "unsure": true,
+  "entry": 129,
+  "exit": 174,
+  "confidence": "low",
   "source": "seed"
  },
  "ammy virk|wang da naap": {
@@ -1371,6 +1700,27 @@
   "confidence": "low",
   "source": "seed"
  },
+ "amrinder gill shipra goyal kumaar|goreyan nu daffa karo": {
+  "unsure": true,
+  "entry": 62,
+  "exit": 95,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "amrinder gill|akhar": {
+  "unsure": false,
+  "entry": 19,
+  "exit": 59,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "amrinder gill|ashke": {
+  "unsure": true,
+  "entry": 12,
+  "exit": 71,
+  "confidence": "low",
+  "source": "seed"
+ },
  "amrinder gill|heerey with jatinder shah": {
   "unsure": true,
   "entry": 43,
@@ -1385,11 +1735,25 @@
   "confidence": "high",
   "source": "seed"
  },
+ "amrinder gill|supna": {
+  "unsure": false,
+  "entry": 20,
+  "exit": 69,
+  "confidence": "high",
+  "source": "seed"
+ },
  "amrinder gill|vanjhali vaja": {
   "unsure": true,
   "entry": 54,
   "exit": 109,
   "confidence": "low",
+  "source": "seed"
+ },
+ "amrit maan sidhu moose wala|bambiha bole": {
+  "unsure": false,
+  "entry": 157,
+  "exit": 210,
+  "confidence": "high",
   "source": "seed"
  },
  "amrit maan|bamb jatt": {
@@ -1399,11 +1763,25 @@
   "confidence": "high",
   "source": "seed"
  },
+ "amrita kak mika singh|dhinka chika new": {
+  "unsure": false,
+  "entry": 184,
+  "exit": 236,
+  "confidence": "high",
+  "source": "seed"
+ },
  "anand raj anand shweta pandit|kiya kiya": {
   "unsure": true,
   "entry": 83,
   "exit": 152,
   "confidence": "low",
+  "source": "seed"
+ },
+ "anand raj anand|dil de diya hai": {
+  "unsure": false,
+  "entry": 0,
+  "exit": null,
+  "confidence": "high",
   "source": "seed"
  },
  "anand shinde adarsh shinde amit raj|aawaaj wadhav dj": {
@@ -1784,6 +2162,13 @@
   "confidence": "low",
   "source": "seed"
  },
+ "anirudh ravichander badshah|aaluma doluma": {
+  "unsure": true,
+  "entry": 73,
+  "exit": 128,
+  "confidence": "low",
+  "source": "seed"
+ },
  "anirudh ravichander benny dayal sunidhi chauhan|darling dambakku": {
   "unsure": true,
   "entry": 155,
@@ -1859,6 +2244,13 @@
   "entry": 25,
   "exit": 80,
   "confidence": "low",
+  "source": "seed"
+ },
+ "anirudh ravichander irshad kamil|zinda banda": {
+  "unsure": false,
+  "entry": 51,
+  "exit": 108,
+  "confidence": "high",
   "source": "seed"
  },
  "anirudh ravichander jonita gandhi|arabic kuthu halamithi habibo": {
@@ -2137,6 +2529,13 @@
   "confidence": "low",
   "source": "seed"
  },
+ "anjali 99|balam gel na jau": {
+  "unsure": true,
+  "entry": 22,
+  "exit": 77,
+  "confidence": "low",
+  "source": "seed"
+ },
  "anjali raghav dev chouhan|matak matak": {
   "unsure": true,
   "entry": 24,
@@ -2169,6 +2568,20 @@
   "unsure": true,
   "entry": 129,
   "exit": 184,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "ankit tiwari|galliyan": {
+  "unsure": true,
+  "entry": 229,
+  "exit": 294,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "ankit tiwari|sunn raha hai": {
+  "unsure": true,
+  "entry": 57,
+  "exit": 93,
   "confidence": "low",
   "source": "seed"
  },
@@ -2284,11 +2697,25 @@
   "confidence": "low",
   "source": "seed"
  },
+ "anu malik k s chithra|raat ka nasha": {
+  "unsure": false,
+  "entry": 12,
+  "exit": 81,
+  "confidence": "high",
+  "source": "seed"
+ },
  "anu malik kumar sanu udit narayan alka yagnik kavita krishnamurthy|neend churayee meri og": {
   "unsure": false,
   "entry": 18,
   "exit": 96,
   "confidence": "high",
+  "source": "seed"
+ },
+ "anu malik neha kakkar|oonchi hai building 2 0": {
+  "unsure": true,
+  "entry": 17,
+  "exit": 67,
+  "confidence": "low",
   "source": "seed"
  },
  "anuel aa|vuelve": {
@@ -2333,6 +2760,34 @@
   "unsure": false,
   "entry": 5,
   "exit": 61,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "anuradha paudwal kumar sanu|dheere dheere se meri zindagi mein aana og": {
+  "unsure": false,
+  "entry": 0,
+  "exit": null,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "anuradha paudwal kumar sanu|dil hai ke manta nahin": {
+  "unsure": false,
+  "entry": 0,
+  "exit": null,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "anuradha paudwal kumar sanu|main duniya bhula doonga": {
+  "unsure": true,
+  "entry": 111,
+  "exit": 196,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "anuradha paudwal kumar sanu|nazar ke samne": {
+  "unsure": false,
+  "entry": 0,
+  "exit": null,
   "confidence": "high",
   "source": "seed"
  },
@@ -2413,15 +2868,33 @@
   "confidence": "high",
   "source": "seed"
  },
+ "anuv jain ap dhillon|afsos": {
+  "unsure": false,
+  "entry": 50,
+  "exit": 89,
+  "confidence": "high",
+  "source": "seed"
+ },
  "anuv jain|arz kiya hai coke studio bharat": {
   "unsure": false,
-  "entry": 48,
-  "exit": 101,
-  "confidence": "medium",
-  "hook_repeats": 2,
-  "lines": 51,
-  "why": "",
-  "source": "lyrics"
+  "entry": 216,
+  "exit": 292,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "anuv jain|baarishein": {
+  "unsure": true,
+  "entry": 94,
+  "exit": 149,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "anuv jain|husn": {
+  "unsure": false,
+  "entry": 120,
+  "exit": 193,
+  "confidence": "high",
+  "source": "seed"
  },
  "anwar sadath afsal rimi tomy|jillam jillala": {
   "unsure": false,
@@ -2511,6 +2984,20 @@
   "unsure": false,
   "entry": 64,
   "exit": 105,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "ap dhillon gurinder gill money musik|saada pyaar": {
+  "unsure": false,
+  "entry": 52,
+  "exit": 126,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "ap dhillon gurinder gill shinda kahlon gminxr|against all odds": {
+  "unsure": false,
+  "entry": 24,
+  "exit": 97,
   "confidence": "high",
   "source": "seed"
  },
@@ -2696,6 +3183,13 @@
   "confidence": "high",
   "source": "seed"
  },
+ "ap dhillon|wo noor": {
+  "unsure": false,
+  "entry": 21,
+  "exit": 62,
+  "confidence": "high",
+  "source": "seed"
+ },
  "archana udupa j anoop seelin arasu anthare|hey bhai": {
   "unsure": true,
   "entry": 44,
@@ -2752,6 +3246,13 @@
   "confidence": "high",
   "source": "seed"
  },
+ "arijit singh amit trivedi|yeh fitoor mera": {
+  "unsure": false,
+  "entry": 19,
+  "exit": 76,
+  "confidence": "high",
+  "source": "seed"
+ },
  "arijit singh asees kaur|ve maahi arijit singh asees kaur vocals only": {
   "unsure": true,
   "entry": 35,
@@ -2766,10 +3267,73 @@
   "confidence": "low",
   "source": "seed"
  },
+ "arijit singh chinmayi sripada|mast magan": {
+  "unsure": true,
+  "entry": 179,
+  "exit": 221,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "arijit singh harshdeep kaur|zaalima": {
+  "unsure": false,
+  "entry": 227,
+  "exit": 287,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "arijit singh mithoon|tujhe kitna chahne lage": {
+  "unsure": true,
+  "entry": 97,
+  "exit": 150,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "arijit singh neha kakkar meet bros|main tera boyfriend new": {
+  "unsure": true,
+  "entry": 190,
+  "exit": 252,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "arijit singh nikhita gandhi amit trivedi amitabh bhattacharya|qaafirana arijit singh nikhita gandhi vocals only": {
+  "unsure": false,
+  "entry": 23,
+  "exit": 70,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "arijit singh palak muchhal jeet gannguli|dekha hazaro dafaa": {
+  "unsure": true,
+  "entry": 10,
+  "exit": 65,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "arijit singh palak muchhal|chahun main ya naa": {
+  "unsure": true,
+  "entry": 195,
+  "exit": 250,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "arijit singh ram sampath prashant pandey|sajni": {
+  "unsure": false,
+  "entry": 69,
+  "exit": 130,
+  "confidence": "high",
+  "source": "seed"
+ },
  "arijit singh ranajoy bhattacharjee|jiya tui chara": {
   "unsure": true,
   "entry": 77,
   "exit": 132,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "arijit singh sachin jigar amitabh bhattacharya|apna bana le": {
+  "unsure": true,
+  "entry": 22,
+  "exit": 91,
   "confidence": "low",
   "source": "seed"
  },
@@ -2782,6 +3346,20 @@
   "lines": 35,
   "why": "",
   "source": "lyrics"
+ },
+ "arijit singh shadab altamash faridi|lambiyaan si judaiyaan": {
+  "unsure": false,
+  "entry": 83,
+  "exit": 131,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "arijit singh shilpa rao pritam amitabh bhattacharya|tere hawaale": {
+  "unsure": true,
+  "entry": 187,
+  "exit": 222,
+  "confidence": "low",
+  "source": "seed"
  },
  "arijit singh shilpa rao vishal shekhar|ghungroo": {
   "unsure": false,
@@ -2804,11 +3382,32 @@
   "confidence": "low",
   "source": "seed"
  },
+ "arijit singh shreyas puranik siddharth garima|satranga": {
+  "unsure": true,
+  "entry": 121,
+  "exit": 178,
+  "confidence": "low",
+  "source": "seed"
+ },
  "arijit singh swanand kirkire ip singh|lutt putt gaya": {
   "unsure": false,
   "entry": 147,
   "exit": 179,
   "confidence": "high",
+  "source": "seed"
+ },
+ "arijit singh|aaj se teri": {
+  "unsure": true,
+  "entry": 126,
+  "exit": 170,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "arijit singh|haareya": {
+  "unsure": true,
+  "entry": 85,
+  "exit": 147,
+  "confidence": "low",
   "source": "seed"
  },
  "arijit singh|humdard": {
@@ -2836,6 +3435,20 @@
   "unsure": true,
   "entry": 39,
   "exit": 76,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "arijit singh|pachtaoge": {
+  "unsure": true,
+  "entry": 179,
+  "exit": 238,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "arijit singh|tera yaar hoon main": {
+  "unsure": true,
+  "entry": 175,
+  "exit": 253,
   "confidence": "low",
   "source": "seed"
  },
@@ -2936,6 +3549,13 @@
   "confidence": "low",
   "source": "seed"
  },
+ "arko|nazm nazm arko vocals only": {
+  "unsure": false,
+  "entry": 22,
+  "exit": 70,
+  "confidence": "high",
+  "source": "seed"
+ },
  "armaan bedil|ohda viah": {
   "unsure": true,
   "entry": 164,
@@ -2948,6 +3568,13 @@
   "entry": 8,
   "exit": 58,
   "confidence": "high",
+  "source": "seed"
+ },
+ "armaan malik|bol do na zara": {
+  "unsure": true,
+  "entry": 108,
+  "exit": 183,
+  "confidence": "low",
   "source": "seed"
  },
  "armeen musa|bhoy korche": {
@@ -3181,6 +3808,20 @@
   "confidence": "low",
   "source": "seed"
  },
+ "asees kaur stebin ben|tu mile dil khile": {
+  "unsure": true,
+  "entry": 118,
+  "exit": 163,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "ash king jigar saraiya|bandook meri laila": {
+  "unsure": true,
+  "entry": 30,
+  "exit": 85,
+  "confidence": "low",
+  "source": "seed"
+ },
  "ash king kaushik guddu|konya": {
   "unsure": false,
   "entry": 89,
@@ -3241,6 +3882,13 @@
   "unsure": false,
   "entry": 235,
   "exit": 344,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "asha bhosle mohd rafi|abhi na jao chhod kar": {
+  "unsure": false,
+  "entry": 6,
+  "exit": null,
   "confidence": "high",
   "source": "seed"
  },
@@ -3325,6 +3973,13 @@
   "unsure": false,
   "entry": 152,
   "exit": 235,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "asha bhosle|le gayi": {
+  "unsure": false,
+  "entry": 67,
+  "exit": 149,
   "confidence": "high",
   "source": "seed"
  },
@@ -3590,6 +4245,13 @@
   "confidence": "low",
   "source": "seed"
  },
+ "ayushmann khurrana rochak kohli|pani da rang male": {
+  "unsure": false,
+  "entry": 83,
+  "exit": 142,
+  "confidence": "high",
+  "source": "seed"
+ },
  "b ajaneesh loknath aniruddha sastry trilok trivikrama|shivanna anthem": {
   "unsure": false,
   "entry": 98,
@@ -3601,6 +4263,13 @@
   "unsure": false,
   "entry": 46,
   "exit": 94,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "b happie heena|bigho": {
+  "unsure": false,
+  "entry": 10,
+  "exit": 79,
   "confidence": "high",
   "source": "seed"
  },
@@ -3625,6 +4294,20 @@
   "confidence": "low",
   "source": "seed"
  },
+ "b praak divya bhatt|kaun hoyega": {
+  "unsure": false,
+  "entry": 98,
+  "exit": 156,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "b praak gurnazar|dholna": {
+  "unsure": false,
+  "entry": 134,
+  "exit": 199,
+  "confidence": "high",
+  "source": "seed"
+ },
  "b praak happy raikoti jatinder shah|dil diyan gallan": {
   "unsure": true,
   "entry": 54,
@@ -3637,6 +4320,13 @@
   "entry": 15,
   "exit": 85,
   "confidence": "high",
+  "source": "seed"
+ },
+ "b praak jaani|allah de bandeya": {
+  "unsure": true,
+  "entry": 170,
+  "exit": 238,
+  "confidence": "low",
   "source": "seed"
  },
  "b praak jaani|jannat": {
@@ -3688,11 +4378,39 @@
   "confidence": "high",
   "source": "seed"
  },
+ "b praak|filhall": {
+  "unsure": false,
+  "entry": 164,
+  "exit": 207,
+  "confidence": "high",
+  "source": "seed"
+ },
  "b praak|kuch bhi ho jaye": {
   "unsure": true,
   "entry": 104,
   "exit": 163,
   "confidence": "low",
+  "source": "seed"
+ },
+ "b praak|mann bharrya og": {
+  "unsure": true,
+  "entry": 124,
+  "exit": 201,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "b praak|mann bharryaa 2 0": {
+  "unsure": true,
+  "entry": 9,
+  "exit": 62,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "b praak|masstaani": {
+  "unsure": false,
+  "entry": 161,
+  "exit": 227,
+  "confidence": "high",
   "source": "seed"
  },
  "b show rubai riju das barish|kata phutese": {
@@ -3728,6 +4446,13 @@
   "entry": 33,
   "exit": 96,
   "confidence": "low",
+  "source": "seed"
+ },
+ "babbu maan|dil tan pagal hai": {
+  "unsure": false,
+  "entry": 155,
+  "exit": 268,
+  "confidence": "high",
   "source": "seed"
  },
  "babbu maan|kabza": {
@@ -3817,6 +4542,13 @@
   "confidence": "low",
   "source": "seed"
  },
+ "badshah diljit dosanjh aastha gill|proper patola": {
+  "unsure": false,
+  "entry": 16,
+  "exit": 50,
+  "confidence": "high",
+  "source": "seed"
+ },
  "badshah divya kumar nagesh morwekar|chimna": {
   "unsure": false,
   "entry": 34,
@@ -3828,6 +4560,20 @@
   "unsure": true,
   "entry": 10,
   "exit": 65,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "badshah hiten sharvi yadav|banger": {
+  "unsure": false,
+  "entry": 86,
+  "exit": 160,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "badshah karan aujla devika badyal|players": {
+  "unsure": true,
+  "entry": 12,
+  "exit": 87,
   "confidence": "low",
   "source": "seed"
  },
@@ -3859,6 +4605,13 @@
   "confidence": "low",
   "source": "seed"
  },
+ "badshah sunanda sharma|tere naal nachna": {
+  "unsure": false,
+  "entry": 18,
+  "exit": 76,
+  "confidence": "high",
+  "source": "seed"
+ },
  "badshah tulsi kumar abhijeet chandra dixit|sheher ki ladki": {
   "unsure": true,
   "entry": 35,
@@ -3887,10 +4640,24 @@
   "confidence": "high",
   "source": "seed"
  },
+ "badshah|paagal": {
+  "unsure": true,
+  "entry": 9,
+  "exit": 73,
+  "confidence": "low",
+  "source": "seed"
+ },
  "badshah|sanak": {
   "unsure": false,
   "entry": 60,
   "exit": 121,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "badshah|she move it like": {
+  "unsure": false,
+  "entry": 42,
+  "exit": 83,
   "confidence": "high",
   "source": "seed"
  },
@@ -3920,6 +4687,13 @@
   "entry": 19,
   "exit": 109,
   "confidence": "low",
+  "source": "seed"
+ },
+ "bally sagoo|aaja nachle": {
+  "unsure": false,
+  "entry": 189,
+  "exit": 263,
+  "confidence": "high",
   "source": "seed"
  },
  "bally sagoo|gur nalon ishq mitha": {
@@ -3955,28 +4729,29 @@
  },
  "banjaare roni|barsaat": {
   "unsure": false,
-  "entry": 24,
-  "exit": 77,
+  "entry": 69,
+  "exit": 111,
   "confidence": "high",
-  "hook_repeats": 7,
-  "lines": 41,
-  "why": "",
-  "source": "lyrics"
+  "source": "seed"
  },
  "banjaare|bairan": {
   "unsure": false,
-  "entry": 24,
-  "exit": 79,
+  "entry": 6,
+  "exit": 82,
   "confidence": "high",
-  "hook_repeats": 5,
-  "lines": 28,
-  "why": "",
-  "source": "lyrics"
+  "source": "seed"
  },
  "banvari sen|sanwariya seth de de": {
   "unsure": true,
   "entry": 28,
   "exit": 108,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "bappi lahiri anuradha paudwal badshah|tamma tamma again": {
+  "unsure": true,
+  "entry": 9,
+  "exit": 68,
   "confidence": "low",
   "source": "seed"
  },
@@ -4012,6 +4787,13 @@
   "unsure": false,
   "entry": 160,
   "exit": 272,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "barbie maan sidhu moose wala|ajj kal ve": {
+  "unsure": false,
+  "entry": 14,
+  "exit": 47,
   "confidence": "high",
   "source": "seed"
  },
@@ -4078,6 +4860,13 @@
   "confidence": "low",
   "source": "seed"
  },
+ "benny dayal naresh iyer satish chakravarthy aslam blaaze tanvi bhargavi|pappu can t dance": {
+  "unsure": true,
+  "entry": 17,
+  "exit": 83,
+  "confidence": "low",
+  "source": "seed"
+ },
  "benny dayal neeti mohan|party all night": {
   "unsure": false,
   "entry": 128,
@@ -4090,6 +4879,13 @@
   "entry": 145,
   "exit": 177,
   "confidence": "high",
+  "source": "seed"
+ },
+ "benny dayal shreya ghoshal|kaise mujhe": {
+  "unsure": true,
+  "entry": 174,
+  "exit": 213,
+  "confidence": "low",
   "source": "seed"
  },
  "benny dayal|damakku damakku": {
@@ -4211,6 +5007,20 @@
   "confidence": "low",
   "source": "seed"
  },
+ "bilal saeed|12 saal": {
+  "unsure": true,
+  "entry": 75,
+  "exit": 135,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "bilal saeed|teri khair mangdi": {
+  "unsure": false,
+  "entry": 93,
+  "exit": 143,
+  "confidence": "high",
+  "source": "seed"
+ },
  "billie eilish khalid|lovely": {
   "unsure": true,
   "entry": 70,
@@ -4305,11 +5115,25 @@
   "confidence": "low",
   "source": "seed"
  },
+ "bohemia|phir ek tera pyar": {
+  "unsure": true,
+  "entry": 112,
+  "exit": 166,
+  "confidence": "low",
+  "source": "seed"
+ },
  "bombay jayashri|vaseegara": {
   "unsure": true,
   "entry": 87,
   "exit": 172,
   "confidence": "low",
+  "source": "seed"
+ },
+ "bombay jayashri|zara zara": {
+  "unsure": false,
+  "entry": 5,
+  "exit": null,
+  "confidence": "high",
   "source": "seed"
  },
  "boney m|jingle bells": {
@@ -4356,6 +5180,13 @@
   "lines": 24,
   "why": "",
   "source": "lyrics"
+ },
+ "brijesh shandllya swati sharma|banno": {
+  "unsure": false,
+  "entry": 113,
+  "exit": 173,
+  "confidence": "high",
+  "source": "seed"
  },
  "britney spears|hold it against me": {
   "unsure": true,
@@ -4508,6 +5339,13 @@
   "unsure": true,
   "entry": 11,
   "exit": 66,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "caralisa monteiro shafqat amanat ali shankar mahadevan shankar ehsaan loy|mitwa": {
+  "unsure": true,
+  "entry": 53,
+  "exit": 126,
   "confidence": "low",
   "source": "seed"
  },
@@ -4672,6 +5510,13 @@
   "confidence": "high",
   "source": "seed"
  },
+ "chani nattan inderpal moga mad mix|daku": {
+  "unsure": false,
+  "entry": 6,
+  "exit": 45,
+  "confidence": "high",
+  "source": "seed"
+ },
  "chappell roan|good luck babe": {
   "unsure": false,
   "entry": 128,
@@ -4714,10 +5559,45 @@
   "confidence": "high",
   "source": "seed"
  },
+ "cheema y gur sidhu deepak dhillon|alarm": {
+  "unsure": false,
+  "entry": 7,
+  "exit": 49,
+  "confidence": "high",
+  "source": "seed"
+ },
  "cheema y gur sidhu jasmeen akhtar|haji mastan": {
   "unsure": false,
   "entry": 17,
   "exit": 60,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "cheema y gur sidhu|23": {
+  "unsure": false,
+  "entry": 37,
+  "exit": 96,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "cheema y gur sidhu|arhe so jhde": {
+  "unsure": false,
+  "entry": 10,
+  "exit": 64,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "cheema y gur sidhu|avoid": {
+  "unsure": false,
+  "entry": 9,
+  "exit": 78,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "cheema y gur sidhu|away": {
+  "unsure": false,
+  "entry": 46,
+  "exit": 115,
   "confidence": "high",
   "source": "seed"
  },
@@ -4853,6 +5733,13 @@
   "entry": 94,
   "exit": 149,
   "confidence": "low",
+  "source": "seed"
+ },
+ "chirag pehchan mangal singh|rail gaddi og": {
+  "unsure": false,
+  "entry": 29,
+  "exit": 62,
+  "confidence": "high",
   "source": "seed"
  },
  "chris brown|turn up the music": {
@@ -5089,6 +5976,13 @@
   "confidence": "high",
   "source": "seed"
  },
+ "daler mehndi ranina reddy|banthi poola janaki": {
+  "unsure": false,
+  "entry": 116,
+  "exit": 172,
+  "confidence": "high",
+  "source": "seed"
+ },
  "daler mehndi sudesh bhosle|na na na re": {
   "unsure": false,
   "entry": 153,
@@ -5135,6 +6029,13 @@
   "unsure": false,
   "entry": 71,
   "exit": 145,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "daler mehndi|tunak tunak tun": {
+  "unsure": false,
+  "entry": 26,
+  "exit": 201,
   "confidence": "high",
   "source": "seed"
  },
@@ -5225,6 +6126,13 @@
   "confidence": "low",
   "source": "seed"
  },
+ "dc madana sapna choudhary|teri aakhya ka yo kajal": {
+  "unsure": false,
+  "entry": 7,
+  "exit": 83,
+  "confidence": "high",
+  "source": "seed"
+ },
  "dean martin|let it snow let it snow let it snow": {
   "unsure": true,
   "entry": 21,
@@ -5237,6 +6145,13 @@
   "entry": 64,
   "exit": 115,
   "confidence": "high",
+  "source": "seed"
+ },
+ "deep money|aaj di raat": {
+  "unsure": true,
+  "entry": 73,
+  "exit": 113,
+  "confidence": "low",
   "source": "seed"
  },
  "deep13bhai|jaani chor": {
@@ -5355,6 +6270,13 @@
   "unsure": false,
   "entry": 24,
   "exit": 80,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "dev negi vayu tanishk bagchi rap by pravesh mallick shraddha pandit pawni pandey puneet sharma|sweety tera drama": {
+  "unsure": false,
+  "entry": 14,
+  "exit": 72,
   "confidence": "high",
   "source": "seed"
  },
@@ -5876,6 +6798,13 @@
   "confidence": "low",
   "source": "seed"
  },
+ "diljit dosanjh|pagal": {
+  "unsure": false,
+  "entry": 176,
+  "exit": 212,
+  "confidence": "high",
+  "source": "seed"
+ },
  "diljit dosanjh|patiala peg": {
   "unsure": false,
   "entry": 82,
@@ -6002,6 +6931,13 @@
   "confidence": "low",
   "source": "seed"
  },
+ "divine dub sharma|azadi": {
+  "unsure": true,
+  "entry": 8,
+  "exit": 63,
+  "confidence": "low",
+  "source": "seed"
+ },
  "divine karan aujla|100 million": {
   "unsure": false,
   "entry": 14,
@@ -6021,6 +6957,20 @@
   "entry": 16,
   "exit": 80,
   "confidence": "low",
+  "source": "seed"
+ },
+ "divine|3 59": {
+  "unsure": false,
+  "entry": 143,
+  "exit": 198,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "divine|baazigar": {
+  "unsure": false,
+  "entry": 9,
+  "exit": 70,
+  "confidence": "high",
   "source": "seed"
  },
  "divya kumar|raavana": {
@@ -6063,6 +7013,13 @@
   "entry": 106,
   "exit": 208,
   "confidence": "high",
+  "source": "seed"
+ },
+ "dj snake lil jon|turn down for what": {
+  "unsure": true,
+  "entry": 11,
+  "exit": 66,
+  "confidence": "low",
   "source": "seed"
  },
  "dj snake selena gomez ozuna cardi b|taki taki": {
@@ -6490,10 +7447,38 @@
   "confidence": "low",
   "source": "seed"
  },
+ "emiway bantai thoratt|boht hard": {
+  "unsure": true,
+  "entry": 67,
+  "exit": 122,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "emiway bantai|aur bantai": {
+  "unsure": true,
+  "entry": 141,
+  "exit": 196,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "emiway bantai|beta karta rap": {
+  "unsure": true,
+  "entry": 86,
+  "exit": 141,
+  "confidence": "low",
+  "source": "seed"
+ },
  "emon chowdhury hashim mahmud|baaji": {
   "unsure": true,
   "entry": 102,
   "exit": 166,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "falak shabbir|ijazat revamped": {
+  "unsure": true,
+  "entry": 72,
+  "exit": 132,
   "confidence": "low",
   "source": "seed"
  },
@@ -6516,6 +7501,13 @@
   "entry": 29,
   "exit": 104,
   "confidence": "low",
+  "source": "seed"
+ },
+ "falguni pathak|aayee pardes se": {
+  "unsure": false,
+  "entry": 157,
+  "exit": 244,
+  "confidence": "high",
   "source": "seed"
  },
  "falguni pathak|bichhuda bichhuda": {
@@ -6756,6 +7748,13 @@
   "confidence": "low",
   "source": "seed"
  },
+ "gaman santhal|bajar aapda baap nu": {
+  "unsure": true,
+  "entry": 154,
+  "exit": 219,
+  "confidence": "low",
+  "source": "seed"
+ },
  "gaman santhal|kahani": {
   "unsure": true,
   "entry": 159,
@@ -6983,6 +7982,27 @@
   "confidence": "high",
   "source": "seed"
  },
+ "gippy grewal dr zeus|hello hello": {
+  "unsure": false,
+  "entry": 83,
+  "exit": 145,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "gippy grewal happy raikoti avvy sra|jatt nuu chudail takri": {
+  "unsure": true,
+  "entry": 23,
+  "exit": 87,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "gippy grewal jasmine sandlas sagar hunny bunny|90 90 nabbe nabbe": {
+  "unsure": false,
+  "entry": 47,
+  "exit": 106,
+  "confidence": "high",
+  "source": "seed"
+ },
  "gippy grewal karan aujla proof|ask them": {
   "unsure": false,
   "entry": 131,
@@ -6995,6 +8015,13 @@
   "entry": 35,
   "exit": 96,
   "confidence": "high",
+  "source": "seed"
+ },
+ "gippy grewal mannat noor|bhangra pa laiye": {
+  "unsure": true,
+  "entry": 41,
+  "exit": 96,
+  "confidence": "low",
   "source": "seed"
  },
  "gippy grewal sunanda sharma jatinder shah|locket": {
@@ -7179,10 +8206,24 @@
   "confidence": "low",
   "source": "seed"
  },
+ "gur sidhu gurlez akhtar kaptaan|ainka": {
+  "unsure": false,
+  "entry": 33,
+  "exit": 87,
+  "confidence": "high",
+  "source": "seed"
+ },
  "gur sidhu jassa dhillon|yaraane": {
   "unsure": true,
   "entry": 64,
   "exit": 119,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "gur sidhu|afterimage": {
+  "unsure": true,
+  "entry": 70,
+  "exit": 131,
   "confidence": "low",
   "source": "seed"
  },
@@ -7204,6 +8245,13 @@
   "unsure": false,
   "entry": 48,
   "exit": 113,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "guri|dooriyan": {
+  "unsure": false,
+  "entry": 40,
+  "exit": 84,
   "confidence": "high",
   "source": "seed"
  },
@@ -7233,6 +8281,13 @@
   "entry": 74,
   "exit": 120,
   "confidence": "high",
+  "source": "seed"
+ },
+ "gurnam bhullar|fakira": {
+  "unsure": true,
+  "entry": 104,
+  "exit": 164,
+  "confidence": "low",
   "source": "seed"
  },
  "guru randhawa arjun|suit": {
@@ -7326,6 +8381,20 @@
   "confidence": "high",
   "source": "seed"
  },
+ "guru randhawa millind gaba|yaar mod do": {
+  "unsure": true,
+  "entry": 139,
+  "exit": 197,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "guru randhawa neeti mohan|kaun nachdi": {
+  "unsure": true,
+  "entry": 13,
+  "exit": 68,
+  "confidence": "low",
+  "source": "seed"
+ },
  "guru randhawa neha kakkar|morni banke": {
   "unsure": true,
   "entry": 10,
@@ -7333,10 +8402,24 @@
   "confidence": "low",
   "source": "seed"
  },
+ "guru randhawa rajat nagpal|taare": {
+  "unsure": false,
+  "entry": 83,
+  "exit": 150,
+  "confidence": "high",
+  "source": "seed"
+ },
  "guru randhawa tanishk bagchi nikhita gandhi|naach meri rani": {
   "unsure": true,
   "entry": 36,
   "exit": 91,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "guru randhawa tulsi kumar|lagdi lahore di": {
+  "unsure": true,
+  "entry": 11,
+  "exit": 66,
   "confidence": "low",
   "source": "seed"
  },
@@ -7429,6 +8512,13 @@
   "entry": 122,
   "exit": 165,
   "confidence": "high",
+  "source": "seed"
+ },
+ "hamza malik zain zohaib|alfaaz vocals": {
+  "unsure": true,
+  "entry": 36,
+  "exit": 97,
+  "confidence": "low",
   "source": "seed"
  },
  "hans raj hans|dil chori sada ho gaya og": {
@@ -7588,6 +8678,13 @@
   "confidence": "low",
   "source": "seed"
  },
+ "harish verma|ikk vaari hor soch lae": {
+  "unsure": false,
+  "entry": 141,
+  "exit": 200,
+  "confidence": "high",
+  "source": "seed"
+ },
  "harjeet deewana ashu twinkle|olha mein patola": {
   "unsure": true,
   "entry": 12,
@@ -7635,6 +8732,20 @@
   "entry": 24,
   "exit": 113,
   "confidence": "low",
+  "source": "seed"
+ },
+ "harrdy sandhu b praak jaani|yaarr ni milyaa": {
+  "unsure": true,
+  "entry": 29,
+  "exit": 105,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "harrdy sandhu b praak|joker": {
+  "unsure": false,
+  "entry": 51,
+  "exit": 102,
+  "confidence": "high",
   "source": "seed"
  },
  "harrdy sandhu bharath|stuck on you": {
@@ -7777,6 +8888,13 @@
   "confidence": "low",
   "source": "seed"
  },
+ "harshavardhan rameshwar|abrar s entry jamal kudu": {
+  "unsure": false,
+  "entry": 48,
+  "exit": 84,
+  "confidence": "high",
+  "source": "seed"
+ },
  "harshavardhan wavre anandi joshi amitraj|dhaaga dhaaga": {
   "unsure": true,
   "entry": 117,
@@ -7903,10 +9021,24 @@
   "confidence": "high",
   "source": "seed"
  },
+ "himesh reshammiya rahat fateh ali khan krishna|main jahaan rahoon": {
+  "unsure": true,
+  "entry": 165,
+  "exit": 228,
+  "confidence": "low",
+  "source": "seed"
+ },
  "himesh reshammiya shreya ghoshal|chalao na naino se": {
   "unsure": true,
   "entry": 36,
   "exit": 90,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "himesh reshammiya sreerama chandra|haal e dil male": {
+  "unsure": true,
+  "entry": 107,
+  "exit": 150,
   "confidence": "low",
   "source": "seed"
  },
@@ -8434,6 +9566,13 @@
   "confidence": "low",
   "source": "seed"
  },
+ "jal mithoon atif aslam|aadat": {
+  "unsure": false,
+  "entry": 0,
+  "exit": null,
+  "confidence": "high",
+  "source": "seed"
+ },
  "jalal khan|nachan de": {
   "unsure": true,
   "entry": 18,
@@ -8500,6 +9639,13 @@
   "confidence": "low",
   "source": "seed"
  },
+ "jasleen royal b praak|ranjha": {
+  "unsure": true,
+  "entry": 143,
+  "exit": 204,
+  "confidence": "low",
+  "source": "seed"
+ },
  "jasleen royal harshdeep kaur siddharth mahadevan|nachde ne saare": {
   "unsure": true,
   "entry": 22,
@@ -8507,10 +9653,24 @@
   "confidence": "low",
   "source": "seed"
  },
+ "jasleen royal prateek kuhad|kho gaye hum kahan jasleen royal vocals only": {
+  "unsure": true,
+  "entry": 22,
+  "exit": 55,
+  "confidence": "low",
+  "source": "seed"
+ },
  "jasleen royal siddharth amit bhavsar parth bharat thakkar|mann melo": {
   "unsure": true,
   "entry": 82,
   "exit": 137,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "jasleen royal|din shagna da": {
+  "unsure": true,
+  "entry": 22,
+  "exit": 75,
   "confidence": "low",
   "source": "seed"
  },
@@ -8533,6 +9693,13 @@
   "entry": 7,
   "exit": 76,
   "confidence": "low",
+  "source": "seed"
+ },
+ "jasmine sandlas|baddal": {
+  "unsure": false,
+  "entry": 96,
+  "exit": 170,
+  "confidence": "high",
   "source": "seed"
  },
  "jasmine sandlas|patt lai geya": {
@@ -8717,6 +9884,13 @@
   "confidence": "high",
   "source": "seed"
  },
+ "jassie gill|dill tutda": {
+  "unsure": false,
+  "entry": 42,
+  "exit": 81,
+  "confidence": "high",
+  "source": "seed"
+ },
  "jassie gill|gabbroo": {
   "unsure": false,
   "entry": 43,
@@ -8787,6 +9961,34 @@
   "confidence": "low",
   "source": "seed"
  },
+ "jatin lalit abhijeet alka yagnik|aaj hai sagai with dialogue": {
+  "unsure": true,
+  "entry": 127,
+  "exit": 210,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "jatin lalit abhijeet alka yagnik|aur kya": {
+  "unsure": false,
+  "entry": 69,
+  "exit": 171,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "jatin lalit alka yagnik kumar sanu|aana mere pyar ko": {
+  "unsure": true,
+  "entry": 12,
+  "exit": 118,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "jatin lalit asha bhosle udit narayan|ajnabi mujhko itna bata": {
+  "unsure": true,
+  "entry": 85,
+  "exit": 165,
+  "confidence": "low",
+  "source": "seed"
+ },
  "jatin lalit kavita krishnamurthy udit narayan alka yagnik|koi mil gaya": {
   "unsure": true,
   "entry": 62,
@@ -8808,6 +10010,34 @@
   "confidence": "high",
   "source": "seed"
  },
+ "jatin lalit kumar sanu|ae kash ke hum": {
+  "unsure": true,
+  "entry": 34,
+  "exit": 119,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "jatin lalit lata mangeshkar udit narayan|humko humise chura lo": {
+  "unsure": true,
+  "entry": 68,
+  "exit": 147,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "jatin lalit shaan kailash kher prasoon joshi|chand sifarish": {
+  "unsure": false,
+  "entry": 22,
+  "exit": 63,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "jatin lalit udit narayan alka yagnik|kuch kuch hota hai": {
+  "unsure": true,
+  "entry": 29,
+  "exit": 108,
+  "confidence": "low",
+  "source": "seed"
+ },
  "jatin lalit udit narayan alka yagnik|yeh ladka hai allah": {
   "unsure": false,
   "entry": 74,
@@ -8822,6 +10052,27 @@
   "confidence": "high",
   "source": "seed"
  },
+ "javed ali kailash kher|arziyan": {
+  "unsure": true,
+  "entry": 50,
+  "exit": 104,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "javed ali keerthi sagathia pooja av a r rahman|tum tak": {
+  "unsure": true,
+  "entry": 177,
+  "exit": 223,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "javed ali sonu nigam|guzarish": {
+  "unsure": true,
+  "entry": 111,
+  "exit": 172,
+  "confidence": "low",
+  "source": "seed"
+ },
  "javed ali|nee kannu neeli samudram": {
   "unsure": true,
   "entry": 133,
@@ -8833,6 +10084,20 @@
   "unsure": true,
   "entry": 197,
   "exit": 250,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "javed mohsin aaman trikha dee mc danish sabri|bande mein dum hai": {
+  "unsure": true,
+  "entry": 52,
+  "exit": 90,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "jawad ahmed sharib toshi arijit singh shreya ghoshal|samjhawan": {
+  "unsure": true,
+  "entry": 95,
+  "exit": 162,
   "confidence": "low",
   "source": "seed"
  },
@@ -8885,11 +10150,25 @@
   "confidence": "high",
   "source": "seed"
  },
+ "jazzy b mahi sharma kaptaan black virus|already sohni": {
+  "unsure": false,
+  "entry": 56,
+  "exit": 133,
+  "confidence": "high",
+  "source": "seed"
+ },
  "jazzy b|jawani": {
   "unsure": false,
   "entry": 86,
   "exit": 186,
   "confidence": "high",
+  "source": "seed"
+ },
+ "jazzy b|rambo": {
+  "unsure": true,
+  "entry": 15,
+  "exit": 73,
+  "confidence": "low",
   "source": "seed"
  },
  "jazzy b|tera roop": {
@@ -8917,6 +10196,13 @@
   "unsure": false,
   "entry": 114,
   "exit": 166,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "jeet gannguli arijit singh rashmi virag|muskurane": {
+  "unsure": false,
+  "entry": 21,
+  "exit": 54,
   "confidence": "high",
   "source": "seed"
  },
@@ -8973,6 +10259,13 @@
   "unsure": false,
   "entry": 138,
   "exit": 187,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "jennifer lopez|on the floor": {
+  "unsure": false,
+  "entry": 60,
+  "exit": 115,
   "confidence": "high",
   "source": "seed"
  },
@@ -9330,6 +10623,13 @@
   "confidence": "low",
   "source": "seed"
  },
+ "kailash kher naresh kamath paresh kamath|piya ghar aavenge": {
+  "unsure": true,
+  "entry": 79,
+  "exit": 148,
+  "confidence": "low",
+  "source": "seed"
+ },
  "kailash kher naresh kamath paresh kamath|teri deewani": {
   "unsure": true,
   "entry": 138,
@@ -9358,10 +10658,24 @@
   "confidence": "low",
   "source": "seed"
  },
+ "kailash kher vishal shekhar|allah ke bande": {
+  "unsure": false,
+  "entry": 19,
+  "exit": 130,
+  "confidence": "high",
+  "source": "seed"
+ },
  "kailash kher yogaraj bhat|ekka raja rani": {
   "unsure": true,
   "entry": 150,
   "exit": 205,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "kailash kher|ya rabba": {
+  "unsure": true,
+  "entry": 140,
+  "exit": 206,
   "confidence": "low",
   "source": "seed"
  },
@@ -9386,10 +10700,24 @@
   "confidence": "high",
   "source": "seed"
  },
+ "kaka|keh len de": {
+  "unsure": true,
+  "entry": 73,
+  "exit": 119,
+  "confidence": "low",
+  "source": "seed"
+ },
  "kaka|libaas": {
   "unsure": false,
   "entry": 49,
   "exit": 84,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "kaka|temporary pyar": {
+  "unsure": false,
+  "entry": 12,
+  "exit": 54,
   "confidence": "high",
   "source": "seed"
  },
@@ -9456,11 +10784,46 @@
   "confidence": "low",
   "source": "seed"
  },
+ "kamal khan vishal shekhar|ishq sufiyana": {
+  "unsure": true,
+  "entry": 87,
+  "exit": 159,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "kamal khan|awaaz": {
+  "unsure": false,
+  "entry": 64,
+  "exit": 95,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "kamal khan|dil de varke": {
+  "unsure": true,
+  "entry": 76,
+  "exit": 129,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "kamal khan|ishq sufiyana male": {
+  "unsure": false,
+  "entry": 114,
+  "exit": 158,
+  "confidence": "high",
+  "source": "seed"
+ },
  "kanchan amit kumar|laila o laila og": {
   "unsure": true,
   "entry": 31,
   "exit": 105,
   "confidence": "low",
+  "source": "seed"
+ },
+ "kanika kapoor meet bros anjjan|chittiyaan kalaiyaan": {
+  "unsure": false,
+  "entry": 159,
+  "exit": 191,
+  "confidence": "high",
   "source": "seed"
  },
  "kanu patel|maa ne panche te garba": {
@@ -9503,6 +10866,13 @@
   "entry": 43,
   "exit": 129,
   "confidence": "high",
+  "source": "seed"
+ },
+ "kapil kapilan airaa udupi poornachandra tejaswi s v|benki song": {
+  "unsure": true,
+  "entry": 94,
+  "exit": 149,
+  "confidence": "low",
   "source": "seed"
  },
  "kapil kapilan chinmayi sripada b ajaneesh loknath pramod maravanthe|onde ondu sala": {
@@ -9554,6 +10924,13 @@
   "confidence": "low",
   "source": "seed"
  },
+ "karan aujla ikky|7 7 magnitude": {
+  "unsure": false,
+  "entry": 90,
+  "exit": 158,
+  "confidence": "high",
+  "source": "seed"
+ },
  "karan aujla ikky|at peace": {
   "unsure": false,
   "entry": 35,
@@ -9564,10 +10941,24 @@
   "why": "",
   "source": "lyrics"
  },
+ "karan aujla ikky|boyfriend": {
+  "unsure": false,
+  "entry": 60,
+  "exit": 130,
+  "confidence": "high",
+  "source": "seed"
+ },
  "karan aujla ikky|daytona": {
   "unsure": false,
   "entry": 80,
   "exit": 136,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "karan aujla ikky|fallin apart": {
+  "unsure": false,
+  "entry": 96,
+  "exit": 163,
   "confidence": "high",
   "source": "seed"
  },
@@ -9620,10 +11011,24 @@
   "confidence": "high",
   "source": "seed"
  },
+ "karan aujla mxrci|5 7": {
+  "unsure": true,
+  "entry": 22,
+  "exit": 56,
+  "confidence": "low",
+  "source": "seed"
+ },
  "karan aujla mxrci|ashke": {
   "unsure": true,
   "entry": 106,
   "exit": 164,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "karan aujla mxrci|aujla szn": {
+  "unsure": true,
+  "entry": 44,
+  "exit": 113,
   "confidence": "low",
   "source": "seed"
  },
@@ -9695,6 +11100,13 @@
   "unsure": false,
   "entry": 19,
   "exit": 49,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "karan aujla|chithiyaan": {
+  "unsure": false,
+  "entry": 113,
+  "exit": 183,
   "confidence": "high",
   "source": "seed"
  },
@@ -9909,6 +11321,13 @@
   "entry": 142,
   "exit": 207,
   "confidence": "low",
+  "source": "seed"
+ },
+ "kavita krishnamurthy|hawa hawai og": {
+  "unsure": false,
+  "entry": 91,
+  "exit": 126,
+  "confidence": "high",
   "source": "seed"
  },
  "kavita krishnamurthy|mera piya ghar aaya": {
@@ -10806,6 +12225,13 @@
   "confidence": "low",
   "source": "seed"
  },
+ "kishore kumar asha bhosle|yeh raaten yeh mausam": {
+  "unsure": false,
+  "entry": 5,
+  "exit": null,
+  "confidence": "high",
+  "source": "seed"
+ },
  "kishore kumar gulshan bawra r d burman bhupinder singh sapan chakraborty|pyar hamen kis mod pe": {
   "unsure": false,
   "entry": 287,
@@ -10883,6 +12309,13 @@
   "confidence": "high",
   "source": "seed"
  },
+ "kishore kumar|chingari koi bhadke": {
+  "unsure": false,
+  "entry": 0,
+  "exit": null,
+  "confidence": "high",
+  "source": "seed"
+ },
  "kishore kumar|de de pyar de": {
   "unsure": false,
   "entry": 172,
@@ -10932,6 +12365,20 @@
   "confidence": "high",
   "source": "seed"
  },
+ "kishore kumar|mere mehboob qayamat hogi chill trap": {
+  "unsure": true,
+  "entry": 30,
+  "exit": 115,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "kishore kumar|mere naina sawan bhadon": {
+  "unsure": false,
+  "entry": 4,
+  "exit": null,
+  "confidence": "high",
+  "source": "seed"
+ },
  "kishore kumar|mere samnewali khidki mein": {
   "unsure": false,
   "entry": 32,
@@ -10947,6 +12394,13 @@
   "source": "seed"
  },
  "kishore kumar|o mere dil ke chain": {
+  "unsure": false,
+  "entry": 0,
+  "exit": null,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "kishore kumar|o saathi re tere bina bhi kya jeena": {
   "unsure": false,
   "entry": 0,
   "exit": null,
@@ -11044,6 +12498,20 @@
   "confidence": "high",
   "source": "seed"
  },
+ "kk pritam|dil ibaadat": {
+  "unsure": true,
+  "entry": 145,
+  "exit": 219,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "kk pritam|haan tu hain": {
+  "unsure": true,
+  "entry": 128,
+  "exit": 198,
+  "confidence": "low",
+  "source": "seed"
+ },
  "kk pritam|tujhe sochta hoon": {
   "unsure": true,
   "entry": 167,
@@ -11072,10 +12540,38 @@
   "confidence": "high",
   "source": "seed"
  },
+ "kk vishal shekhar|ajab si": {
+  "unsure": true,
+  "entry": 63,
+  "exit": 134,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "kk|beete lamhein": {
+  "unsure": true,
+  "entry": 85,
+  "exit": 164,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "kk|kya mujhe pyar hai": {
+  "unsure": false,
+  "entry": 177,
+  "exit": 226,
+  "confidence": "high",
+  "source": "seed"
+ },
  "kk|labon ko": {
   "unsure": true,
   "entry": 128,
   "exit": 204,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "kk|tu jo mila": {
+  "unsure": true,
+  "entry": 99,
+  "exit": 154,
   "confidence": "low",
   "source": "seed"
  },
@@ -11163,6 +12659,13 @@
   "confidence": "high",
   "source": "seed"
  },
+ "kulwinder billa shivjot|palazzo": {
+  "unsure": false,
+  "entry": 61,
+  "exit": 111,
+  "confidence": "high",
+  "source": "seed"
+ },
  "kulwinder billa|time table": {
   "unsure": true,
   "entry": 200,
@@ -11184,11 +12687,25 @@
   "confidence": "low",
   "source": "seed"
  },
+ "kumar sanu alka yagnik|ek dil hai": {
+  "unsure": false,
+  "entry": 142,
+  "exit": 213,
+  "confidence": "high",
+  "source": "seed"
+ },
  "kumar sanu alka yagnik|ghoonghat ki aadh se": {
   "unsure": false,
   "entry": 180,
   "exit": 235,
   "confidence": "high",
+  "source": "seed"
+ },
+ "kumar sanu alka yagnik|mera dil bhi kitna pagal hai": {
+  "unsure": true,
+  "entry": 17,
+  "exit": 93,
+  "confidence": "low",
   "source": "seed"
  },
  "kumar sanu alka yagnik|mujhse mohabbat ka": {
@@ -11212,11 +12729,25 @@
   "confidence": "low",
   "source": "seed"
  },
+ "kumar sanu kavita krishnamurthy|aankhon ki gustakhiyan": {
+  "unsure": false,
+  "entry": 0,
+  "exit": null,
+  "confidence": "high",
+  "source": "seed"
+ },
  "kumar sanu sadhana sargam|jab koi baat bigad jaye": {
   "unsure": true,
   "entry": 91,
   "exit": 207,
   "confidence": "low",
+  "source": "seed"
+ },
+ "kumar sanu|ek ladki ko dekha og": {
+  "unsure": false,
+  "entry": 5,
+  "exit": null,
+  "confidence": "high",
   "source": "seed"
  },
  "kumar sanu|ek sanam chahiye aashiqui ke liye": {
@@ -11324,6 +12855,13 @@
   "confidence": "high",
   "source": "seed"
  },
+ "lady gaga|aura": {
+  "unsure": true,
+  "entry": 127,
+  "exit": 182,
+  "confidence": "low",
+  "source": "seed"
+ },
  "lady gaga|born this way": {
   "unsure": false,
   "entry": 181,
@@ -11336,6 +12874,13 @@
   "entry": 23,
   "exit": 89,
   "confidence": "high",
+  "source": "seed"
+ },
+ "lagnajita chakraborty|36 24 36": {
+  "unsure": true,
+  "entry": 23,
+  "exit": 59,
+  "confidence": "low",
   "source": "seed"
  },
  "lata mangeshkar anand bakshi|mere hathon men nau nau churiyan": {
@@ -11366,10 +12911,24 @@
   "confidence": "high",
   "source": "seed"
  },
+ "lata mangeshkar kishore kumar|dekha ek khwab": {
+  "unsure": false,
+  "entry": 0,
+  "exit": null,
+  "confidence": "high",
+  "source": "seed"
+ },
  "lata mangeshkar kishore kumar|ho pardesia": {
   "unsure": false,
   "entry": 95,
   "exit": 199,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "lata mangeshkar kishore kumar|jai jai shiv shankar": {
+  "unsure": false,
+  "entry": 31,
+  "exit": 115,
   "confidence": "high",
   "source": "seed"
  },
@@ -11380,9 +12939,30 @@
   "confidence": "high",
   "source": "seed"
  },
+ "lata mangeshkar kishore kumar|kora kagaz tha yeh man mera": {
+  "unsure": false,
+  "entry": 5,
+  "exit": null,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "lata mangeshkar kishore kumar|tere bina zindagi se": {
+  "unsure": true,
+  "entry": 28,
+  "exit": 113,
+  "confidence": "low",
+  "source": "seed"
+ },
  "lata mangeshkar kishore kumar|tere mere milan ki yeh raina": {
   "unsure": false,
   "entry": 15,
+  "exit": null,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "lata mangeshkar kumar sanu|tujhe dekha to": {
+  "unsure": false,
+  "entry": 5,
   "exit": null,
   "confidence": "high",
   "source": "seed"
@@ -11399,6 +12979,20 @@
   "entry": 36,
   "exit": 104,
   "confidence": "low",
+  "source": "seed"
+ },
+ "lata mangeshkar mukesh|ek pyar ka naghma hai": {
+  "unsure": false,
+  "entry": 0,
+  "exit": null,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "lata mangeshkar roop kumar rathod|tere liye": {
+  "unsure": false,
+  "entry": 0,
+  "exit": null,
+  "confidence": "high",
   "source": "seed"
  },
  "lata mangeshkar s p balasubrahmanyam|didi tera devar deewana": {
@@ -11457,11 +13051,32 @@
   "confidence": "low",
   "source": "seed"
  },
+ "lata mangeshkar sonu nigam|do pal": {
+  "unsure": false,
+  "entry": 0,
+  "exit": null,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "lata mangeshkar udit narayan|are re are": {
+  "unsure": false,
+  "entry": 122,
+  "exit": 201,
+  "confidence": "high",
+  "source": "seed"
+ },
  "lata mangeshkar udit narayan|dil to pagal hai": {
   "unsure": false,
   "entry": 116,
   "exit": 174,
   "confidence": "high",
+  "source": "seed"
+ },
+ "lata mangeshkar udit narayan|ho gaya hai tujhko to pyar sajna": {
+  "unsure": true,
+  "entry": 42,
+  "exit": 127,
+  "confidence": "low",
   "source": "seed"
  },
  "lata mangeshkar udit narayan|koi ladki hai": {
@@ -11475,6 +13090,20 @@
   "unsure": true,
   "entry": 32,
   "exit": 99,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "lata mangeshkar|aap ki nazron ne samjha": {
+  "unsure": false,
+  "entry": 0,
+  "exit": null,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "lata mangeshkar|chhod de sari duniya": {
+  "unsure": true,
+  "entry": 44,
+  "exit": 129,
   "confidence": "low",
   "source": "seed"
  },
@@ -11525,6 +13154,27 @@
   "entry": 287,
   "exit": 372,
   "confidence": "low",
+  "source": "seed"
+ },
+ "lata mangeshkar|solah baras ki bali umar": {
+  "unsure": true,
+  "entry": 162,
+  "exit": 247,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "lata mangeshkar|tujhse naraz nahin zindagi female vocals": {
+  "unsure": true,
+  "entry": 29,
+  "exit": 114,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "lehmber hussainpuri|sadi gali": {
+  "unsure": false,
+  "entry": 16,
+  "exit": 207,
+  "confidence": "high",
   "source": "seed"
  },
  "lekhraj|banna ri mehfil": {
@@ -11646,6 +13296,20 @@
   "confidence": "low",
   "source": "seed"
  },
+ "lucky ali ramya|na tum jano na hum": {
+  "unsure": true,
+  "entry": 139,
+  "exit": 226,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "lucky ali|o sanam": {
+  "unsure": false,
+  "entry": 0,
+  "exit": null,
+  "confidence": "high",
+  "source": "seed"
+ },
  "luipa|churi cham cham": {
   "unsure": true,
   "entry": 126,
@@ -11681,6 +13345,13 @@
   "confidence": "high",
   "source": "seed"
  },
+ "m m keeravani mathangi|agni skalana": {
+  "unsure": true,
+  "entry": 129,
+  "exit": 168,
+  "confidence": "low",
+  "source": "seed"
+ },
  "m m manasi malavika simha mm monisha|cinema choopistha mama": {
   "unsure": true,
   "entry": 160,
@@ -11693,6 +13364,13 @@
   "entry": 30,
   "exit": 85,
   "confidence": "low",
+  "source": "seed"
+ },
+ "maahi|bandook": {
+  "unsure": false,
+  "entry": 104,
+  "exit": 139,
+  "confidence": "high",
   "source": "seed"
  },
  "macklemore ryan lewis|can t hold us": {
@@ -11716,6 +13394,13 @@
   "confidence": "high",
   "source": "seed"
  },
+ "madhur sharma moin er|andaaz e karam": {
+  "unsure": false,
+  "entry": 57,
+  "exit": 107,
+  "confidence": "high",
+  "source": "seed"
+ },
  "magic|rude": {
   "unsure": false,
   "entry": 33,
@@ -11728,6 +13413,20 @@
   "entry": 17,
   "exit": 88,
   "confidence": "low",
+  "source": "seed"
+ },
+ "mahalakshmi iyer rahat fateh ali khan|bol na halke halke": {
+  "unsure": true,
+  "entry": 21,
+  "exit": 84,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "mahalakshmi iyer shaan shankar mahadevan shankar ehsaan loy|rock n roll soniye": {
+  "unsure": false,
+  "entry": 28,
+  "exit": 81,
+  "confidence": "high",
   "source": "seed"
  },
  "mahalaxmi iyer kalishankar|jhil jhil jhilmil jhamela": {
@@ -11856,11 +13555,39 @@
   "confidence": "low",
   "source": "seed"
  },
+ "mamta sharma javed ali|tinku jiya": {
+  "unsure": false,
+  "entry": 60,
+  "exit": 129,
+  "confidence": "high",
+  "source": "seed"
+ },
  "mamta sharma kushi murali|kevvu keka": {
   "unsure": false,
   "entry": 184,
   "exit": 220,
   "confidence": "high",
+  "source": "seed"
+ },
+ "mamta sharma sarosh sami sajid wajid|aa re pritam pyaare": {
+  "unsure": true,
+  "entry": 83,
+  "exit": 138,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "mamta sharma sukhwinder singh|anarkali disco chali": {
+  "unsure": true,
+  "entry": 202,
+  "exit": 278,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "mamta singh|balam chhoto so": {
+  "unsure": true,
+  "entry": 25,
+  "exit": 140,
+  "confidence": "low",
   "source": "seed"
  },
  "mamta singh|chand chadyo gignar": {
@@ -11947,6 +13674,13 @@
   "confidence": "low",
   "source": "seed"
  },
+ "maninder buttar|sakhiyaan og": {
+  "unsure": true,
+  "entry": 30,
+  "exit": 97,
+  "confidence": "low",
+  "source": "seed"
+ },
  "maniraj barot|vage ruda dhol": {
   "unsure": false,
   "entry": 193,
@@ -11987,6 +13721,13 @@
   "entry": 65,
   "exit": 142,
   "confidence": "high",
+  "source": "seed"
+ },
+ "mankirt aulakh hukam cheetah zehr vibe|asla": {
+  "unsure": true,
+  "entry": 28,
+  "exit": 83,
+  "confidence": "low",
   "source": "seed"
  },
  "mankirt aulakh jasmeen akhtar|sorry": {
@@ -12052,6 +13793,13 @@
   "confidence": "high",
   "source": "seed"
  },
+ "manna dey lata mangeshkar|yeh raat bheegi bheegi": {
+  "unsure": false,
+  "entry": 5,
+  "exit": null,
+  "confidence": "high",
+  "source": "seed"
+ },
  "manna dey|aao twist karen": {
   "unsure": false,
   "entry": 23,
@@ -12091,6 +13839,13 @@
   "unsure": true,
   "entry": 27,
   "exit": 82,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "manoj matlabi pawan singh akshara singh|locker mein jawani": {
+  "unsure": true,
+  "entry": 44,
+  "exit": 79,
   "confidence": "low",
   "source": "seed"
  },
@@ -12535,6 +14290,13 @@
   "confidence": "low",
   "source": "seed"
  },
+ "meet bros yo yo honey singh|high heels te nachche new": {
+  "unsure": true,
+  "entry": 14,
+  "exit": 64,
+  "confidence": "low",
+  "source": "seed"
+ },
  "meet bros|nachange saari raat": {
   "unsure": false,
   "entry": 21,
@@ -12703,6 +14465,13 @@
   "confidence": "high",
   "source": "seed"
  },
+ "mika singh shefali alvares|subha hone na de": {
+  "unsure": false,
+  "entry": 147,
+  "exit": 188,
+  "confidence": "high",
+  "source": "seed"
+ },
  "mika singh sneha shankar|bheegi bheegi raaton mein new": {
   "unsure": true,
   "entry": 48,
@@ -12724,6 +14493,13 @@
   "confidence": "high",
   "source": "seed"
  },
+ "mika singh yo yo honey singh|punjabiyaan di battery": {
+  "unsure": false,
+  "entry": 147,
+  "exit": 185,
+  "confidence": "high",
+  "source": "seed"
+ },
  "mika singh|440 volt": {
   "unsure": true,
   "entry": 183,
@@ -12735,6 +14511,13 @@
   "unsure": true,
   "entry": 28,
   "exit": 83,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "mika singh|hadippa": {
+  "unsure": true,
+  "entry": 15,
+  "exit": 70,
   "confidence": "low",
   "source": "seed"
  },
@@ -12773,11 +14556,25 @@
   "confidence": "low",
   "source": "seed"
  },
+ "millind gaba music mg|zindagi di paudi": {
+  "unsure": true,
+  "entry": 16,
+  "exit": 72,
+  "confidence": "low",
+  "source": "seed"
+ },
  "millind gaba|daaru party": {
   "unsure": false,
   "entry": 138,
   "exit": 214,
   "confidence": "high",
+  "source": "seed"
+ },
+ "millind gaba|main teri ho gayi": {
+  "unsure": true,
+  "entry": 111,
+  "exit": 184,
+  "confidence": "low",
   "source": "seed"
  },
  "minakshi rathore|aur rang de": {
@@ -12815,6 +14612,41 @@
   "confidence": "high",
   "source": "seed"
  },
+ "mithoon arijit singh shashaa tirupati|phir bhi tumko chaahunga": {
+  "unsure": true,
+  "entry": 126,
+  "exit": 198,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "mithoon arijit singh shashaa tirupati|phir bhi tumko chaahunga arijit singh shashaa tirupati vocals only": {
+  "unsure": true,
+  "entry": 126,
+  "exit": 198,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "mithoon arijit singh|sanam re": {
+  "unsure": false,
+  "entry": 231,
+  "exit": 266,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "mithoon arijit singh|tujhe kitna chahne lage": {
+  "unsure": true,
+  "entry": 96,
+  "exit": 151,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "mithoon arijit singh|tum hi ho": {
+  "unsure": false,
+  "entry": 0,
+  "exit": null,
+  "confidence": "high",
+  "source": "seed"
+ },
  "mithoon udit narayan aditya narayan|main nikla gaddi leke": {
   "unsure": false,
   "entry": 23,
@@ -12823,9 +14655,11 @@
   "source": "seed"
  },
  "mithoon|darkhaast": {
-  "unsure": true,
-  "why": "no synced lyrics",
-  "source": "lyrics"
+  "unsure": false,
+  "entry": 87,
+  "exit": 137,
+  "confidence": "high",
+  "source": "seed"
  },
  "mithuuworldzz swara verma sapna choudhary|bahu chatak matak": {
   "unsure": true,
@@ -12869,6 +14703,13 @@
   "confidence": "high",
   "source": "seed"
  },
+ "mohammed irfan arijit singh saim bhat|phir mohabbat": {
+  "unsure": false,
+  "entry": 167,
+  "exit": 222,
+  "confidence": "high",
+  "source": "seed"
+ },
  "mohammed rafi sushma shrestha|kya hua tera vada": {
   "unsure": false,
   "entry": 0,
@@ -12887,6 +14728,20 @@
   "unsure": true,
   "entry": 28,
   "exit": 137,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "mohammed rafi|chaudhvin ka chand ho": {
+  "unsure": false,
+  "entry": 0,
+  "exit": null,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "mohammed rafi|chhoo lene do naazuk honthon ko": {
+  "unsure": true,
+  "entry": 16,
+  "exit": 101,
   "confidence": "low",
   "source": "seed"
  },
@@ -12925,6 +14780,13 @@
   "confidence": "high",
   "source": "seed"
  },
+ "mohammed rafi|taiyabali pyar ka dushman": {
+  "unsure": true,
+  "entry": 15,
+  "exit": 86,
+  "confidence": "low",
+  "source": "seed"
+ },
  "mohammed rafi|yahoo chahe koi mujhe junglee kahe": {
   "unsure": false,
   "entry": 10,
@@ -12936,6 +14798,13 @@
   "unsure": true,
   "entry": 9,
   "exit": 114,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "mohammed rafi|yeh reshmi zulfen": {
+  "unsure": true,
+  "entry": 19,
+  "exit": 104,
   "confidence": "low",
   "source": "seed"
  },
@@ -12967,6 +14836,27 @@
   "confidence": "high",
   "source": "seed"
  },
+ "mohit chauhan pritam|rab ka shukrana": {
+  "unsure": true,
+  "entry": 46,
+  "exit": 79,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "mohit chauhan shekhar ravjiani shruti pathak vishal shekhar|tujhe bhula diya": {
+  "unsure": false,
+  "entry": 58,
+  "exit": 114,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "mohit chauhan suzanne d mello|tum ho": {
+  "unsure": true,
+  "entry": 50,
+  "exit": 94,
+  "confidence": "low",
+  "source": "seed"
+ },
  "mohit chauhan|masakali": {
   "unsure": true,
   "entry": 14,
@@ -12979,6 +14869,20 @@
   "entry": 182,
   "exit": 237,
   "confidence": "low",
+  "source": "seed"
+ },
+ "mohit chauhan|pehli baar mohabbat": {
+  "unsure": true,
+  "entry": 52,
+  "exit": 107,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "mohit chauhan|phir se ud chala": {
+  "unsure": false,
+  "entry": 25,
+  "exit": 79,
+  "confidence": "high",
   "source": "seed"
  },
  "mohit chouhan twinkle vaishnav|bansa ro roop": {
@@ -13044,6 +14948,13 @@
   "confidence": "low",
   "source": "seed"
  },
+ "mukesh lata mangeshkar|kabhi kabhi mere dil mein duet": {
+  "unsure": false,
+  "entry": 0,
+  "exit": null,
+  "confidence": "high",
+  "source": "seed"
+ },
  "mukesh royal|bajanti bangadi": {
   "unsure": true,
   "entry": 23,
@@ -13100,6 +15011,13 @@
   "confidence": "low",
   "source": "seed"
  },
+ "mustafa zahid|maine khud ko": {
+  "unsure": true,
+  "entry": 102,
+  "exit": 172,
+  "confidence": "low",
+  "source": "seed"
+ },
  "muza|maiyya": {
   "unsure": false,
   "entry": 132,
@@ -13107,11 +15025,39 @@
   "confidence": "high",
   "source": "seed"
  },
+ "naam sujal hisab|bajesh vishay": {
+  "unsure": true,
+  "entry": 149,
+  "exit": 201,
+  "confidence": "low",
+  "source": "seed"
+ },
  "nachhatar gill|suhe suhe cheere waleya": {
   "unsure": true,
   "entry": 15,
   "exit": 70,
   "confidence": "low",
+  "source": "seed"
+ },
+ "naezy|302": {
+  "unsure": true,
+  "entry": 36,
+  "exit": 91,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "naezy|aafat waapas": {
+  "unsure": false,
+  "entry": 62,
+  "exit": 100,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "naezy|angaar hai": {
+  "unsure": false,
+  "entry": 134,
+  "exit": 188,
+  "confidence": "high",
   "source": "seed"
  },
  "nagesh morwekar earl edgar|dolby walya": {
@@ -13212,6 +15158,13 @@
   "confidence": "low",
   "source": "seed"
  },
+ "nakash aziz neha kakkar|mera wala dance": {
+  "unsure": true,
+  "entry": 10,
+  "exit": 65,
+  "confidence": "low",
+  "source": "seed"
+ },
  "nakash aziz payal dev|eksho vrindavan": {
   "unsure": false,
   "entry": 34,
@@ -13272,6 +15225,13 @@
   "unsure": false,
   "entry": 16,
   "exit": 69,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "narender bhagana poonam gosawmi|bandook 2": {
+  "unsure": false,
+  "entry": 155,
+  "exit": 192,
   "confidence": "high",
   "source": "seed"
  },
@@ -13533,6 +15493,13 @@
   "confidence": "low",
   "source": "seed"
  },
+ "neeraj shridhar pritam abhijit vaghani|character dheela 2 0": {
+  "unsure": true,
+  "entry": 55,
+  "exit": 109,
+  "confidence": "low",
+  "source": "seed"
+ },
  "neeraj shridhar pritam|tum mile": {
   "unsure": true,
   "entry": 82,
@@ -13652,10 +15619,24 @@
   "confidence": "low",
   "source": "seed"
  },
+ "neha kakkar tulsi kumar b praak|o saki saki": {
+  "unsure": false,
+  "entry": 20,
+  "exit": 84,
+  "confidence": "high",
+  "source": "seed"
+ },
  "neha kakkar yash narvekar tanishk bagchi|ek toh kum zindagani": {
   "unsure": false,
   "entry": 45,
   "exit": 84,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "neha kakkar|gali gali": {
+  "unsure": false,
+  "entry": 14,
+  "exit": 70,
   "confidence": "high",
   "source": "seed"
  },
@@ -13708,6 +15689,13 @@
   "confidence": "low",
   "source": "seed"
  },
+ "nijjar|bhabhi": {
+  "unsure": false,
+  "entry": 21,
+  "exit": 67,
+  "confidence": "high",
+  "source": "seed"
+ },
  "nikhita gandhi|boom boom": {
   "unsure": true,
   "entry": 50,
@@ -13734,6 +15722,20 @@
   "entry": 35,
   "exit": 90,
   "confidence": "high",
+  "source": "seed"
+ },
+ "ninja goldboy|roi na": {
+  "unsure": false,
+  "entry": 123,
+  "exit": 161,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "ninja|aadat": {
+  "unsure": true,
+  "entry": 67,
+  "exit": 126,
+  "confidence": "low",
   "source": "seed"
  },
  "nitesh mali kailash sen|tiludi dj": {
@@ -13828,6 +15830,20 @@
   "entry": 46,
   "exit": 95,
   "confidence": "high",
+  "source": "seed"
+ },
+ "nusrat fateh ali khan|afreen afreen": {
+  "unsure": true,
+  "entry": 71,
+  "exit": 115,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "nusrat fateh ali khan|dulhe ka sehra": {
+  "unsure": true,
+  "entry": 318,
+  "exit": 416,
+  "confidence": "low",
   "source": "seed"
  },
  "nusrat fateh ali khan|mera piya ghar aaya": {
@@ -13987,6 +16003,20 @@
   "why": "",
   "source": "lyrics"
  },
+ "palak muchhal amaal mallik manoj muntashir|kaun tujhe": {
+  "unsure": false,
+  "entry": 18,
+  "exit": 53,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "palash muchhal arijit singh|tu hi hai aashiqui solo": {
+  "unsure": true,
+  "entry": 60,
+  "exit": 124,
+  "confidence": "low",
+  "source": "seed"
+ },
  "pamela jain|dhan dhan chhe kutch ni dharti": {
   "unsure": true,
   "entry": 0,
@@ -14013,6 +16043,20 @@
   "entry": 19,
   "exit": 101,
   "confidence": "high",
+  "source": "seed"
+ },
+ "pankaj udhas anuradha paudwal|aaj phir tum pe": {
+  "unsure": false,
+  "entry": 145,
+  "exit": 233,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "papon|moh moh ke dhaage male": {
+  "unsure": true,
+  "entry": 133,
+  "exit": 198,
+  "confidence": "low",
   "source": "seed"
  },
  "parmish verma kiran bajwa sickboi|kala doriya": {
@@ -14048,6 +16092,13 @@
   "entry": 77,
   "exit": 132,
   "confidence": "low",
+  "source": "seed"
+ },
+ "parmish verma|gaal ni kadni": {
+  "unsure": false,
+  "entry": 91,
+  "exit": 131,
+  "confidence": "high",
   "source": "seed"
  },
  "parmish verma|ja ve ja": {
@@ -14291,6 +16342,13 @@
   "confidence": "low",
   "source": "seed"
  },
+ "pawan singh priyanka singh|lollipop lagelu 2": {
+  "unsure": true,
+  "entry": 48,
+  "exit": 118,
+  "confidence": "low",
+  "source": "seed"
+ },
  "pawan singh priyanka singh|mere marad mahoday ji": {
   "unsure": true,
   "entry": 84,
@@ -14316,6 +16374,13 @@
   "unsure": true,
   "entry": 60,
   "exit": 115,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "pawan singh shilpi raj|bani laika": {
+  "unsure": true,
+  "entry": 52,
+  "exit": 107,
   "confidence": "low",
   "source": "seed"
  },
@@ -14473,6 +16538,13 @@
   "confidence": "low",
   "source": "seed"
  },
+ "pawan singh shivani singh|tikuliya ae raja": {
+  "unsure": true,
+  "entry": 33,
+  "exit": 88,
+  "confidence": "low",
+  "source": "seed"
+ },
  "pawan singh shrishti bharti|bhatar khatir ruselu": {
   "unsure": true,
   "entry": 30,
@@ -14590,6 +16662,13 @@
   "entry": 25,
   "exit": 80,
   "confidence": "low",
+  "source": "seed"
+ },
+ "pawan singh|lollypop lageli": {
+  "unsure": false,
+  "entry": 47,
+  "exit": 106,
+  "confidence": "high",
   "source": "seed"
  },
  "pawan singh|maai": {
@@ -14781,6 +16860,13 @@
   "confidence": "low",
   "source": "seed"
  },
+ "prabh gill|bacha": {
+  "unsure": true,
+  "entry": 102,
+  "exit": 171,
+  "confidence": "low",
+  "source": "seed"
+ },
  "prahlad meena rajan sharma|peelo lugado english thumko": {
   "unsure": true,
   "entry": 97,
@@ -14813,6 +16899,13 @@
   "unsure": true,
   "entry": 37,
   "exit": 92,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "pranavam sasi|armadham": {
+  "unsure": true,
+  "entry": 51,
+  "exit": 96,
   "confidence": "low",
   "source": "seed"
  },
@@ -14949,6 +17042,13 @@
   "confidence": "low",
   "source": "seed"
  },
+ "pritam adnan sami|bhar do jholi meri": {
+  "unsure": false,
+  "entry": 324,
+  "exit": 400,
+  "confidence": "high",
+  "source": "seed"
+ },
  "pritam amit mishra anushka manchanda antara mitra|manma emotion jaage": {
   "unsure": true,
   "entry": 29,
@@ -14960,6 +17060,13 @@
   "unsure": false,
   "entry": 254,
   "exit": 315,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "pritam antara mitra arijit singh|janam janam": {
+  "unsure": false,
+  "entry": 132,
+  "exit": 186,
   "confidence": "high",
   "source": "seed"
  },
@@ -14998,11 +17105,32 @@
   "confidence": "low",
   "source": "seed"
  },
+ "pritam arijit singh amitabh bhattacharya|kesariya": {
+  "unsure": true,
+  "entry": 117,
+  "exit": 164,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "pritam arijit singh amitabh bhattacharya|o bedardeya": {
+  "unsure": true,
+  "entry": 128,
+  "exit": 201,
+  "confidence": "low",
+  "source": "seed"
+ },
  "pritam arijit singh amitabh bhattacharya|pyaar hota kayi baar hai": {
   "unsure": true,
   "entry": 106,
   "exit": 173,
   "confidence": "low",
+  "source": "seed"
+ },
+ "pritam arijit singh antara mitra|gerua": {
+  "unsure": false,
+  "entry": 271,
+  "exit": 303,
+  "confidence": "high",
   "source": "seed"
  },
  "pritam arijit singh badshah jonita gandhi nakash aziz|the breakup song": {
@@ -15068,15 +17196,61 @@
   "confidence": "low",
   "source": "seed"
  },
+ "pritam arijit singh|ae dil hai mushkil": {
+  "unsure": true,
+  "entry": 182,
+  "exit": 259,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "pritam arijit singh|channa mereya": {
+  "unsure": false,
+  "entry": 0,
+  "exit": null,
+  "confidence": "high",
+  "source": "seed"
+ },
  "pritam arijit singh|hawayein": {
   "unsure": false,
-  "entry": 76,
-  "exit": 129,
+  "entry": 22,
+  "exit": 76,
   "confidence": "high",
-  "hook_repeats": 13,
-  "lines": 134,
-  "why": "",
-  "source": "lyrics"
+  "source": "seed"
+ },
+ "pritam arijit singh|ilahi": {
+  "unsure": true,
+  "entry": 21,
+  "exit": 76,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "pritam arijit singh|kalank": {
+  "unsure": true,
+  "entry": 237,
+  "exit": 289,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "pritam arijit singh|khairiyat happy": {
+  "unsure": true,
+  "entry": 96,
+  "exit": 147,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "pritam arijit singh|raabta": {
+  "unsure": false,
+  "entry": 99,
+  "exit": 165,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "pritam arijit singh|shayad": {
+  "unsure": false,
+  "entry": 163,
+  "exit": 226,
+  "confidence": "high",
+  "source": "seed"
  },
  "pritam ash king sunidhi chauhan|te amo duet": {
   "unsure": true,
@@ -15089,6 +17263,13 @@
   "unsure": true,
   "entry": 107,
   "exit": 163,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "pritam atif aslam|tu chahiye": {
+  "unsure": true,
+  "entry": 186,
+  "exit": 238,
   "confidence": "low",
   "source": "seed"
  },
@@ -15113,10 +17294,24 @@
   "confidence": "low",
   "source": "seed"
  },
+ "pritam darshan raval antara mitra|mehrama": {
+  "unsure": true,
+  "entry": 206,
+  "exit": 261,
+  "confidence": "low",
+  "source": "seed"
+ },
  "pritam darshan raval bhoomi trivedi amitabh bhattacharya|dhindhora baje re": {
   "unsure": true,
   "entry": 183,
   "exit": 238,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "pritam javed ali irshan ashraf shadab|tu hi haqeeqat": {
+  "unsure": true,
+  "entry": 97,
+  "exit": 152,
   "confidence": "low",
   "source": "seed"
  },
@@ -15141,11 +17336,32 @@
   "confidence": "low",
   "source": "seed"
  },
+ "pritam kk sayeed quadri|dil ibaadat": {
+  "unsure": true,
+  "entry": 145,
+  "exit": 218,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "pritam kk|labon ko": {
+  "unsure": true,
+  "entry": 128,
+  "exit": 186,
+  "confidence": "low",
+  "source": "seed"
+ },
  "pritam kk|tu hi meri shab hai": {
   "unsure": false,
   "entry": 19,
   "exit": 81,
   "confidence": "high",
+  "source": "seed"
+ },
+ "pritam mahmood raghav chaitanya amitabh bhattacharya ruaa kayy|mashooqa": {
+  "unsure": true,
+  "entry": 21,
+  "exit": 76,
+  "confidence": "low",
   "source": "seed"
  },
  "pritam mika singh amitabh bhattacharya nakash javed jaffrey|pungi": {
@@ -15176,15 +17392,40 @@
   "confidence": "high",
   "source": "seed"
  },
+ "pritam mohit chauhan antara mitra|bheegi si bhaagi si": {
+  "unsure": true,
+  "entry": 177,
+  "exit": 248,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "pritam mohit chauhan sandeep shrivastava|tune jo na kaha": {
+  "unsure": true,
+  "entry": 99,
+  "exit": 174,
+  "confidence": "low",
+  "source": "seed"
+ },
  "pritam mohit chauhan|dooriyan": {
+  "unsure": true,
+  "entry": 85,
+  "exit": 122,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "pritam mohit chauhan|pee loon": {
   "unsure": false,
-  "entry": 60,
-  "exit": 113,
+  "entry": 186,
+  "exit": 250,
   "confidence": "high",
-  "hook_repeats": 4,
-  "lines": 82,
-  "why": "",
-  "source": "lyrics"
+  "source": "seed"
+ },
+ "pritam mohit chauhan|tum se hi": {
+  "unsure": false,
+  "entry": 0,
+  "exit": null,
+  "confidence": "high",
+  "source": "seed"
  },
  "pritam nandini srikar muazzam rizwan shadab faridi altamush faridi shabab sabri|dil mera muft ka": {
   "unsure": false,
@@ -15207,6 +17448,13 @@
   "confidence": "low",
   "source": "seed"
  },
+ "pritam neeraj shridhar|bhool bhulaiyaa og": {
+  "unsure": false,
+  "entry": 34,
+  "exit": 93,
+  "confidence": "high",
+  "source": "seed"
+ },
  "pritam neeraj shridhar|twist og": {
   "unsure": true,
   "entry": 31,
@@ -15219,6 +17467,20 @@
   "entry": 35,
   "exit": 101,
   "confidence": "high",
+  "source": "seed"
+ },
+ "pritam rahat fateh ali khan tulsi kumar|tum jo aaye": {
+  "unsure": false,
+  "entry": 153,
+  "exit": 187,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "pritam rahat fateh ali khan|ajj din chadheya": {
+  "unsure": true,
+  "entry": 162,
+  "exit": 224,
+  "confidence": "low",
   "source": "seed"
  },
  "pritam rekha bhardwaj vishal dadlani|ghagra": {
@@ -15235,6 +17497,13 @@
   "confidence": "low",
   "source": "seed"
  },
+ "pritam shahid mallya|rabba main toh mar gaya oye": {
+  "unsure": true,
+  "entry": 136,
+  "exit": 197,
+  "confidence": "low",
+  "source": "seed"
+ },
  "pritam shreya ghoshal vaishali mhade|ghar more pardesiya radio edit": {
   "unsure": true,
   "entry": 234,
@@ -15246,6 +17515,13 @@
   "unsure": true,
   "entry": 177,
   "exit": 234,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "pritam soham sayeed quadri|in dino": {
+  "unsure": true,
+  "entry": 164,
+  "exit": 231,
   "confidence": "low",
   "source": "seed"
  },
@@ -15309,6 +17585,13 @@
   "unsure": false,
   "entry": 56,
   "exit": 89,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "pritam tochi raina rekha bhardwaj|kabira": {
+  "unsure": false,
+  "entry": 0,
+  "exit": null,
   "confidence": "high",
   "source": "seed"
  },
@@ -15400,6 +17683,13 @@
   "unsure": true,
   "entry": 70,
   "exit": 110,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "priya saraiya divya kumar|sun saathiya": {
+  "unsure": true,
+  "entry": 121,
+  "exit": 176,
   "confidence": "low",
   "source": "seed"
  },
@@ -15560,11 +17850,32 @@
   "confidence": "low",
   "source": "seed"
  },
+ "raashi sood harley josan|bewafa hunde ne": {
+  "unsure": false,
+  "entry": 76,
+  "exit": 109,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "rabbi shergill|challa": {
+  "unsure": false,
+  "entry": 128,
+  "exit": 184,
+  "confidence": "high",
+  "source": "seed"
+ },
  "rabbi shergill|tere bin": {
   "unsure": true,
   "entry": 45,
   "exit": 130,
   "confidence": "low",
+  "source": "seed"
+ },
+ "rabbi|challa": {
+  "unsure": false,
+  "entry": 176,
+  "exit": 232,
+  "confidence": "high",
   "source": "seed"
  },
  "raftaar dev|dekho dekho chaamp": {
@@ -15574,6 +17885,13 @@
   "confidence": "low",
   "source": "seed"
  },
+ "raftaar payal dev|haseeno ka deewana new": {
+  "unsure": false,
+  "entry": 112,
+  "exit": 160,
+  "confidence": "high",
+  "source": "seed"
+ },
  "raftaar sukh e muzical doctorz|all black": {
   "unsure": false,
   "entry": 90,
@@ -15581,11 +17899,53 @@
   "confidence": "high",
   "source": "seed"
  },
+ "raftaar|aage chal": {
+  "unsure": true,
+  "entry": 120,
+  "exit": 175,
+  "confidence": "low",
+  "source": "seed"
+ },
  "raghav tanishk bagchi asees kaur|teri baaton mein aisa uljha jiya": {
   "unsure": false,
   "entry": 8,
   "exit": 70,
   "confidence": "high",
+  "source": "seed"
+ },
+ "rahat fateh ali khan inda raikoti hmd|akhiyan": {
+  "unsure": false,
+  "entry": 16,
+  "exit": 64,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "rahat fateh ali khan sachin jigar|lag ja gale": {
+  "unsure": true,
+  "entry": 139,
+  "exit": 198,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "rahat fateh ali khan salim sulaiman|o re piya": {
+  "unsure": true,
+  "entry": 82,
+  "exit": 152,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "rahat fateh ali khan shreya ghoshal pritam|teri ore": {
+  "unsure": true,
+  "entry": 179,
+  "exit": 255,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "rahat fateh ali khan shreya ghoshal|tere mast mast do nain": {
+  "unsure": true,
+  "entry": 221,
+  "exit": 296,
+  "confidence": "low",
   "source": "seed"
  },
  "rahat fateh ali khan shreya ghoshal|teri meri": {
@@ -15600,6 +17960,34 @@
   "entry": 17,
   "exit": 70,
   "confidence": "high",
+  "source": "seed"
+ },
+ "rahat fateh ali khan|aas paas khuda": {
+  "unsure": true,
+  "entry": 119,
+  "exit": 185,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "rahat fateh ali khan|jiya dhadak dhadak jaye": {
+  "unsure": true,
+  "entry": 18,
+  "exit": 74,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "rahat fateh ali khan|mann ki lagan": {
+  "unsure": true,
+  "entry": 131,
+  "exit": 216,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "rahat fateh ali khan|sanu ek pal chain": {
+  "unsure": true,
+  "entry": 70,
+  "exit": 131,
+  "confidence": "low",
   "source": "seed"
  },
  "rahul albela shilpi raj|bidesiya balam": {
@@ -15649,6 +18037,13 @@
   "entry": 142,
   "exit": 187,
   "confidence": "low",
+  "source": "seed"
+ },
+ "rahul sipligunj kaala bhairava m m keeravani|naatu naatu": {
+  "unsure": false,
+  "entry": 12,
+  "exit": 50,
+  "confidence": "high",
   "source": "seed"
  },
  "rahul sipligunj priya p varrier|ladi ladi single": {
@@ -15805,6 +18200,13 @@
   "confidence": "low",
   "source": "seed"
  },
+ "raju singh sonu nigam shreya ghoshal neeraj shridhar|soniyo": {
+  "unsure": true,
+  "entry": 22,
+  "exit": 89,
+  "confidence": "low",
+  "source": "seed"
+ },
  "rakesh barot|kona re bharose": {
   "unsure": false,
   "entry": 317,
@@ -15952,6 +18354,13 @@
   "confidence": "high",
   "source": "seed"
  },
+ "ranjit bawa|yaari chandigarh waliye": {
+  "unsure": false,
+  "entry": 32,
+  "exit": 84,
+  "confidence": "high",
+  "source": "seed"
+ },
  "ranveer singh benny dayal|aadat se majboor": {
   "unsure": true,
   "entry": 46,
@@ -15966,6 +18375,13 @@
   "confidence": "high",
   "source": "seed"
  },
+ "ranveer singh spitfire d cypher beatraw|asli hip hop": {
+  "unsure": true,
+  "entry": 25,
+  "exit": 80,
+  "confidence": "low",
+  "source": "seed"
+ },
  "rapperiya baalam kunaal vermaa|mharo rajasthan": {
   "unsure": true,
   "entry": 64,
@@ -15977,6 +18393,13 @@
   "unsure": true,
   "entry": 8,
   "exit": 63,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "rashid ali vasundhara das|kahin to": {
+  "unsure": true,
+  "entry": 126,
+  "exit": 168,
   "confidence": "low",
   "source": "seed"
  },
@@ -16340,10 +18763,31 @@
   "confidence": "low",
   "source": "seed"
  },
+ "roop kumar rathod mithoon naresh sharma atif aslam|woh lamhe woh baatein": {
+  "unsure": true,
+  "entry": 173,
+  "exit": 212,
+  "confidence": "low",
+  "source": "seed"
+ },
  "roop kumar rathod yuvan shankar raja|oru devathai": {
   "unsure": true,
   "entry": 55,
   "exit": 88,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "roop kumar rathod|dilko tumse pyar hua": {
+  "unsure": false,
+  "entry": 0,
+  "exit": null,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "roop kumar rathod|maula mere maula": {
+  "unsure": true,
+  "entry": 52,
+  "exit": 85,
   "confidence": "low",
   "source": "seed"
  },
@@ -16422,6 +18866,13 @@
   "entry": 25,
   "exit": 80,
   "confidence": "low",
+  "source": "seed"
+ },
+ "runbir|kade ta tu avenga": {
+  "unsure": false,
+  "entry": 11,
+  "exit": 14,
+  "confidence": "high",
   "source": "seed"
  },
  "rutvi pandya|ghaghro": {
@@ -16578,10 +19029,24 @@
   "confidence": "high",
   "source": "seed"
  },
+ "s p balasubrahmanyam|aakasham digivachi": {
+  "unsure": true,
+  "entry": 25,
+  "exit": 110,
+  "confidence": "low",
+  "source": "seed"
+ },
  "s p balasubrahmanyam|dhiktana pt 1": {
   "unsure": true,
   "entry": 135,
   "exit": 220,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "s p balasubrahmanyam|dil deewana": {
+  "unsure": true,
+  "entry": 26,
+  "exit": 111,
   "confidence": "low",
   "source": "seed"
  },
@@ -16631,6 +19096,13 @@
   "unsure": false,
   "entry": 57,
   "exit": 113,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "s s thaman diljit dosanjh dhee irshad kamil|nain matakka": {
+  "unsure": false,
+  "entry": 23,
+  "exit": 83,
   "confidence": "high",
   "source": "seed"
  },
@@ -16704,6 +19176,13 @@
   "confidence": "low",
   "source": "seed"
  },
+ "sabba deepak dhillon meavin|aukhe saukhe": {
+  "unsure": true,
+  "entry": 31,
+  "exit": 86,
+  "confidence": "low",
+  "source": "seed"
+ },
  "sabba jasmeen akhtar|fly karke": {
   "unsure": false,
   "entry": 6,
@@ -16725,20 +19204,45 @@
   "confidence": "high",
   "source": "seed"
  },
+ "sachet tandon the fusion project|humraah": {
+  "unsure": false,
+  "entry": 213,
+  "exit": 274,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "sachet tandon|bekhayali": {
+  "unsure": false,
+  "entry": 249,
+  "exit": 320,
+  "confidence": "high",
+  "source": "seed"
+ },
  "sachin jigar arijit singh amitabh bhattacharya|tainu khabar nahi": {
   "unsure": false,
-  "entry": 36,
-  "exit": 91,
+  "entry": 26,
+  "exit": 74,
   "confidence": "high",
-  "hook_repeats": 7,
-  "lines": 34,
-  "why": "",
-  "source": "lyrics"
+  "source": "seed"
+ },
+ "sachin jigar arijit singh ed sheeran madhubanti bagchi kumaar|tu mil jaaye": {
+  "unsure": true,
+  "entry": 36,
+  "exit": 73,
+  "confidence": "low",
+  "source": "seed"
  },
  "sachin jigar arijit singh ed sheeran madhubanti bagchi kumaar|tu mil jaaye from king": {
   "unsure": true,
   "why": "no synced lyrics",
   "source": "lyrics"
+ },
+ "sachin jigar atif aslam priya saraiya|jeena jeena": {
+  "unsure": true,
+  "entry": 119,
+  "exit": 168,
+  "confidence": "low",
+  "source": "seed"
  },
  "sachin jigar badshah aastha gill mellow d|ghar pe party hai": {
   "unsure": true,
@@ -16789,6 +19293,13 @@
   "confidence": "low",
   "source": "seed"
  },
+ "sachin jigar kaka twinkle|bhootni ka": {
+  "unsure": false,
+  "entry": 125,
+  "exit": 187,
+  "confidence": "high",
+  "source": "seed"
+ },
  "sachin jigar mika singh nikhita gandhi benny dayal|sanedo": {
   "unsure": true,
   "entry": 32,
@@ -16814,6 +19325,13 @@
   "unsure": false,
   "entry": 55,
   "exit": 96,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "sachin jigar raghav chaitanya varun jain indraneel|tum se": {
+  "unsure": false,
+  "entry": 50,
+  "exit": 107,
   "confidence": "high",
   "source": "seed"
  },
@@ -16845,11 +19363,25 @@
   "confidence": "high",
   "source": "seed"
  },
+ "sachin sanghvi jigar saraiya vayu kanika kapoor|beat pe booty": {
+  "unsure": true,
+  "entry": 26,
+  "exit": 81,
+  "confidence": "low",
+  "source": "seed"
+ },
  "sachin warrier jakes bejoy titto p thankachen|padminiye": {
   "unsure": true,
   "entry": 67,
   "exit": 115,
   "confidence": "low",
+  "source": "seed"
+ },
+ "sadhana sargam|saat samundar paar": {
+  "unsure": false,
+  "entry": 40,
+  "exit": 103,
+  "confidence": "high",
   "source": "seed"
  },
  "saeed abbas baby jean vinayak sasikumar|marpapa": {
@@ -16986,6 +19518,20 @@
   "confidence": "low",
   "source": "seed"
  },
+ "sajid wajid arijit singh|palat tera hero idhar hai": {
+  "unsure": true,
+  "entry": 56,
+  "exit": 120,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "sajid wajid rahat fateh ali khan suzanne dmello|surili akhiyon wale": {
+  "unsure": false,
+  "entry": 36,
+  "exit": 94,
+  "confidence": "high",
+  "source": "seed"
+ },
  "sajid wajid sonu nigam kavita krishnamurthy|mannata": {
   "unsure": true,
   "entry": 98,
@@ -17000,10 +19546,24 @@
   "confidence": "low",
   "source": "seed"
  },
+ "sajjan adeeb|ishqan de lekhe": {
+  "unsure": true,
+  "entry": 56,
+  "exit": 121,
+  "confidence": "low",
+  "source": "seed"
+ },
  "saleel kulkarni madhura datar aarya ambekar aruna dhere|sai bai ga": {
   "unsure": true,
   "entry": 13,
   "exit": 60,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "salim merchant salim sulaiman sonu nigam shreya ghoshal|shukran allah": {
+  "unsure": true,
+  "entry": 197,
+  "exit": 243,
   "confidence": "low",
   "source": "seed"
  },
@@ -17018,6 +19578,27 @@
   "unsure": false,
   "entry": 16,
   "exit": 76,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "salim sulaiman rahat fateh ali khan jaideep sahni|o re piya": {
+  "unsure": false,
+  "entry": 53,
+  "exit": 110,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "salim sulaiman roop kumar rathod|tujh mein rab dikhta hai": {
+  "unsure": false,
+  "entry": 18,
+  "exit": 66,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "salim sulaiman salim merchant sunidhi chauhan|ainvayi ainvayi": {
+  "unsure": false,
+  "entry": 49,
+  "exit": 135,
   "confidence": "high",
   "source": "seed"
  },
@@ -17053,6 +19634,13 @@
   "unsure": true,
   "entry": 34,
   "exit": 89,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "samar singh neha raj|balamuwa ke ballam": {
+  "unsure": true,
+  "entry": 10,
+  "exit": 75,
   "confidence": "low",
   "source": "seed"
  },
@@ -17196,6 +19784,13 @@
   "confidence": "high",
   "source": "seed"
  },
+ "sandesh shandilya sonu nigam alka yagnik|suraj hua maddham": {
+  "unsure": false,
+  "entry": 229,
+  "exit": 304,
+  "confidence": "high",
+  "source": "seed"
+ },
  "sandesh shandilya sonu nigam alka yagnik|you are my soniya": {
   "unsure": false,
   "entry": 95,
@@ -17222,6 +19817,13 @@
   "entry": 141,
   "exit": 266,
   "confidence": "high",
+  "source": "seed"
+ },
+ "sanjay leela bhansali shreyas puranik arijit singh mujtaba aziz naza shadab faridi altamash faridi farhan sabri|aayat": {
+  "unsure": true,
+  "entry": 105,
+  "exit": 151,
+  "confidence": "low",
   "source": "seed"
  },
  "sanjay londhe|shantabai": {
@@ -17396,6 +19998,13 @@
   "unsure": false,
   "entry": 43,
   "exit": 109,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "sapna awasthi chetan shashitaal|main aai hoon up bihar lootne": {
+  "unsure": false,
+  "entry": 62,
+  "exit": 127,
   "confidence": "high",
   "source": "seed"
  },
@@ -17585,6 +20194,13 @@
   "unsure": true,
   "entry": 96,
   "exit": 181,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "seema mishra|beera rima jhima su mhare ayejyo": {
+  "unsure": true,
+  "entry": 35,
+  "exit": 82,
   "confidence": "low",
   "source": "seed"
  },
@@ -17917,6 +20533,13 @@
   "confidence": "high",
   "source": "seed"
  },
+ "shaarib toshi toshi sabri|maahi": {
+  "unsure": false,
+  "entry": 112,
+  "exit": 189,
+  "confidence": "high",
+  "source": "seed"
+ },
  "shabareesh varma murali gopi|kalippu": {
   "unsure": true,
   "entry": 84,
@@ -17945,11 +20568,25 @@
   "confidence": "high",
   "source": "seed"
  },
+ "shafqat amanat ali vishal shekhar sunidhi chauhan|bin tere": {
+  "unsure": true,
+  "entry": 129,
+  "exit": 209,
+  "confidence": "low",
+  "source": "seed"
+ },
  "shafqat amanat ali|allah waariyan": {
   "unsure": true,
   "entry": 95,
   "exit": 150,
   "confidence": "low",
+  "source": "seed"
+ },
+ "shafqat amanat ali|dildaara stand by me": {
+  "unsure": false,
+  "entry": 189,
+  "exit": 245,
+  "confidence": "high",
   "source": "seed"
  },
  "shaggy|it wasn t me": {
@@ -18008,6 +20645,20 @@
   "confidence": "low",
   "source": "seed"
  },
+ "shankar ehsaan loy adnan sami shankar mahadevan shreya ghoshal|noor e khuda": {
+  "unsure": true,
+  "entry": 256,
+  "exit": 300,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "shankar ehsaan loy alka yagnik shaan|kuch to hua hai": {
+  "unsure": false,
+  "entry": 209,
+  "exit": 272,
+  "confidence": "high",
+  "source": "seed"
+ },
  "shankar ehsaan loy benny dayal vinayak sasikumar|naattile rowdies": {
   "unsure": false,
   "entry": 49,
@@ -18015,11 +20666,32 @@
   "confidence": "high",
   "source": "seed"
  },
+ "shankar ehsaan loy rahat fateh ali khan mahalakshmi iyer|bol na halke halke": {
+  "unsure": true,
+  "entry": 21,
+  "exit": 84,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "shankar ehsaan loy rahat fateh ali khan shankar mahadevan richa sharma|sajdaa": {
+  "unsure": true,
+  "entry": 150,
+  "exit": 228,
+  "confidence": "low",
+  "source": "seed"
+ },
  "shankar ehsaan loy shankar mahadevan|padharo maare des": {
   "unsure": true,
   "entry": 105,
   "exit": 139,
   "confidence": "low",
+  "source": "seed"
+ },
+ "shankar ehsaan loy sonu nigam|kal ho naa ho": {
+  "unsure": false,
+  "entry": 0,
+  "exit": null,
+  "confidence": "high",
   "source": "seed"
  },
  "shankar mahadevan akanksha badami|dammare damma": {
@@ -18099,6 +20771,13 @@
   "confidence": "low",
   "source": "seed"
  },
+ "shankar mahadevan|maa": {
+  "unsure": true,
+  "entry": 68,
+  "exit": 130,
+  "confidence": "low",
+  "source": "seed"
+ },
  "shankar mahadevan|man udhan varyache": {
   "unsure": false,
   "entry": 0,
@@ -18138,6 +20817,20 @@
   "unsure": false,
   "entry": 38,
   "exit": 106,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "sharib toshi badshah indeep bakshi akriti kakar|saturday saturday": {
+  "unsure": false,
+  "entry": 47,
+  "exit": 174,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "sharry mann|3 peg": {
+  "unsure": false,
+  "entry": 41,
+  "exit": 114,
   "confidence": "high",
   "source": "seed"
  },
@@ -18227,6 +20920,13 @@
   "why": "",
   "source": "lyrics"
  },
+ "shashwat sachdev jyoti nooran jasmine sandlas reble|vaari jaavan": {
+  "unsure": false,
+  "entry": 54,
+  "exit": 102,
+  "confidence": "high",
+  "source": "seed"
+ },
  "shashwat sachdev khan saab|jaan se guzarte hain": {
   "unsure": false,
   "entry": 54,
@@ -18242,6 +20942,13 @@
   "entry": 53,
   "exit": 126,
   "confidence": "high",
+  "source": "seed"
+ },
+ "shashwat sachdev|aari aari": {
+  "unsure": true,
+  "entry": 78,
+  "exit": 132,
+  "confidence": "low",
   "source": "seed"
  },
  "shawn mendes camila cabello|sen orita": {
@@ -18318,6 +21025,13 @@
   "unsure": true,
   "entry": 23,
   "exit": 78,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "shilpa rao caralisa monteiro vishal dadlani sheykhar ravjiani|besharam rang": {
+  "unsure": true,
+  "entry": 127,
+  "exit": 182,
   "confidence": "low",
   "source": "seed"
  },
@@ -18573,6 +21287,13 @@
   "confidence": "high",
   "source": "seed"
  },
+ "shreya ghoshal arijit singh|manwa laage": {
+  "unsure": true,
+  "entry": 102,
+  "exit": 166,
+  "confidence": "low",
+  "source": "seed"
+ },
  "shreya ghoshal chandrabose|sooseki": {
   "unsure": true,
   "entry": 13,
@@ -18640,6 +21361,13 @@
   "unsure": false,
   "entry": 32,
   "exit": 92,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "shreya ghoshal tochi raina sachin jigar|saibo": {
+  "unsure": false,
+  "entry": 14,
+  "exit": 54,
   "confidence": "high",
   "source": "seed"
  },
@@ -18713,6 +21441,13 @@
   "confidence": "low",
   "source": "seed"
  },
+ "shubh|aura": {
+  "unsure": false,
+  "entry": 76,
+  "exit": 141,
+  "confidence": "high",
+  "source": "seed"
+ },
  "shubh|balenci": {
   "unsure": false,
   "entry": 24,
@@ -18745,6 +21480,13 @@
   "unsure": false,
   "entry": 64,
   "exit": 127,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "shubh|broken": {
+  "unsure": false,
+  "entry": 82,
+  "exit": 142,
   "confidence": "high",
   "source": "seed"
  },
@@ -19210,6 +21952,13 @@
   "confidence": "high",
   "source": "seed"
  },
+ "sidhu moose wala|0008": {
+  "unsure": false,
+  "entry": 10,
+  "exit": 60,
+  "confidence": "high",
+  "source": "seed"
+ },
  "sidhu moose wala|295": {
   "unsure": false,
   "entry": 10,
@@ -19224,6 +21973,13 @@
   "confidence": "high",
   "source": "seed"
  },
+ "sidhu moose wala|911": {
+  "unsure": false,
+  "entry": 117,
+  "exit": 181,
+  "confidence": "high",
+  "source": "seed"
+ },
  "sidhu moose wala|aroma": {
   "unsure": true,
   "entry": 66,
@@ -19234,6 +21990,13 @@
  "sidhu moose wala|b w": {
   "unsure": false,
   "entry": 87,
+  "exit": 138,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "sidhu moose wala|barota": {
+  "unsure": false,
+  "entry": 93,
   "exit": 138,
   "confidence": "high",
   "source": "seed"
@@ -19263,6 +22026,20 @@
   "unsure": false,
   "entry": 100,
   "exit": 140,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "sidhu moose wala|dear mama": {
+  "unsure": true,
+  "entry": 23,
+  "exit": 75,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "sidhu moose wala|everybody hurts": {
+  "unsure": false,
+  "entry": 22,
+  "exit": 54,
   "confidence": "high",
   "source": "seed"
  },
@@ -19326,6 +22103,13 @@
   "unsure": false,
   "entry": 157,
   "exit": 225,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "sidhu moose wala|regret": {
+  "unsure": false,
+  "entry": 120,
+  "exit": 183,
   "confidence": "high",
   "source": "seed"
  },
@@ -19475,6 +22259,13 @@
   "confidence": "low",
   "source": "seed"
  },
+ "sippy gill desi routz|bekadraa": {
+  "unsure": true,
+  "entry": 96,
+  "exit": 173,
+  "confidence": "low",
+  "source": "seed"
+ },
  "sister nancy|bam bam": {
   "unsure": true,
   "entry": 34,
@@ -19525,6 +22316,20 @@
   "entry": 59,
   "exit": 121,
   "confidence": "low",
+  "source": "seed"
+ },
+ "sohail sen altamash faridi|aashiq tera": {
+  "unsure": true,
+  "entry": 133,
+  "exit": 201,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "sohail sen vishal dadlani kk neeti mohan bappi lahiri|tune maari entriyaan": {
+  "unsure": false,
+  "entry": 84,
+  "exit": 135,
+  "confidence": "high",
   "source": "seed"
  },
  "sohail sen vishal dadlani|shaitan ka saala": {
@@ -19625,6 +22430,27 @@
   "confidence": "low",
   "source": "seed"
  },
+ "sonu nigam ajay atul|abhi mujh mein kahin": {
+  "unsure": true,
+  "entry": 18,
+  "exit": 73,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "sonu nigam alka yagnik sapna mukherjee kailash kher|rabba ishq na hove": {
+  "unsure": true,
+  "entry": 88,
+  "exit": 173,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "sonu nigam armaan malik amaal mallik tulsi kumar neeti mohan|the goggle song": {
+  "unsure": true,
+  "entry": 55,
+  "exit": 90,
+  "confidence": "low",
+  "source": "seed"
+ },
  "sonu nigam jaspinder narula|ankhiyon se goli maare": {
   "unsure": false,
   "entry": 52,
@@ -19646,10 +22472,31 @@
   "confidence": "low",
   "source": "seed"
  },
+ "sonu nigam shreya ghoshal|main agar kahoon": {
+  "unsure": true,
+  "entry": 155,
+  "exit": 212,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "sonu nigam shreya ghoshal|pyaar ki ek kahani": {
+  "unsure": true,
+  "entry": 151,
+  "exit": 204,
+  "confidence": "low",
+  "source": "seed"
+ },
  "sonu nigam swanand kirkire shaan|aal izz well": {
   "unsure": false,
   "entry": 71,
   "exit": 107,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "sonu nigam tanishk bagchi ravi pawar asees kaur|bijuria": {
+  "unsure": false,
+  "entry": 14,
+  "exit": 54,
   "confidence": "high",
   "source": "seed"
  },
@@ -19761,6 +22608,13 @@
   "confidence": "high",
   "source": "seed"
  },
+ "sufr arpit bala toorjo dey|bargad": {
+  "unsure": true,
+  "entry": 63,
+  "exit": 102,
+  "confidence": "low",
+  "source": "seed"
+ },
  "sukh e muzical doctorz ammy virk|pasand jatt di": {
   "unsure": true,
   "entry": 12,
@@ -19803,6 +22657,13 @@
   "confidence": "high",
   "source": "seed"
  },
+ "sukhbir ikka|oh ho ho ho remix": {
+  "unsure": false,
+  "entry": 20,
+  "exit": 83,
+  "confidence": "high",
+  "source": "seed"
+ },
  "sukhbir lijo george dj chetas tulsi kumar yash narvekar priyani vani lijo george|punjabi munde": {
   "unsure": false,
   "entry": 119,
@@ -19814,6 +22675,20 @@
   "unsure": false,
   "entry": 25,
   "exit": 123,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "sukhbir|ishq tera tadpave og": {
+  "unsure": false,
+  "entry": 28,
+  "exit": 221,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "sukhbir|oh ho ho ho original song": {
+  "unsure": false,
+  "entry": 33,
+  "exit": 167,
   "confidence": "high",
   "source": "seed"
  },
@@ -19887,11 +22762,32 @@
   "confidence": "low",
   "source": "seed"
  },
+ "sukhwinder singh|aaj mera jee karda kavan kavan": {
+  "unsure": true,
+  "entry": 82,
+  "exit": 167,
+  "confidence": "low",
+  "source": "seed"
+ },
  "sukhwinder singh|deewane tere naam ke": {
   "unsure": true,
   "entry": 11,
   "exit": 99,
   "confidence": "low",
+  "source": "seed"
+ },
+ "sukhwinder singh|haule haule": {
+  "unsure": true,
+  "entry": 84,
+  "exit": 160,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "sukhwinder singh|lagan lagi": {
+  "unsure": false,
+  "entry": 59,
+  "exit": 150,
+  "confidence": "high",
   "source": "seed"
  },
  "sukhwinder singh|satakli": {
@@ -19934,6 +22830,13 @@
   "entry": 11,
   "exit": 93,
   "confidence": "low",
+  "source": "seed"
+ },
+ "suman kalyanpur mohd rafi|aajkal tere mere pyar ke charche": {
+  "unsure": false,
+  "entry": 25,
+  "exit": 140,
+  "confidence": "high",
   "source": "seed"
  },
  "sumedh k pruthvi siddhartha belmannu|scooter song": {
@@ -20083,6 +22986,13 @@
   "confidence": "low",
   "source": "seed"
  },
+ "sunidhi chauhan salim sulaiman|aaja nachle": {
+  "unsure": false,
+  "entry": 21,
+  "exit": 88,
+  "confidence": "high",
+  "source": "seed"
+ },
  "sunidhi chauhan salim sulaiman|halkat jawani": {
   "unsure": true,
   "entry": 14,
@@ -20181,6 +23091,13 @@
   "confidence": "low",
   "source": "seed"
  },
+ "supriya|bira rima jhima syu aaijyo": {
+  "unsure": true,
+  "entry": 16,
+  "exit": 69,
+  "confidence": "low",
+  "source": "seed"
+ },
  "surender romio renuka panwar|mere pachhe pachhe": {
   "unsure": false,
   "entry": 70,
@@ -20223,6 +23140,20 @@
   "confidence": "low",
   "source": "seed"
  },
+ "surjit bindrakhia|dupatta tera satrang da": {
+  "unsure": false,
+  "entry": 61,
+  "exit": 144,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "surjit bindrakhia|lakk tunoo tunoo": {
+  "unsure": false,
+  "entry": 22,
+  "exit": 101,
+  "confidence": "high",
+  "source": "seed"
+ },
  "surjit bindrakhia|mukhda dekh ke": {
   "unsure": false,
   "entry": 150,
@@ -20248,6 +23179,13 @@
   "unsure": true,
   "entry": 49,
   "exit": 120,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "sushant kc|bardali": {
+  "unsure": true,
+  "entry": 101,
+  "exit": 141,
   "confidence": "low",
   "source": "seed"
  },
@@ -20377,10 +23315,24 @@
   "confidence": "high",
   "source": "seed"
  },
+ "tanishk bagchi jubin nautiyal asees kaur|raataan lambiyan": {
+  "unsure": false,
+  "entry": 58,
+  "exit": 130,
+  "confidence": "high",
+  "source": "seed"
+ },
  "tanishk bagchi neelkamal singh paradox simar kaur|naach meri naagin": {
   "unsure": false,
   "entry": 87,
   "exit": 155,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "tanishk bagchi pav dharia nikhita gandhi|najaa new": {
+  "unsure": false,
+  "entry": 40,
+  "exit": 93,
   "confidence": "high",
   "source": "seed"
  },
@@ -20670,6 +23622,20 @@
   "why": "",
   "source": "lyrics"
  },
+ "the prophec|kina chir": {
+  "unsure": true,
+  "entry": 66,
+  "exit": 122,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "the rish jubin nautiyal|barbaad": {
+  "unsure": false,
+  "entry": 157,
+  "exit": 198,
+  "confidence": "high",
+  "source": "seed"
+ },
  "the ronettes|sleigh ride": {
   "unsure": true,
   "entry": 45,
@@ -20873,11 +23839,67 @@
   "confidence": "low",
   "source": "seed"
  },
+ "udit narayan abhijeet maya govind anu malik tanishk bagchi|main khiladi new": {
+  "unsure": true,
+  "entry": 43,
+  "exit": 81,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "udit narayan alka yagnik jaspinder narula shalini mohan kumar sanjay|mehandi rang laayi": {
+  "unsure": false,
+  "entry": 161,
+  "exit": 257,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "udit narayan alka yagnik|chand chhupa badal mein": {
+  "unsure": false,
+  "entry": 0,
+  "exit": null,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "udit narayan alka yagnik|dil ne yeh kaha hain dil se": {
+  "unsure": true,
+  "entry": 203,
+  "exit": 319,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "udit narayan alka yagnik|sajan tumse pyar": {
+  "unsure": false,
+  "entry": 12,
+  "exit": 85,
+  "confidence": "high",
+  "source": "seed"
+ },
  "udit narayan alka yagnik|tere naam": {
   "unsure": true,
   "entry": 86,
   "exit": 181,
   "confidence": "low",
+  "source": "seed"
+ },
+ "udit narayan anuradha paudwal|mujhe neend na aaye": {
+  "unsure": true,
+  "entry": 119,
+  "exit": 204,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "udit narayan kavita krishnamurthy|tu cheez badi hain": {
+  "unsure": false,
+  "entry": 54,
+  "exit": 107,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "udit narayan late madan mohan javed akhtar|main yahaan hoon": {
+  "unsure": false,
+  "entry": 0,
+  "exit": null,
+  "confidence": "high",
   "source": "seed"
  },
  "udit narayan neha kakkar palak muchhal raja hassan|dholida": {
@@ -20891,6 +23913,20 @@
   "unsure": true,
   "entry": 185,
   "exit": 275,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "udit narayan sadhana sargam|pehla nasha": {
+  "unsure": false,
+  "entry": 0,
+  "exit": null,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "udit narayan shah rukh khan|khaike paan banaraswala new": {
+  "unsure": true,
+  "entry": 225,
+  "exit": 274,
   "confidence": "low",
   "source": "seed"
  },
@@ -21265,6 +24301,20 @@
   "confidence": "high",
   "source": "seed"
  },
+ "vayu aastha gill akasa puri|naagin": {
+  "unsure": false,
+  "entry": 3,
+  "exit": 73,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "vayu sharan rawat jasleen royal|betuka": {
+  "unsure": true,
+  "entry": 28,
+  "exit": 69,
+  "confidence": "low",
+  "source": "seed"
+ },
  "vedan h3m|dhoore": {
   "unsure": true,
   "entry": 39,
@@ -21290,6 +24340,13 @@
   "unsure": true,
   "entry": 12,
   "exit": 67,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "vichaar|3 drags": {
+  "unsure": true,
+  "entry": 72,
+  "exit": 133,
   "confidence": "low",
   "source": "seed"
  },
@@ -21608,6 +24665,13 @@
   "confidence": "low",
   "source": "seed"
  },
+ "vishal bhardwaj sunidhi chauhan sukhwinder singh nachiketa chakraborty clinton cerejo|beedi": {
+  "unsure": false,
+  "entry": 35,
+  "exit": 86,
+  "confidence": "high",
+  "source": "seed"
+ },
  "vishal dadlani anusha mani|gulaabo": {
   "unsure": false,
   "entry": 183,
@@ -21622,11 +24686,25 @@
   "confidence": "low",
   "source": "seed"
  },
+ "vishal dadlani hamsika iyer|one two three four get on the dance floor": {
+  "unsure": false,
+  "entry": 33,
+  "exit": 91,
+  "confidence": "high",
+  "source": "seed"
+ },
  "vishal dadlani sachin jigar|kudi nu nachne de": {
   "unsure": true,
   "entry": 22,
   "exit": 77,
   "confidence": "low",
+  "source": "seed"
+ },
+ "vishal dadlani vishal shekhar|tu meri": {
+  "unsure": false,
+  "entry": 6,
+  "exit": 102,
+  "confidence": "high",
   "source": "seed"
  },
  "vishal mishra mika singh jyotica tangri raj shekhar|bhasad macha": {
@@ -21650,10 +24728,31 @@
   "confidence": "high",
   "source": "seed"
  },
+ "vishal mishra raj shekhar|pehle bhi main": {
+  "unsure": true,
+  "entry": 100,
+  "exit": 169,
+  "confidence": "low",
+  "source": "seed"
+ },
  "vishal mishra raj shekhar|tabaahi": {
   "unsure": true,
   "entry": 124,
   "exit": 179,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "vishal mishra|jaanam": {
+  "unsure": true,
+  "entry": 87,
+  "exit": 154,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "vishal mishra|kaise hua": {
+  "unsure": true,
+  "entry": 109,
+  "exit": 152,
   "confidence": "low",
   "source": "seed"
  },
@@ -21668,6 +24767,13 @@
   "unsure": false,
   "entry": 25,
   "exit": 100,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "vishal shekhar atif aslam|dil diyan gallan": {
+  "unsure": false,
+  "entry": 143,
+  "exit": 243,
   "confidence": "high",
   "source": "seed"
  },
@@ -21699,6 +24805,13 @@
   "confidence": "high",
   "source": "seed"
  },
+ "vishal shekhar chinmayi sripada shekhar ravjiani|zehnaseeb": {
+  "unsure": true,
+  "entry": 120,
+  "exit": 163,
+  "confidence": "low",
+  "source": "seed"
+ },
  "vishal shekhar julius packiam vishal dadlani neha bhasin irshad kamil|swag se swagat": {
   "unsure": false,
   "entry": 46,
@@ -21707,14 +24820,11 @@
   "source": "seed"
  },
  "vishal shekhar kk shilpa rao|khuda jaane": {
-  "unsure": false,
-  "entry": 84,
-  "exit": 137,
-  "confidence": "high",
-  "hook_repeats": 5,
-  "lines": 51,
-  "why": "",
-  "source": "lyrics"
+  "unsure": true,
+  "entry": 189,
+  "exit": 245,
+  "confidence": "low",
+  "source": "seed"
  },
  "vishal shekhar marianne d cruz aiman nisha mascarenhas shahid mallya|kukkad": {
   "unsure": true,
@@ -21730,11 +24840,32 @@
   "confidence": "high",
   "source": "seed"
  },
+ "vishal shekhar rahat fateh ali khan|jag ghoomeya": {
+  "unsure": true,
+  "entry": 126,
+  "exit": 192,
+  "confidence": "low",
+  "source": "seed"
+ },
+ "vishal shekhar salim merchant shilpa rao anvita dutt guptan|khuda jaane happily ever after": {
+  "unsure": false,
+  "entry": 10,
+  "exit": 67,
+  "confidence": "high",
+  "source": "seed"
+ },
  "vishal shekhar sanam puri shipra goyal|ishq bulaava": {
   "unsure": false,
   "entry": 44,
   "exit": 99,
   "confidence": "high",
+  "source": "seed"
+ },
+ "vishal shekhar shaan sunidhi chauhan|hey shona": {
+  "unsure": true,
+  "entry": 57,
+  "exit": 102,
+  "confidence": "low",
   "source": "seed"
  },
  "vishal shekhar shekhar ravjiani shreya ghoshal udit narayan vishal dadlani|radha": {
@@ -21950,6 +25081,13 @@
   "confidence": "low",
   "source": "seed"
  },
+ "yashita sharma manish kumar tipu farhan akhtar shankar mahadevan sukhwinder singh|gallan goodiyaan": {
+  "unsure": false,
+  "entry": 31,
+  "exit": 129,
+  "confidence": "high",
+  "source": "seed"
+ },
  "yazin nizar devi sri prasad|charuseela": {
   "unsure": true,
   "entry": 57,
@@ -21961,6 +25099,13 @@
   "unsure": false,
   "entry": 55,
   "exit": 130,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "yo yo honey singh ashok mastie jyotica tangri bonafide koncept|khadke glassy new": {
+  "unsure": false,
+  "entry": 15,
+  "exit": 83,
   "confidence": "high",
   "source": "seed"
  },
@@ -21982,6 +25127,13 @@
   "unsure": false,
   "entry": 15,
   "exit": 63,
+  "confidence": "high",
+  "source": "seed"
+ },
+ "yo yo honey singh jasmine sandlas|devil yaar naa miley": {
+  "unsure": false,
+  "entry": 126,
+  "exit": 156,
   "confidence": "high",
   "source": "seed"
  },
@@ -22020,6 +25172,13 @@
   "confidence": "high",
   "source": "seed"
  },
+ "yo yo honey singh neha kakkar|sunny sunny": {
+  "unsure": false,
+  "entry": 134,
+  "exit": 193,
+  "confidence": "high",
+  "source": "seed"
+ },
  "yo yo honey singh pho|mashooqa": {
   "unsure": true,
   "entry": 129,
@@ -22048,11 +25207,25 @@
   "confidence": "low",
   "source": "seed"
  },
+ "yo yo honey singh simar kaur ishers singhsta she ra sham balkar|dil chori new": {
+  "unsure": false,
+  "entry": 18,
+  "exit": 92,
+  "confidence": "high",
+  "source": "seed"
+ },
  "yo yo honey singh simar kaur singhsta|billionaire": {
   "unsure": false,
   "entry": 66,
   "exit": 123,
   "confidence": "high",
+  "source": "seed"
+ },
+ "yo yo honey singh tahmina arsalan|ashk": {
+  "unsure": true,
+  "entry": 148,
+  "exit": 212,
+  "confidence": "low",
   "source": "seed"
  },
  "yo yo honey singh the shams|bonita": {
@@ -22090,6 +25263,13 @@
   "confidence": "high",
   "source": "seed"
  },
+ "yo yo honey singh|dheere dheere new": {
+  "unsure": false,
+  "entry": 102,
+  "exit": 160,
+  "confidence": "high",
+  "source": "seed"
+ },
  "yo yo honey singh|jhoom sharaabi": {
   "unsure": true,
   "entry": 80,
@@ -22097,11 +25277,25 @@
   "confidence": "low",
   "source": "seed"
  },
+ "yo yo honey singh|lashkare": {
+  "unsure": false,
+  "entry": 153,
+  "exit": 233,
+  "confidence": "high",
+  "source": "seed"
+ },
  "yo yo honey singh|love dose": {
   "unsure": true,
   "entry": 112,
   "exit": 153,
   "confidence": "low",
+  "source": "seed"
+ },
+ "yo yo honey singh|lungi dance": {
+  "unsure": false,
+  "entry": 9,
+  "exit": 105,
+  "confidence": "high",
   "source": "seed"
  },
  "yo yo honey singh|money money": {
