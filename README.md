@@ -81,6 +81,11 @@ one fades into the next over three seconds. Full songs open as a YouTube playlis
 and the picks live in the page address, so the link can be shared; it rebuilds from
 that day's charts.
 
+**YouTube set** plays the current order in one visible YouTube embed. Add verified
+intro/exit times by video ID in `CUES` in `web/hook-player.js`. With no cue it starts
+at the beginning. Unavailable embeds can be skipped or opened on YouTube. This mode
+cuts between videos; it does not blend YouTube audio. Run `node --test test_hook_player.js`.
+
 **Party screen** puts the same player full screen: two decks with their state, the
 song large on a spinning record, a progress bar, a "booth" line that says what the
 player is doing (starting, fading, skipping a song with no preview), Skip, Play full
