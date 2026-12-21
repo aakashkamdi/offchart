@@ -5,8 +5,8 @@ import { YouTubePlayer } from './YouTubePlayer';
 import { PlaybackBar } from './PlaybackBar';
 import { useRoom } from './useRoom';
 
-const box = 'border-[3px] border-black bg-white shadow-[5px_5px_0_0_#000]';
-const btn = 'border-[3px] border-black px-3 py-1.5 font-bold uppercase tracking-wide active:translate-x-[2px] active:translate-y-[2px] disabled:opacity-40';
+const box = 'panel';
+const btn = 'border border-line px-3 py-1.5 font-mono text-sm font-bold uppercase tracking-widest transition hover:border-acc hover:text-acc active:translate-y-[1px] disabled:opacity-40';
 const label = 'font-mono text-xs uppercase tracking-widest';
 
 export function Room({ code }: { code: string }) {
@@ -17,21 +17,21 @@ export function Room({ code }: { code: string }) {
   return (
     <div className="mx-auto max-w-3xl px-4 pb-24 pt-6">
       <header className="flex flex-wrap items-center gap-3">
-        <a href="/" className="text-2xl font-black tracking-tight">QUEUE</a>
-        <span className={`${label} border-[3px] border-black px-2 py-1`}>room {code}</span>
-        <button className={`${btn} bg-white`} onClick={() => {
+        <a href="/" className="text-2xl font-black tracking-[.18em] [text-shadow:0_0_14px_rgba(255,45,70,.7)]">QUEUE</a>
+        <span className={`${label} border border-line px-2 py-1`}>room {code}</span>
+        <button className={`${btn} bg-panel`} onClick={() => {
           navigator.clipboard?.writeText(location.href).then(() => { setCopied(true); setTimeout(() => setCopied(false), 1500); });
         }}>{copied ? 'Copied' : 'Copy link'}</button>
         <span className="ml-auto font-mono text-xs">you are <b>{r.me.name}</b></span>
       </header>
 
       {r.status !== 'online' && (
-        <div role="status" className={`${box} mt-4 flex items-center gap-3 bg-[#ffe500] p-3`}>
+        <div role="status" className={`${box} hot mt-4 flex items-center gap-3 p-3`}>
           <span className="font-bold">
             {r.status === 'connecting' ? 'Connecting…' : `Offline. Retrying in ${r.retryIn}s.`}
           </span>
           <span className="text-sm">Your votes and adds are kept and sent when you are back.</span>
-          {r.status === 'offline' && <button className={`${btn} ml-auto bg-white`} onClick={r.retryNow}>Retry now</button>}
+          {r.status === 'offline' && <button className={`${btn} ml-auto bg-panel`} onClick={r.retryNow}>Retry now</button>}
         </div>
       )}
       {r.notice && (
@@ -50,7 +50,7 @@ export function Room({ code }: { code: string }) {
             <PlaybackBar sync={r.sync} durationMs={room.nowPlaying.durationMs} serverOffset={r.serverOffset} />
             <YouTubePlayer videoIds={room.nowPlaying.youtubeIds} sync={r.sync} serverOffset={r.serverOffset} />
             <div className="mt-4 flex items-center gap-3">
-              <button className={`${btn} ${r.skipping ? 'bg-black text-white' : 'bg-white'}`}
+              <button className={`${btn} ${r.skipping ? 'btn-on' : 'bg-panel'}`}
                 aria-pressed={r.skipping} disabled={r.skipping} onClick={r.skip}>
                 {r.skipping ? 'Voted skip' : 'Vote skip'}
               </button>
@@ -67,13 +67,13 @@ export function Room({ code }: { code: string }) {
       {r.adds.length > 0 && (
         <ul className="mt-4 space-y-2" aria-label="Songs being added">
           {r.adds.map((p) => (
-            <li key={p.msgId} className={`${box} flex flex-wrap items-center gap-3 p-3 ${p.error ? 'bg-[#ffd6d6]' : 'opacity-70'}`}>
+            <li key={p.msgId} className={`${box} flex flex-wrap items-center gap-3 p-3 ${p.error ? 'err' : 'opacity-70'}`}>
               <span className="font-bold">{p.track.title}</span><span className="text-sm">{p.track.artist}</span>
               {p.error ? (
                 <span className="ml-auto flex items-center gap-2">
                   <span className="text-sm">{p.error}</span>
-                  {p.retryable && <button className={`${btn} bg-white`} onClick={() => r.retryAdd(p)}>Retry</button>}
-                  <button className={`${btn} bg-white`} onClick={() => r.dropAdd(p)}>Dismiss</button>
+                  {p.retryable && <button className={`${btn} bg-panel`} onClick={() => r.retryAdd(p)}>Retry</button>}
+                  <button className={`${btn} bg-panel`} onClick={() => r.dropAdd(p)}>Dismiss</button>
                 </span>
               ) : <span className={`${label} ml-auto`}>adding…</span>}
             </li>
@@ -91,7 +91,7 @@ export function Room({ code }: { code: string }) {
           {room?.queue.map((q, i) => {
             const mine = r.myVote(q);
             return (
-              <li key={q.id} className={`${box} flex items-center gap-3 p-3 ${i === 0 ? 'bg-[#ffe500]' : ''}`}>
+              <li key={q.id} className={`${box} flex items-center gap-3 p-3 ${i === 0 ? 'hot' : ''}`}>
                 <span className="w-6 text-right font-mono text-sm">{i + 1}</span>
                 <div className="min-w-0 flex-1">
                   <p className="truncate font-bold">{q.title}</p>
@@ -100,10 +100,10 @@ export function Room({ code }: { code: string }) {
                 </div>
                 <div className="flex items-center gap-1">
                   <button aria-label={`Vote up ${q.title}`} aria-pressed={mine === 'up'}
-                    className={`${btn} px-2 ${mine === 'up' ? 'bg-black text-white' : 'bg-white'}`} onClick={() => r.vote(q, 'up')}>▲</button>
+                    className={`${btn} px-2 ${mine === 'up' ? 'btn-on' : 'bg-panel'}`} onClick={() => r.vote(q, 'up')}>▲</button>
                   <span className="w-8 text-center font-mono font-bold" aria-label="net votes">{r.net(q)}</span>
                   <button aria-label={`Vote down ${q.title}`} aria-pressed={mine === 'down'}
-                    className={`${btn} px-2 ${mine === 'down' ? 'bg-black text-white' : 'bg-white'}`} onClick={() => r.vote(q, 'down')}>▼</button>
+                    className={`${btn} px-2 ${mine === 'down' ? 'btn-on' : 'bg-panel'}`} onClick={() => r.vote(q, 'down')}>▼</button>
                 </div>
               </li>
             );
@@ -145,22 +145,22 @@ function AddTracks({ onAdd }: { onAdd: (t: FoundTrack) => void }) {
         <label className={label} htmlFor="q">Add a song: search, or paste a link</label>
         <input id="q" value={q} onChange={(e) => setQ(e.target.value)} autoComplete="off"
           placeholder="Search title or artist, or paste a deezer.com/track/… link"
-          className="mt-2 w-full border-[3px] border-black px-3 py-2 text-lg outline-none focus:bg-[#ffe500]/20" />
+          className="mt-2 w-full border border-line bg-panel px-3 py-2 text-lg outline-none focus:border-acc" />
       </form>
       {res.error && (
-        <div className="mt-3 flex items-center gap-3 border-[3px] border-black bg-[#ffd6d6] p-2" role="alert">
+        <div className="mt-3 flex items-center gap-3 err border p-2" role="alert">
           <span>{res.error}</span>
-          <button className={`${btn} ml-auto bg-white`} onClick={() => run(q)}>Retry</button>
+          <button className={`${btn} ml-auto bg-panel`} onClick={() => run(q)}>Retry</button>
         </div>
       )}
-      <ul className={`mt-3 divide-y-[3px] divide-black ${res.loading ? 'opacity-50' : ''}`}>
+      <ul className={`mt-3 divide-y divide-line ${res.loading ? 'opacity-50' : ''}`}>
         {res.tracks?.map((t) => (
           <li key={t.id} className="flex items-center gap-3 py-2">
             <div className="min-w-0 flex-1">
               <p className="truncate font-bold">{t.title}</p>
               <p className="truncate text-sm">{t.artist}</p>
             </div>
-            <button className={`${btn} bg-[#ffe500]`} onClick={() => onAdd(t)} aria-label={`Add ${t.title}`}>Add</button>
+            <button className={`${btn} btn-on`} onClick={() => onAdd(t)} aria-label={`Add ${t.title}`}>Add</button>
           </li>
         ))}
         {res.tracks && !res.tracks.length && <li className="py-2 font-mono text-sm">No match.</li>}
