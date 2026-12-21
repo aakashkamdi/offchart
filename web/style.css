@@ -116,7 +116,8 @@ button.cov::after{
   display:grid;place-items:center;border-radius:50%;font-size:8px;padding-left:1px;
   background:var(--bg);color:var(--ink);border:1px solid var(--line);
 }
-button.cov.on::after{content:"\25A0";padding-left:0;background:var(--acc);color:#0b0b0d;border-color:var(--acc)}
+button.cov.on::after,.tr.now button.cov::after{content:"\25A0";padding-left:0;background:var(--acc);color:#0b0b0d;border-color:var(--acc)}
+.tr.now .ti{color:var(--acc)}
 
 /* exports */
 .ex{display:flex;gap:8px;flex-wrap:wrap;margin-top:20px}
@@ -202,3 +203,17 @@ button.cov.on::after{content:"\25A0";padding-left:0;background:var(--acc);color:
 .gl b{color:var(--ink);font-variant-numeric:tabular-nums}
 .gn{margin:10px 0 0;font-size:12px;color:var(--dim)}
 .g-m{background:#338ced}.g-f{background:#e76624}.g-b{background:#00a888}.g-o{background:#d28e05}.g-n{background:#4a4a52}
+
+/* set: the picks are real checkboxes and radios, drawn as chips */
+.setf fieldset{border:0;padding:0;margin:0 0 18px;min-width:0;display:flex;flex-wrap:wrap;gap:8px}
+.setf legend{padding:0;margin:0 0 10px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink);font-weight:700}
+.setf legend span{color:var(--dim);font-weight:400;letter-spacing:.04em;text-transform:none;margin-left:8px}
+.setf div{display:contents}
+.pick{position:relative;cursor:pointer}
+.pick input{position:absolute;inset:0;opacity:0;margin:0;cursor:pointer}
+.pick span{display:block;font-size:13px;color:var(--mut);border:1px solid var(--line);border-radius:999px;padding:7px 13px}
+.pick b{font-weight:400;color:var(--dim);font-variant-numeric:tabular-nums;margin-left:3px}
+.pick:hover span{border-color:var(--acc);color:var(--ink)}
+.pick input:checked+span{background:var(--acc);border-color:var(--acc);color:#0b0b0d;font-weight:600}
+.pick input:checked+span b{color:#0b0b0d}
+.pick input:focus-visible+span{outline:2px solid var(--acc);outline-offset:2px}

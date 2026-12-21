@@ -178,6 +178,6 @@
     paint();
   });
 
-  window.offchart = { row: row, paint: paint, youtubeAll: youtubeAll };
+  window.offchart = { row: row, paint: paint, youtubeAll: youtubeAll, copy: copy, flash: flash, stop: stop };
   paint();
 })();
