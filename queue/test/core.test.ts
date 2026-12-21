@@ -45,6 +45,19 @@ test('artist penalty = (lastIndexInLast5Plays + 1) / 5', () => {
   near(score(e, z.id) - score(e, y.id), 3 * (2 / 5)); // B is index 1
 });
 
+test('the artist playing now is penalised, and only once', () => {
+  const e = new AuxRoomEngine();
+  e.addTrack(T('Same', 'a', 0.7)); // playing now, nothing finished yet
+  const again = T('Same', 'b', 0.7), other = T('Other', 'b', 0.7);
+  e.addTrack(again); e.addTrack(other);
+  near(score(e, other.id) - score(e, again.id), 3 * (1 / 5)); // [Same]: index 0
+  assert.notEqual(e.nextTrack()!.id, again.id); // it does not follow itself
+  // now [Same(finished), Other(playing)]: Same is index 0, not counted again
+  const late = T('Same', 'c', 0.7), fresh = T('New', 'c', 0.7);
+  e.addTrack(late); e.addTrack(fresh);
+  near(score(e, fresh.id) - score(e, late.id), 3 * (1 / 5));
+});
+
 test('every 4th pick goes to whoever waited longest', () => {
   const e = new AuxRoomEngine();
   e.addTrack(T('A', 'loud')); // pick 1

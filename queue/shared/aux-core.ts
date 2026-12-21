@@ -94,7 +94,10 @@ export class AuxRoomEngine {
 
   getRankedQueue(targetEnergy = 0.7): Array<QueuedTrack & { score: number }> {
     const now = Date.now();
-    const recentArtists = this.history.slice(-5).map((t) => t.artist.toLowerCase());
+    // the song playing now counts as the newest play, so its artist cannot follow
+    // itself; inside nextTrack() it is already the last history entry, so not twice
+    const playing = this.nowPlaying && this.history.at(-1) !== this.nowPlaying ? [this.nowPlaying] : [];
+    const recentArtists = [...this.history, ...playing].slice(-5).map((t) => t.artist.toLowerCase());
 
     return [...this.queue]
       .map((item) => {
