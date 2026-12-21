@@ -1,0 +1,10 @@
+name = "offchart-cuts"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+# Free plan. D1's free tier covers 5 million rows read and 100k written a day, which is
+# far more than a correction queue needs.
+[[d1_databases]]
+binding = "DB"
+database_name = "offchart-cuts"
+database_id = "REPLACE_WITH_THE_ID_FROM_wrangler_d1_create"
