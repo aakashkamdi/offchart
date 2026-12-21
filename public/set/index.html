@@ -18,8 +18,9 @@
 <a href="/delhi/">Delhi</a>
 <a href="/playlists/">Playlists</a>
 <a href="/set/" class="on">Set</a>
+<a href="/tune/">Tune</a>
 <a href="/engine/">Engine</a></nav>
-  <span class="stamp" data-built="2026-12-21T15:08:49+00:00">Refreshed 21 Dec 2026, 20:38 IST</span>
+  <span class="stamp" data-built="2026-12-21T14:39:53+00:00">Refreshed 21 Dec 2026, 20:09 IST</span>
 </header>
 <main>
 
@@ -47,21 +48,10 @@
     <button class="btn" id="set-party">Party screen</button>
     <button class="btn ghost" id="set-play">Play the set</button>
     <button class="btn ghost" id="set-next" hidden>Next</button>
-    <button class="btn ghost" type="button" id="set-hook" hidden>YouTube set</button>
     <a class="btn ghost" id="set-yt" target="_blank" rel="noopener" hidden>Open as YouTube playlist</a>
     <button class="btn ghost" data-addall>Add all to my playlist</button>
     <button class="btn ghost" id="set-share">Copy link to this set</button>
   </div>
-  <section class="hook-panel" id="hook-panel" aria-labelledby="hook-title" hidden>
-    <h2 id="hook-title">YouTube set</h2>
-    <p>Verified cues start at the hook. Other videos start at the beginning.</p>
-    <div class="hook-host"></div>
-    <p class="hook-status" role="status"></p>
-    <button class="btn hook-resume" type="button" disabled>Play video</button>
-    <button class="btn ghost hook-next" type="button" disabled>Next video</button>
-    <button class="btn ghost hook-stop" type="button">Close video player</button>
-    <a class="btn ghost hook-link" target="_blank" rel="noopener" hidden>Watch on YouTube</a>
-  </section>
   <ol class="tracks" id="set-out"></ol>
 </section>
 <div class="party" id="party" role="dialog" aria-modal="true" aria-label="Party screen" hidden>
@@ -104,8 +94,8 @@
   shared link builds from that day's charts.
   <strong>What it cannot do:</strong> order by tempo or energy, because no free source
   gives a tempo for most of these songs and none for the India chart, or know how big
-  the room is. The excerpt you hear is the 30 seconds Apple chose for the preview. The optional YouTube set opens matching
-  videos in a separate player; a chart match can be wrong. A request on the party screen goes into this browser's set
+  the room is. The excerpt you hear is the 30 seconds Apple chose for the preview; full
+  songs open on YouTube. A request on the party screen goes into this browser's set
   only: there is no server, so guests cannot send one from their phones.</p>
 </section>
 
@@ -121,10 +111,10 @@
   <p><strong>What does not exist.</strong> No city-level listening chart is published for
   any Indian city, and no state-level chart exists at all, free or paid. City pages say so
   rather than inventing a number. Spotify and Apple links are search links unless noted.</p>
-  <p class="tiny">Built 21 Dec 2026, 15:08 UTC. One lyric line per track,
+  <p class="tiny">Built 21 Dec 2026, 14:59 UTC. One lyric line per track,
   linked, never full lyrics.</p>
 </footer>
 <script src="../app.js" defer></script>
-<script src="../hook-player.js" defer></script><script src="../set.js" defer></script>
+<script src="../set.js" defer></script>
 </body>
 </html>
