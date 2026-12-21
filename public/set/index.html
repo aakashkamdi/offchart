@@ -30,6 +30,7 @@
   charts, what kind, who has to be on it, how long. Every song carries the reason it
   is there. Then it plays the 30 second previews back to back, each one fading into
   the next.</p>
+  <p class="occs"><a class="occ occ-xmas" href="?c=world&amp;k=Holiday&amp;n=20">Christmas party? <b>16 songs</b> &rarr;</a><a class="occ occ-bolly" href="?c=india&amp;k=Bollywood&amp;n=20">Bollywood night? <b>12 songs</b> &rarr;</a><a class="occ occ-tamil" href="?c=india&amp;k=Tamil&amp;n=20">Tamil night? <b>7 songs</b> &rarr;</a></p>
 </section>
 <section class="block">
   <form class="setf" id="set-form">
@@ -43,7 +44,8 @@
   </form>
   <p class="bl" id="set-status" aria-live="polite">Loading the charts.</p>
   <div class="ex" id="set-actions" hidden>
-    <button class="btn" id="set-play">Play the set</button>
+    <button class="btn" id="set-party">Party screen</button>
+    <button class="btn ghost" id="set-play">Play the set</button>
     <button class="btn ghost" id="set-next" hidden>Next</button>
     <a class="btn ghost" id="set-yt" target="_blank" rel="noopener" hidden>Open as YouTube playlist</a>
     <button class="btn ghost" data-addall>Add all to my playlist</button>
@@ -51,6 +53,38 @@
   </div>
   <ol class="tracks" id="set-out"></ol>
 </section>
+<div class="party" id="party" role="dialog" aria-modal="true" aria-label="Party screen" hidden>
+  <div class="lights" aria-hidden="true"><i></i><i></i><i></i><i></i><b></b><b></b></div>
+  <div class="pt">
+    <span class="mark">offchart<span class="dot">.</span></span>
+    <span class="pill" id="p-sum"></span>
+    <button class="x" id="p-exit" aria-label="Close the party screen">&times;</button>
+  </div>
+  <div class="decks"><span id="p-da">Deck A</span><span id="p-db">Deck B</span></div>
+  <div class="stage">
+    <div class="disc"><img id="p-art" alt=""></div>
+    <div class="np">
+      <p class="np-n" id="p-pos"></p>
+      <h2 id="p-ti"></h2>
+      <p class="np-a" id="p-ar"></p>
+      <p class="np-w" id="p-why"></p>
+      <div class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+    </div>
+  </div>
+  <div class="prog"><i id="p-bar"></i></div>
+  <p class="booth"><b>Booth</b> <span id="p-log" aria-live="polite"></span></p>
+  <p class="upn" id="p-next"></p>
+  <div class="pbtn">
+    <button class="btn big" id="p-go">Play</button>
+    <button class="btn ghost big" id="p-skip">Skip</button>
+    <a class="btn ghost big" id="p-full" target="_blank" rel="noopener">Play full</a>
+  </div>
+  <form class="req" id="p-req">
+    <input id="p-req-in" list="p-req-list" placeholder="Request a song from today's charts" autocomplete="off">
+    <datalist id="p-req-list"></datalist>
+    <button class="btn ghost" type="submit">Plays next</button>
+  </form>
+</div>
 <section class="src">
   <p><strong>How the set is ordered:</strong> songs from the charts you pick, filtered by
   the genre tag and release decade Apple gives them. Guest list songs go in first, the
@@ -60,7 +94,8 @@
   <strong>What it cannot do:</strong> order by tempo or energy, because no free source
   gives a tempo for most of these songs and none for the India chart, or know how big
   the room is. The excerpt you hear is the 30 seconds Apple chose for the preview; full
-  songs open on YouTube.</p>
+  songs open on YouTube. A request on the party screen goes into this browser's set
+  only: there is no server, so guests cannot send one from their phones.</p>
 </section>
 
 </main>
@@ -75,7 +110,7 @@
   <p><strong>What does not exist.</strong> No city-level listening chart is published for
   any Indian city, and no state-level chart exists at all, free or paid. City pages say so
   rather than inventing a number. Spotify and Apple links are search links unless noted.</p>
-  <p class="tiny">Built 21 Dec 2026, 13:27 UTC. One lyric line per track,
+  <p class="tiny">Built 21 Dec 2026, 13:37 UTC. One lyric line per track,
   linked, never full lyrics.</p>
 </footer>
 <script src="../app.js" defer></script>

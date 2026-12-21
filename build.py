@@ -676,6 +676,16 @@ def one_click(songs):
     return yt + '<button class="btn ghost" data-addall>Add all to my playlist</button>'
 
 
+def just_dropped(s, days=14):
+    """True when the song came out in the `days` before the snapshot was taken."""
+    try:
+        age = (datetime.fromisoformat(BUILD_STAMP.replace("Z", "+00:00")).date()
+               - datetime.fromisoformat(s.get("released", "")[:10]).date()).days
+    except ValueError:
+        return False
+    return 0 <= age <= days
+
+
 def track_rows(songs, show_rank=True, limit=None):
     out = []
     for i, s in enumerate(songs[:limit] if limit else songs, start=1):
@@ -708,8 +718,10 @@ def track_rows(songs, show_rank=True, limit=None):
                 esc(json.dumps({k: s.get(k, "") for k in ROW_FIELDS})))
             + ('<span class="rk">%d</span>' % i if show_rank else '')
             + cov
-            + '<span class="tx"><span class="ti">%s</span><span class="ar">%s</span>'
-              '<span class="mt">%s</span></span>' % (esc(s["title"]), esc(s["artist"]), meta)
+            + '<span class="tx"><span class="ti">%s%s</span><span class="ar">%s</span>'
+              '<span class="mt">%s</span></span>' % (
+                  esc(s["title"]), ' <span class="new">Just dropped</span>' if just_dropped(s) else "",
+                  esc(s["artist"]), meta)
             + '<span class="lk">%s</span>' % "".join(links)
             + '</li>')
     return "\n".join(out)
@@ -917,7 +929,12 @@ def render_site(payload):
             '<span class="ct">%s</span>'
             '</a>' % (p["slug"], esc(p["name"]), stat, esc(line)))
     hero_top = world["songs"][0] if world["songs"] else None
+    tops = [(p["name"], x) for i in range(6) for p in payload["places"]
+            if p["kind"] != "city" and i < len(p["songs"]) for x in [p["songs"][i]]]
+    tick = "".join('<span><b>#%d %s</b> %s &middot; %s</span>'
+                   % (x["rank"], esc(n), esc(x["title"]), esc(x["artist"])) for n, x in tops)
     body = f"""
+<div class="ticker" aria-label="Top of the charts"><div class="tk">{tick}</div><div class="tk" aria-hidden="true">{tick}</div></div>
 <section class="hero">
   <p class="kick">Place-first music</p>
   <h1>What a place is<br>actually playing.</h1>
@@ -1015,6 +1032,7 @@ def render_site(payload):
     {track_rows(p['songs'], limit=30)}
   </ul>
   <div class="ex" data-slug="{slug}">
+    <a class="btn" href="{root}set/?c={'india' if p['kind'] == 'city' else slug}">Play as a set</a>
     {one_click(p['songs'][:30])}
     <button class="btn ghost" data-copy="txt">Copy tracklist</button>
     <button class="btn ghost" data-copy="csv">Copy CSV (ISRC)</button>
@@ -1234,6 +1252,17 @@ def render_set(payload):
     charts = "".join(pick("checkbox", "c", p["slug"], "%s <b>%d</b>" % (esc(p["name"]), len(p["songs"])), True)
                      for p in payload["places"] if p["kind"] != "city")
     sizes = "".join(pick("radio", "n", n, "%d songs" % n, n == 20) for n in (10, 20, 30))
+    # a shortcut is offered only while the charts hold enough songs for it
+    kinds = {(p["slug"], x.get("genre")) for p in payload["places"] for x in p["songs"]}
+    count = lambda c, k: sum(1 for p in payload["places"] if p["slug"] == c
+                             for x in p["songs"] if x.get("genre") == k)
+    occasions = "".join(
+        '<a class="occ occ-%s" href="?c=%s&amp;k=%s&amp;n=20">%s <b>%d songs</b> &rarr;</a>'
+        % (cls, c, urllib.parse.quote_plus(k), label, count(c, k))
+        for cls, label, c, k in (("xmas", "Christmas party?", "world", "Holiday"),
+                                 ("bolly", "Bollywood night?", "india", "Bollywood"),
+                                 ("tamil", "Tamil night?", "india", "Tamil"))
+        if (c, k) in kinds and count(c, k) >= 5)
     body = f"""
 <section class="phead">
   <p class="kick">From this data only</p>
@@ -1242,6 +1271,7 @@ def render_set(payload):
   charts, what kind, who has to be on it, how long. Every song carries the reason it
   is there. Then it plays the 30 second previews back to back, each one fading into
   the next.</p>
+  <p class="occs">{occasions}</p>
 </section>
 <section class="block">
   <form class="setf" id="set-form">
@@ -1255,7 +1285,8 @@ def render_set(payload):
   </form>
   <p class="bl" id="set-status" aria-live="polite">Loading the charts.</p>
   <div class="ex" id="set-actions" hidden>
-    <button class="btn" id="set-play">Play the set</button>
+    <button class="btn" id="set-party">Party screen</button>
+    <button class="btn ghost" id="set-play">Play the set</button>
     <button class="btn ghost" id="set-next" hidden>Next</button>
     <a class="btn ghost" id="set-yt" target="_blank" rel="noopener" hidden>Open as YouTube playlist</a>
     <button class="btn ghost" data-addall>Add all to my playlist</button>
@@ -1263,6 +1294,38 @@ def render_set(payload):
   </div>
   <ol class="tracks" id="set-out"></ol>
 </section>
+<div class="party" id="party" role="dialog" aria-modal="true" aria-label="Party screen" hidden>
+  <div class="lights" aria-hidden="true"><i></i><i></i><i></i><i></i><b></b><b></b></div>
+  <div class="pt">
+    <span class="mark">offchart<span class="dot">.</span></span>
+    <span class="pill" id="p-sum"></span>
+    <button class="x" id="p-exit" aria-label="Close the party screen">&times;</button>
+  </div>
+  <div class="decks"><span id="p-da">Deck A</span><span id="p-db">Deck B</span></div>
+  <div class="stage">
+    <div class="disc"><img id="p-art" alt=""></div>
+    <div class="np">
+      <p class="np-n" id="p-pos"></p>
+      <h2 id="p-ti"></h2>
+      <p class="np-a" id="p-ar"></p>
+      <p class="np-w" id="p-why"></p>
+      <div class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+    </div>
+  </div>
+  <div class="prog"><i id="p-bar"></i></div>
+  <p class="booth"><b>Booth</b> <span id="p-log" aria-live="polite"></span></p>
+  <p class="upn" id="p-next"></p>
+  <div class="pbtn">
+    <button class="btn big" id="p-go">Play</button>
+    <button class="btn ghost big" id="p-skip">Skip</button>
+    <a class="btn ghost big" id="p-full" target="_blank" rel="noopener">Play full</a>
+  </div>
+  <form class="req" id="p-req">
+    <input id="p-req-in" list="p-req-list" placeholder="Request a song from today's charts" autocomplete="off">
+    <datalist id="p-req-list"></datalist>
+    <button class="btn ghost" type="submit">Plays next</button>
+  </form>
+</div>
 <section class="src">
   <p><strong>How the set is ordered:</strong> songs from the charts you pick, filtered by
   the genre tag and release decade Apple gives them. Guest list songs go in first, the
@@ -1272,7 +1335,8 @@ def render_set(payload):
   <strong>What it cannot do:</strong> order by tempo or energy, because no free source
   gives a tempo for most of these songs and none for the India chart, or know how big
   the room is. The excerpt you hear is the 30 seconds Apple chose for the preview; full
-  songs open on YouTube.</p>
+  songs open on YouTube. A request on the party screen goes into this browser's set
+  only: there is no server, so guests cannot send one from their phones.</p>
 </section>
 """
     write_page(os.path.join("set", "index.html"), page_shell(

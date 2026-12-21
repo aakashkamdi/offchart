@@ -90,10 +90,7 @@
     var q = new URLSearchParams(new FormData(form)), n = +q.get('n') || 20;
     set = makeSet(data.places, { charts: q.getAll('c'), kinds: q.getAll('k'), eras: q.getAll('e'),
       guests: q.getAll('g'), n: n, order: q.get('o') });
-    var out = $('set-out');
-    out.innerHTML = '';
-    set.forEach(function (s) { out.appendChild(window.offchart.row(s, s.why)); });
-    window.offchart.paint();
+    draw();
     $('set-status').textContent = !q.getAll('c').length ? 'Pick at least one chart.'
       : !set.length ? 'Nothing on these charts matches. Untick a kind or a decade.'
       : (set.length === 1 ? '1 song' : set.length + ' songs, each') + ' with the reason it is here.' +
@@ -103,35 +100,77 @@
     $('set-yt').hidden = !yt;
     $('set-yt').href = yt;
     history.replaceState(null, '', '?' + q);
+    $('p-sum').textContent = q.getAll('c').concat(q.getAll('k'), q.getAll('e')).join(' \u00b7 ') +
+      ' \u00b7 ' + set.length + ' songs';
+  }
+  function draw() {
+    var out = $('set-out');
+    out.innerHTML = '';
+    set.forEach(function (s) { out.appendChild(window.offchart.row(s, s.why)); });
+    window.offchart.paint();
+    mark();
   }
 
   // ---- the player: two decks, so the next preview can start under the one ending
   var FADE = 3, decks = [new Audio(), new Audio()], deck = 0, now = -1, tick = 0, solo = false;
   function mark() {
     Array.prototype.forEach.call($('set-out').children, function (li, i) {
-      li.classList.toggle('now', i === now);
+      li.classList.toggle('playing', i === now);
     });
     $('set-play').textContent = now < 0 ? 'Play the set' : 'Stop';
     $('set-next').hidden = now < 0;
+    $('p-go').textContent = now < 0 ? 'Play' : 'Stop';
+    $('party').classList.toggle('live', now >= 0);
+    $('p-da').className = now >= 0 && deck === 0 ? 'on' : '';
+    $('p-db').className = now >= 0 && deck === 1 ? 'on' : '';
+    $('p-da').textContent = 'Deck A \u00b7 ' + (now < 0 ? 'standby' : deck === 0 ? 'live' : 'up next');
+    $('p-db').textContent = 'Deck B \u00b7 ' + (now < 0 ? 'standby' : deck === 1 ? 'live' : 'up next');
+    var at = now < 0 ? 0 : now, s = set[at], nx = set[at + 1];
+    if (!s) return;
+    if ($('p-ti').textContent !== s.title) {
+      $('p-ti').textContent = s.title;
+      // restart the landing animation for every new song
+      $('p-ti').classList.remove('land');
+      void $('p-ti').offsetWidth;
+      $('p-ti').classList.add('land');
+    }
+    $('p-ar').textContent = s.artist;
+    $('p-why').textContent = s.why || 'requested';
+    $('p-pos').textContent = (now < 0 ? 'First up' : 'Now playing') + ' \u00b7 ' + (at + 1) + ' of ' + set.length;
+    $('p-art').src = (s.artwork || '').replace(/\d+x\d+bb/, '600x600bb');
+    $('p-full').href = s.youtube ? 'https://www.youtube.com/watch?v=' + s.youtube
+      : 'https://www.youtube.com/results?search_query=' + encodeURIComponent(s.artist + ' ' + s.title);
+    $('p-next').textContent = nx ? 'Up next: ' + nx.title + ' \u00b7 ' + nx.artist : 'Last song of the set';
+  }
+  // the booth line says what the player is doing, one thing at a time
+  function log(msg) {
+    var el = $('p-log');
+    el.textContent = msg;
+    el.classList.remove('in');
+    void el.offsetWidth;
+    el.classList.add('in');
   }
   function halt() {
     clearInterval(tick);
     decks.forEach(function (d) { d.pause(); });
+    $('p-bar').style.width = '0';
     now = -1;
     mark();
   }
   function go(i) {
-    while (i < set.length && !set[i].preview) i++;
-    if (i >= set.length) return halt();
+    while (i < set.length && !set[i].preview) log('No preview for ' + set[i++].title + ', moving on');
+    if (i >= set.length) { log('That was the set. Press Play to run it again.'); return halt(); }
     var was = now, old = decks[deck], fresh = solo || old.paused;
     var a = solo ? old : decks[deck = 1 - deck];
     now = i;
     mark();
     a.src = set[i].preview;
     a.volume = fresh ? 1 : 0;
+    log(fresh ? 'Starting with ' + set[i].title
+              : 'Fading into ' + set[i].title + ' on deck ' + (deck ? 'B' : 'A'));
     a.play().catch(function () {
       if (now !== i) return;  // stopped or skipped while this one was still loading
-      if (fresh) return halt();
+      if (fresh) { log('The browser would not play ' + set[i].title + '. Press Play.'); return halt(); }
       // the second deck was refused (some phones want a tap for each player): keep
       // to the deck that is playing and change songs when it ends, without the fade
       clearInterval(tick);
@@ -153,6 +192,8 @@
   }
   decks.forEach(function (d) {
     d.addEventListener('timeupdate', function () {
+      if (d === decks[deck] && now >= 0 && d.duration)
+        $('p-bar').style.width = (100 * d.currentTime / d.duration) + '%';
       if (!solo && d === decks[deck] && now >= 0 && now + 1 < set.length &&
           d.duration - d.currentTime < FADE) go(now + 1);
     });
@@ -161,10 +202,44 @@
     });
   });
 
+  // ---- the party screen: the same player, full screen, with a request box
+  function party(open) {
+    $('party').hidden = !open;
+    document.body.classList.toggle('partying', open);
+    var fs = document.documentElement.requestFullscreen;
+    if (open && fs) fs.call(document.documentElement).catch(function () {});
+    if (!open && document.fullscreenElement) document.exitFullscreen().catch(function () {});
+    if (open) { mark(); $('p-go').focus(); }
+    else $('set-party').focus();
+  }
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && !$('party').hidden) party(false);
+  });
+  $('p-req').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var v = $('p-req-in').value, all = pool(data.places, data.places.map(function (p) { return p.slug; }));
+    var s = all.filter(function (x) { return x.title + ' \u00b7 ' + x.artist === v; })[0] ||
+      all.filter(function (x) { return norm(x.title + ' ' + x.artist).indexOf(norm(v)) >= 0; })[0];
+    if (!v.trim() || !s) return log(v.trim() ? 'Nothing called "' + v + '" on today\'s charts' : 'Type a song first');
+    var at = set.findIndex(function (x) { return x.title === s.title && x.artist === s.artist; });
+    if (at >= 0 && at <= now) return log(s.title + ' already played in this set');
+    if (at >= 0) s = set.splice(at, 1)[0];
+    s.why = 'requested';
+    set.splice(now + 1, 0, s);
+    $('p-req-in').value = '';
+    draw();
+    log('Request in: ' + s.title + ' plays next');
+  });
+
   form.addEventListener('change', function () { refresh(); });
   document.addEventListener('click', function (e) {
-    var t = e.target.closest('#set-play, #set-next, #set-share, [data-preview]');
+    var t = e.target.closest('#set-play, #set-next, #set-share, #set-party, #p-exit, #p-go, #p-skip, #p-full, [data-preview]');
     if (!t) return;
+    if (t.id === 'set-party') { party(true); if (now < 0) { window.offchart.stop(); go(0); } return; }
+    if (t.id === 'p-exit') return party(false);
+    if (t.id === 'p-skip') { if (now >= 0) log('Skipped ' + set[now].title); return go(now + 1); }
+    if (t.id === 'p-full') { halt(); return log('Playing ' + set[now < 0 ? 0 : now].title + ' in full on YouTube'); }
+    if (t.id === 'p-go') t = $('set-play');
     if (t.id === 'set-share') {
       return window.offchart.copy(location.href).then(function (ok) {
         window.offchart.flash(t, ok ? 'Link copied' : 'Copy failed');
@@ -180,6 +255,8 @@
     .then(function (r) { return r.json(); })
     .then(function (d) {
       data = d;
+      $('p-req-list').innerHTML = pool(d.places, d.places.map(function (p) { return p.slug; }))
+        .map(function (x) { return '<option value="' + esc(x.title + ' \u00b7 ' + x.artist) + '">'; }).join('');
       var q = new URLSearchParams(location.search);
       if (!q.toString()) return refresh();
       Array.prototype.forEach.call(form.elements, function (el) {

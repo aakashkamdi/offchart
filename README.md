@@ -81,6 +81,18 @@ one fades into the next over three seconds. Full songs open as a YouTube playlis
 and the picks live in the page address, so the link can be shared; it rebuilds from
 that day's charts.
 
+**Party screen** puts the same player full screen: two decks with their state, the
+song large on a spinning record, a progress bar, a "booth" line that says what the
+player is doing (starting, fading, skipping a song with no preview), Skip, Play full
+(on YouTube) and Stop. "Request a song" puts any song on today's charts next in the
+set. There is no server, so requests come from this browser only, not guests' phones.
+
+Shortcuts above the form ("Christmas party?", "Bollywood night?", "Tamil night?") fill
+it in, and each shows only while its chart holds at least five songs of that kind.
+Every chart page has a "Play as a set" button, and songs out in the 14 days before the
+snapshot carry a "Just dropped" sticker. All motion is switched off for people whose
+system asks for reduced motion.
+
 It does not order by tempo or energy: Deezer gives a tempo for about half of the
 World chart and none of the India chart, so that order would be a guess. Check the
 ordering with `node test_set.js`.
