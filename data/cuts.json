@@ -5209,6 +5209,16 @@
   "confidence": "low",
   "source": "seed"
  },
+ "bruce springsteen|santa claus is comin to town live at c w post college greenvale ny december 1975": {
+  "unsure": false,
+  "entry": 58,
+  "exit": 112,
+  "confidence": "high",
+  "hook_repeats": 12,
+  "lines": 53,
+  "why": "",
+  "source": "lyrics"
+ },
  "bruno mars anderson paak silk sonic|leave the door open": {
   "unsure": true,
   "entry": 12,
@@ -5641,11 +5651,6 @@
  "cheema y gur sidhu|jackpot": {
   "unsure": true,
   "why": "the hook runs too short to cut",
-  "source": "lyrics"
- },
- "cheema y gur sidhu|loa": {
-  "unsure": true,
-  "why": "nothing repeats, so no hook to find",
   "source": "lyrics"
  },
  "cheema y gur sidhu|louie v": {
@@ -9132,16 +9137,6 @@
   "exit": 253,
   "confidence": "low",
   "source": "seed"
- },
- "hugel imael angel ultra nate|movin to the sun": {
-  "unsure": false,
-  "entry": 32,
-  "exit": 85,
-  "confidence": "high",
-  "hook_repeats": 4,
-  "lines": 18,
-  "why": "",
-  "source": "lyrics"
  },
  "iggy azalea|fancy": {
   "unsure": false,
@@ -18410,6 +18405,11 @@
   "confidence": "high",
   "source": "seed"
  },
+ "rasraj ji maharaj|hanuman chalisa lofi": {
+  "unsure": true,
+  "why": "the hook runs too short to cut",
+  "source": "lyrics"
+ },
  "ratan kudi|dhakkan khol de kalalan": {
   "unsure": true,
   "entry": 42,
@@ -20912,11 +20912,11 @@
  },
  "shashwat sachdev jasmine sandlas satinder sartaaj|jaiye sajana": {
   "unsure": false,
-  "entry": 54,
-  "exit": 108,
+  "entry": 22,
+  "exit": 73,
   "confidence": "high",
-  "hook_repeats": 4,
-  "lines": 27,
+  "hook_repeats": 10,
+  "lines": 71,
   "why": "",
   "source": "lyrics"
  },
