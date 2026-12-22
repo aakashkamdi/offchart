@@ -115,16 +115,20 @@
   // Two decks, so the next track can come up under the one that is ending. Each track
   // starts at its cut rather than at the top of the video, and stops when the cut ends.
   // A track with no video id falls back to its 30 second preview, which has no cut.
-  // iOS blocks volume control on an embedded video, so there we cut instead of fading.
-  var FADE = 3, now = -1, tick = 0, live = 'A', solo = false, preloaded = -1;
+  // iOS blocks volume control on an embedded video, and a phone has no room to show two
+  // videos, so there one deck plays and we cut instead of fading.
+  var FADE = 3, now = -1, tick = 0, live = 'A', preloaded = -1;
   var players = {}, ready = {}, pending = {}, apiQueue = [], apiReady = false;
   var IOS = /iPhone|iPad|iPod/.test(navigator.userAgent) ||
             (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
   var audio = new Audio(), mount = document.createElement('div');
 
-  mount.className = 'decks-hidden';
-  mount.setAttribute('aria-hidden', 'true');
+  // the videos stay in one place on screen: moving an iframe would reload it
+  mount.className = 'dock';
+  mount.setAttribute('role', 'region');
+  mount.setAttribute('aria-label', 'YouTube player');
   document.body.appendChild(mount);
+  function oneDeck() { return IOS || window.innerWidth < 760; }
 
   function fmt(t) {
     t = Math.max(0, Math.round(t || 0));
@@ -164,8 +168,8 @@
     var box = document.createElement('div');
     mount.appendChild(box);
     players[side] = new YT.Player(box, {
-      width: '320', height: '180',
-      playerVars: { controls: 0, disablekb: 1, rel: 0, playsinline: 1, origin: location.origin },
+      width: '356', height: '200',
+      playerVars: { rel: 0, playsinline: 1, origin: location.origin },
       events: {
         onReady: function (e) {
           ready[side] = true;
@@ -235,7 +239,7 @@
   // load the next track onto the other deck while this one is still playing
   function preload() {
     var nx = set[now + 1];
-    if (!nx || !nx.youtube) return;
+    if (!nx || !nx.youtube || oneDeck()) return;
     preloaded = now + 1;
     var other = live === 'A' ? 'B' : 'A';
     withApi(function () {
@@ -258,6 +262,8 @@
     $('set-next').hidden = now < 0;
     $('p-go').textContent = now < 0 ? 'Play' : 'Stop';
     $('party').classList.toggle('live', now >= 0);
+    document.body.classList.toggle('docked', now >= 0 && !!set[now].youtube);
+    mount.dataset.live = live;
     $('p-da').className = now >= 0 && live === 'A' ? 'on' : '';
     $('p-db').className = now >= 0 && live === 'B' ? 'on' : '';
     $('p-da').textContent = 'Deck A \u00b7 ' + (now < 0 ? 'standby' : live === 'A' ? 'live' : 'up next');
@@ -304,7 +310,7 @@
     }
     if (i >= set.length) { log('That was the set. Press Play to run it again.'); return halt(); }
     var was = now, s = set[i], prev = was >= 0 ? set[was] : null;
-    var fade = was >= 0 && !IOS && !solo && prev && prev.youtube && s.youtube;
+    var fade = was >= 0 && !oneDeck() && prev && prev.youtube && s.youtube;
     var out = fade ? live : null;
     if (fade) live = live === 'A' ? 'B' : 'A';
     now = i;
@@ -315,15 +321,16 @@
       withApi(function () {
         player(side);
         whenReady(side, function (p) {
+          if (now !== i) return; // stopped or skipped while YouTube was loading
           try {
-            if (preloaded === i) p.seekTo(c.start, true);
+            if (fade && preloaded === i) p.seekTo(c.start, true);
             else p.loadVideoById({ videoId: s.youtube, startSeconds: c.start });
             p.setVolume(fade ? 0 : 100);
             p.playVideo();
           } catch (e) {}
           if (fade) crossfade(side, out);
           log((fade ? 'Fading into ' : 'Starting ') + s.title + ' at ' + fmt(c.start) +
-              ' on deck ' + side + (IOS ? ' \u00b7 iPhone cuts, it cannot fade' : ''));
+              ' on deck ' + side + (oneDeck() ? ' \u00b7 one deck here, so it cuts' : ''));
         });
       });
     } else {

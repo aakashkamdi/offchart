@@ -76,15 +76,11 @@ the biggest song opens or closes. `web/set.js` then:
 - never plays the same lead artist twice in a row while another song is left;
 - shows the reason beside every song.
 
-**Play the set** runs the 30 second previews back to back on two players, so each
-one fades into the next over three seconds. Full songs open as a YouTube playlist,
-and the picks live in the page address, so the link can be shared; it rebuilds from
-that day's charts.
-
-**YouTube set** plays the current order in one visible YouTube embed. Add verified
-intro/exit times by video ID in `CUES` in `web/hook-player.js`. With no cue it starts
-at the beginning. Unavailable embeds can be skipped or opened on YouTube. This mode
-cuts between videos; it does not blend YouTube audio. Run `node --test test_hook_player.js`.
+**Play the set** plays each song's YouTube video from its cut, in a dock at the bottom
+of the screen that stays visible while it plays. Wide screens use two decks and fade
+between them; phones and iPads use one and cut. A song with no video plays its 30
+second preview. The picks live in the page address, so the link can be shared; it
+rebuilds from that day's charts.
 
 **Party screen** puts the same player full screen: two decks with their state, the
 song large on a spinning record, a progress bar, a "booth" line that says what the

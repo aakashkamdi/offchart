@@ -1665,8 +1665,8 @@ def render_set(payload):
   shared link builds from that day's charts.
   <strong>What it cannot do:</strong> order by tempo or energy, because no free source
   gives a tempo for most of these songs and none for the India chart, or know how big
-  the room is. The excerpt you hear is the 30 seconds Apple chose for the preview; full
-  songs open on YouTube. A request on the party screen goes into this browser's set
+  the room is. Songs play from YouTube, and a matched video can be the wrong one; a
+  song with no video plays the 30 seconds Apple chose for its preview. A request on the party screen goes into this browser's set
   only: there is no server, so guests cannot send one from their phones.</p>
 </section>
 """
