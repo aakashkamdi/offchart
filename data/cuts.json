@@ -5209,16 +5209,6 @@
   "confidence": "low",
   "source": "seed"
  },
- "bruce springsteen|santa claus is comin to town live at c w post college greenvale ny december 1975": {
-  "unsure": false,
-  "entry": 58,
-  "exit": 112,
-  "confidence": "high",
-  "hook_repeats": 12,
-  "lines": 53,
-  "why": "",
-  "source": "lyrics"
- },
  "bruno mars anderson paak silk sonic|leave the door open": {
   "unsure": true,
   "entry": 12,
@@ -5625,16 +5615,6 @@
   "confidence": "high",
   "hook_repeats": 9,
   "lines": 41,
-  "why": "",
-  "source": "lyrics"
- },
- "cheema y gur sidhu|g star": {
-  "unsure": false,
-  "entry": 14,
-  "exit": 68,
-  "confidence": "high",
-  "hook_repeats": 8,
-  "lines": 43,
   "why": "",
   "source": "lyrics"
  },
@@ -15880,6 +15860,16 @@
   "why": "no usable duration",
   "source": "lyrics"
  },
+ "olivia rodrigo|take me home 4 christmas": {
+  "unsure": false,
+  "entry": 47,
+  "exit": 101,
+  "confidence": "high",
+  "hook_repeats": 8,
+  "lines": 49,
+  "why": "",
+  "source": "lyrics"
+ },
  "olivia rodrigo|the cure": {
   "unsure": false,
   "entry": 135,
@@ -18415,6 +18405,11 @@
   "confidence": "high",
   "source": "seed"
  },
+ "rasraj ji maharaj|hanuman chalisa lofi": {
+  "unsure": true,
+  "why": "the hook runs too short to cut",
+  "source": "lyrics"
+ },
  "ratan kudi|dhakkan khol de kalalan": {
   "unsure": true,
   "entry": 42,
@@ -19478,6 +19473,16 @@
   "exit": 130,
   "confidence": "high",
   "source": "seed"
+ },
+ "sai abhyankkar shruti haasan vivek|pavazha malli from think indie": {
+  "unsure": false,
+  "entry": 98,
+  "exit": 152,
+  "confidence": "high",
+  "hook_repeats": 3,
+  "lines": 65,
+  "why": "",
+  "source": "lyrics"
  },
  "sai abhyankkar sublahshini vinayak sasikumar|jaalakaari": {
   "unsure": false,
