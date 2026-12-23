@@ -22,15 +22,17 @@ wrangler d1 execute offchart-cuts --remote --file=./schema.sql
 wrangler deploy
 ```
 
-Then set the Worker's URL on the build so the site knows where to send votes:
+The same three steps can be done with the Cloudflare API, given a token with D1 edit and
+Workers Scripts edit: create the database, run each statement of `schema.sql` against it,
+then upload `worker.js` as the script `offchart-cuts` with a D1 binding named `DB`.
 
-```
-CUTS_WORKER=https://offchart-cuts.<account>.workers.dev python build.py
-```
-
-The GitHub Action passes the same value from a repository variable of the same name, so
-the URL is not in the code. With it unset the build still works: it keeps the cuts already
-committed, and `/tune` says plainly that voting is not connected.
+The page never calls the Worker's own address. The site carries one function,
+`api/cuts/...`, that forwards to it, and the deployment keeps that address in
+`CUTS_WORKER_URL`, an environment variable on the deployment rather than a file here. The
+build writes `/api/cuts` into `public/data/config.json` as the address the page uses, so
+no account hostname appears in this repository or on the site. With `CUTS_WORKER` unset
+the build keeps the cuts already committed, and `/tune` says plainly that voting is not
+connected.
 
 ## Endpoints
 

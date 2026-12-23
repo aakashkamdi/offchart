@@ -1729,23 +1729,33 @@ def write_party(seed, mash, places_out, cuts):
 
 
 def render_tune(party):
-    """The correction queue. Only tracks the machine could not place, in full.
+    """The correction queue. Only tracks the machine could not place.
 
     A vote here changes nothing on its own: five listeners have to agree before a cut
     moves, and until then the proposed cut stays exactly as it is."""
     queue = [t for t in party["tracks"] if t["unsure"] and t.get("youtube")]
+    offered = queue[:600]
+    # the page can only hand out the tracks it is given, so it says what it is given
+    if len(queue) > len(offered):
+        kick = "%d of %d tracks waiting" % (len(offered), len(queue))
+        more = (" This page offers the first %d of them; the rest are not open for voting "
+                "yet." % len(offered))
+    else:
+        kick = "%d tracks waiting" % len(queue)
+        more = ""
     with open(os.path.join(PUB, "data", "config.json"), "w", encoding="utf-8") as f:
         json.dump({"cuts_worker": WORKER}, f)
     with open(os.path.join(PUB, "data", "tune.json"), "w", encoding="utf-8") as f:
         json.dump({"generated": party["generated"], "waiting": len(queue),
-                   "tracks": queue[:600]}, f, ensure_ascii=False, separators=(",", ":"))
+                   "offered": len(offered), "tracks": offered},
+                  f, ensure_ascii=False, separators=(",", ":"))
     body = f"""
 <section class="phead">
-  <p class="kick">{len(queue)} tracks waiting</p>
+  <p class="kick">{kick}</p>
   <h1>Tune</h1>
   <p class="sub">These are the tracks the build could not place: no timed lyrics, or a
   mashup with nothing to read. Listen, then say where it should start and where it should
-  stop. A cut only moves when five listeners agree, and until then nothing changes.</p>
+  stop. A cut only moves when five listeners agree, and until then nothing changes.{more}</p>
 </section>
 <section class="block">
   <div id="tune" class="tune">

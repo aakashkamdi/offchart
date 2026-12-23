@@ -25,11 +25,11 @@ jobs:
           python-version: "3.12"
 
       - name: Build the charts
-        # The vote store's address comes from a repository variable, so the Worker's
-        # URL is not written into the code. Unset, the build keeps the committed cuts
-        # and /tune says plainly that voting is not connected.
+        # The page talks to the vote store through its own /api/cuts path, so no
+        # account address is written into the site or this repository. Unset, the build
+        # keeps the committed cuts and /tune says voting is not connected.
         env:
-          CUTS_WORKER: ${{ vars.CUTS_WORKER }}
+          CUTS_WORKER: /api/cuts
         run: python build.py
 
       - name: Commit the daily snapshot
