@@ -27,9 +27,30 @@
     return out.sort(function (a, b) { return a.rank - b.rank; });
   }
 
+  // Warm up, peak about two thirds in, wind down: quietest first, with every third song
+  // from the top held back for the way down. A song with no energy figure sits mid-way.
+  function arc(songs) {
+    function e(s) { return s.energy || 5; }
+    var up = songs.slice().sort(function (a, b) { return e(a) - e(b); }), down = [];
+    for (var i = up.length - 2; i > 0; i -= 3) down.push(up.splice(i, 1)[0]);
+    return up.concat(down);
+  }
+  // take up to n in order, but never the same lead artist twice in a row while another is left
+  function spread(queue, n) {
+    var out = [], prev = null;
+    while (queue.length && out.length < n) {
+      var i = queue.findIndex(function (s) { return names(s.artist)[0] !== prev; });
+      var s = queue.splice(i < 0 ? 0 : i, 1)[0];
+      prev = names(s.artist)[0];
+      out.push(s);
+    }
+    return out;
+  }
+
   // o: {charts, kinds, eras, guests, n, order}. Guest list songs go first, the rest
   // follow by chart position, and no lead artist plays twice in a row while another
-  // song is left. Every song keeps the reason it is in the set.
+  // song is left. Order 'arc' picks the same songs, then lines them up by energy.
+  // Every song keeps the reason it is in the set.
   function makeSet(places, o) {
     var songs = pool(places, o.charts).filter(function (s) {
       return (!o.kinds.length || o.kinds.indexOf(s.genre) >= 0) &&
@@ -38,17 +59,13 @@
     songs.forEach(function (s) {
       s.guest = names(s.artist).filter(function (n) { return o.guests.indexOf(n) >= 0; })[0] || '';
       s.why = (s.guest ? 'guest list: ' + s.guest + ' \u00b7 ' : '') + s.on.join(' and ') +
-        (s.n_countries > 1 ? ' \u00b7 on ' + s.n_countries + ' country charts' : '');
+        (s.n_countries > 1 ? ' \u00b7 on ' + s.n_countries + ' country charts' : '') +
+        (o.order === 'arc' && s.energy ? ' \u00b7 energy ' + s.energy + ' of 10' : '');
     });
     var queue = songs.filter(function (s) { return s.guest; })
       .concat(songs.filter(function (s) { return !s.guest; }));
-    var out = [], prev = null;
-    while (queue.length && out.length < o.n) {
-      var i = queue.findIndex(function (s) { return names(s.artist)[0] !== prev; });
-      var s = queue.splice(i < 0 ? 0 : i, 1)[0];
-      prev = names(s.artist)[0];
-      out.push(s);
-    }
+    var out = spread(queue, o.n);
+    if (o.order === 'arc') out = spread(arc(out), o.n);
     return o.order === 'up' ? out.reverse() : out;
   }
 
@@ -94,7 +111,9 @@
     $('set-status').textContent = !q.getAll('c').length ? 'Pick at least one chart.'
       : !set.length ? 'Nothing on these charts matches. Untick a kind or a decade.'
       : (set.length === 1 ? '1 song' : set.length + ' songs, each') + ' with the reason it is here.' +
-        (set.length < n ? ' That is every match: untick a kind or a decade for more.' : '');
+        (set.length < n ? ' That is every match: untick a kind or a decade for more.' : '') +
+        (q.get('o') === 'arc' && !set.some(function (s) { return s.energy; })
+          ? ' No energy figures for these songs yet, so this is chart order.' : '');
     $('set-actions').hidden = !set.length;
     var yt = window.offchart.youtubeAll(set);
     $('set-yt').hidden = !yt;

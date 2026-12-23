@@ -224,6 +224,30 @@ def deezer_track(artist, title):
     return {"isrc": "", "deezer": "", "album": ""}
 
 
+def energy_of(bpm, gain):
+    """1 (quiet and slow) to 10 (loud and fast) from Deezer's tempo and loudness; 0 if unknown.
+
+    shortcut: a rough stand-in for how a song feels. Loudness follows the mastering era,
+    so old recordings read low, and Deezer has a tempo for only about half the songs.
+    Upgrade when a free source gives a real energy figure."""
+    if gain is None:
+        return 0
+    loud = min(1.0, max(0.0, (gain + 18) / 12))  # -18 dB is a quiet old record, -6 a loud new one
+    if not bpm:
+        return round(1 + 9 * loud)
+    while bpm < 80:  # half-time and double-time readings are the same beat
+        bpm *= 2
+    while bpm > 160:
+        bpm /= 2
+    return round(1 + 9 * (loud + (bpm - 80) / 80) / 2)
+
+
+def deezer_energy(link):
+    d = get_json("https://api.deezer.com/track/" + link.rsplit("/", 1)[-1], tries=2, polite=0.1) if link else None
+    d = d if isinstance(d, dict) else {}
+    return {"bpm": d.get("bpm") or 0, "energy": energy_of(d.get("bpm"), d.get("gain"))}
+
+
 def lrclib_line(artist, title):
     params = {"track_name": title, "artist_name": artist}
     url = "https://lrclib.net/api/search?" + urllib.parse.urlencode(params)
@@ -780,6 +804,9 @@ def build():
         if not s.get("album"):
             s["album"] = dz["album"]
         s["spotify"] = spotify_search(s["artist"], s["title"])
+    # tempo and loudness for the Set page's energy order; few workers, Deezer allows 50 calls in 5 seconds
+    for k, e in zip(keys, pmap(lambda k: deezer_energy(pool[k]["deezer"]), keys, workers=3)):
+        pool[k].update(e)
 
     # ---- artist gender per credit; one at a time, MusicBrainz allows one call a second.
     # Answers are kept between runs, or this alone takes the build from 6 minutes to 30.
@@ -1612,7 +1639,8 @@ def render_set(payload):
     <fieldset><legend>4 &middot; Guest list <span>optional, their songs go in first</span></legend><div id="set-guests"></div></fieldset>
     <fieldset><legend>5 &middot; How long</legend>{sizes}</fieldset>
     <fieldset><legend>6 &middot; Which way</legend>{pick("radio", "o", "down", "Biggest song first", True)}
-      {pick("radio", "o", "up", "Biggest song last", False)}</fieldset>
+      {pick("radio", "o", "up", "Biggest song last", False)}
+      {pick("radio", "o", "arc", "Warm up, peak, wind down", False)}</fieldset>
   </form>
   <p class="bl" id="set-status" aria-live="polite">Loading the charts.</p>
   <div class="ex" id="set-actions" hidden>
@@ -1663,9 +1691,12 @@ def render_set(payload):
   rest follow by chart position, and no lead artist plays twice in a row while another
   song is left. The link in the address bar holds your picks, not the songs, so a
   shared link builds from that day's charts.
-  <strong>What it cannot do:</strong> order by tempo or energy, because no free source
-  gives a tempo for most of these songs and none for the India chart, or know how big
-  the room is. Songs play from YouTube, and a matched video can be the wrong one; a
+  <strong>Warm up, peak, wind down</strong> keeps the same songs and lines them up by an
+  energy figure from 1 to 10, with the peak about two thirds in. The figure is a rough
+  estimate from Deezer's loudness for the song and, for about half of them, its tempo;
+  old recordings read low, and a song Deezer does not have sits in the middle.
+  <strong>What it cannot do:</strong> hear the songs, match beats or know how big the
+  room is. Songs play from YouTube, and a matched video can be the wrong one; a
   song with no video plays the 30 seconds Apple chose for its preview. A request on the party screen goes into this browser's set
   only: there is no server, so guests cannot send one from their phones.</p>
 </section>
