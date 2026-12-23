@@ -210,17 +210,36 @@ def only_one_place(world_rows):
 
 # ---------------------------------------------------------------- enrichment
 
+def deezer_get(url):
+    """Deezer answers a call over its quota (50 in 5 seconds) with an error body, so wait and ask again."""
+    for _ in range(3):
+        d = get_json(url, tries=2)
+        if not (isinstance(d, dict) and (d.get("error") or {}).get("code") == 4):
+            return d if isinstance(d, dict) else {}
+        time.sleep(2)
+    return {}
+
+
 def deezer_track(artist, title):
-    q = 'artist:"%s" track:"%s"' % (artist.replace('"', ""), title.replace('"', ""))
-    url = "https://api.deezer.com/search?" + urllib.parse.urlencode({"q": q, "limit": 3})
-    d = get_json(url, tries=2)
-    for t in (d or {}).get("data", []) or []:
-        if norm(t.get("title", "")) == norm(title) or norm(title) in norm(t.get("title", "")):
-            return {
-                "isrc": t.get("isrc") or "",
-                "deezer": t.get("link") or "",
-                "album": (t.get("album") or {}).get("title", ""),
-            }
+    # Deezer's exact search often comes back empty for a song it has, so ask again in
+    # plain words: the lead artist and the title without its brackets. That search is
+    # loose, so its answer must also carry the lead artist's name.
+    lead = re.split(r",\s+|\s+&\s+", artist)[0]
+    plain = re.sub(r"\s*[(\[].*$", "", title) or title
+    exact = 'artist:"%s" track:"%s"' % (artist.replace('"', ""), title.replace('"', ""))
+    for q, want, who in ((exact, title, ""), ("%s %s" % (lead, plain), plain, lead)):
+        if q != exact and not (norm(want) and norm(who)):
+            break  # a name or title we cannot compare, such as one not in Latin script
+        d = deezer_get("https://api.deezer.com/search?" + urllib.parse.urlencode({"q": q, "limit": 3}))
+        # an exact title before a longer one, so the song wins over its remix
+        for t in sorted(d.get("data", []) or [], key=lambda t: norm(t.get("title", "")) != norm(want)):
+            if norm(want) in norm(t.get("title", "")) and \
+                    norm(who) in norm((t.get("artist") or {}).get("name", "")):
+                return {
+                    "isrc": t.get("isrc") or "",
+                    "deezer": t.get("link") or "",
+                    "album": (t.get("album") or {}).get("title", ""),
+                }
     return {"isrc": "", "deezer": "", "album": ""}
 
 
@@ -228,7 +247,7 @@ def energy_of(bpm, gain):
     """1 (quiet and slow) to 10 (loud and fast) from Deezer's tempo and loudness; 0 if unknown.
 
     shortcut: a rough stand-in for how a song feels. Loudness follows the mastering era,
-    so old recordings read low, and Deezer has a tempo for only about half the songs.
+    so old recordings read low, and Deezer has a tempo for only about a quarter of the songs.
     Upgrade when a free source gives a real energy figure."""
     if gain is None:
         return 0
@@ -243,8 +262,7 @@ def energy_of(bpm, gain):
 
 
 def deezer_energy(link):
-    d = get_json("https://api.deezer.com/track/" + link.rsplit("/", 1)[-1], tries=2, polite=0.1) if link else None
-    d = d if isinstance(d, dict) else {}
+    d = deezer_get("https://api.deezer.com/track/" + link.rsplit("/", 1)[-1]) if link else {}
     return {"bpm": d.get("bpm") or 0, "energy": energy_of(d.get("bpm"), d.get("gain"))}
 
 
@@ -1693,7 +1711,7 @@ def render_set(payload):
   shared link builds from that day's charts.
   <strong>Warm up, peak, wind down</strong> keeps the same songs and lines them up by an
   energy figure from 1 to 10, with the peak about two thirds in. The figure is a rough
-  estimate from Deezer's loudness for the song and, for about half of them, its tempo;
+  estimate from Deezer's loudness for the song and, where Deezer has one, its tempo;
   old recordings read low, and a song Deezer does not have sits in the middle.
   <strong>What it cannot do:</strong> hear the songs, match beats or know how big the
   room is. The excerpt you hear is the 30 seconds Apple chose for the preview; full
