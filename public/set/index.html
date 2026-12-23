@@ -41,7 +41,8 @@
     <fieldset><legend>4 &middot; Guest list <span>optional, their songs go in first</span></legend><div id="set-guests"></div></fieldset>
     <fieldset><legend>5 &middot; How long</legend><label class="pick"><input type="radio" name="n" value="10"><span>10 songs</span></label><label class="pick"><input type="radio" name="n" value="20" checked><span>20 songs</span></label><label class="pick"><input type="radio" name="n" value="30"><span>30 songs</span></label></fieldset>
     <fieldset><legend>6 &middot; Which way</legend><label class="pick"><input type="radio" name="o" value="down" checked><span>Biggest song first</span></label>
-      <label class="pick"><input type="radio" name="o" value="up"><span>Biggest song last</span></label></fieldset>
+      <label class="pick"><input type="radio" name="o" value="up"><span>Biggest song last</span></label>
+      <label class="pick"><input type="radio" name="o" value="arc"><span>Warm up, peak, wind down</span></label></fieldset>
   </form>
   <p class="bl" id="set-status" aria-live="polite">Loading the charts.</p>
   <div class="ex" id="set-actions" hidden>
@@ -92,10 +93,13 @@
   rest follow by chart position, and no lead artist plays twice in a row while another
   song is left. The link in the address bar holds your picks, not the songs, so a
   shared link builds from that day's charts.
-  <strong>What it cannot do:</strong> order by tempo or energy, because no free source
-  gives a tempo for most of these songs and none for the India chart, or know how big
-  the room is. Songs play from YouTube, and a matched video can be the wrong one; a
-  song with no video plays the 30 seconds Apple chose for its preview. A request on the party screen goes into this browser's set
+  <strong>Warm up, peak, wind down</strong> keeps the same songs and lines them up by an
+  energy figure from 1 to 10, with the peak about two thirds in. The figure is a rough
+  estimate from Deezer's loudness for the song and, where Deezer has one, its tempo;
+  old recordings read low, and a song Deezer does not have sits in the middle.
+  <strong>What it cannot do:</strong> hear the songs, match beats or know how big the
+  room is. The excerpt you hear is the 30 seconds Apple chose for the preview; full
+  songs open on YouTube. A request on the party screen goes into this browser's set
   only: there is no server, so guests cannot send one from their phones.</p>
 </section>
 
@@ -111,7 +115,7 @@
   <p><strong>What does not exist.</strong> No city-level listening chart is published for
   any Indian city, and no state-level chart exists at all, free or paid. City pages say so
   rather than inventing a number. Spotify and Apple links are search links unless noted.</p>
-  <p class="tiny">Built 23 Dec 2026, 08:56 UTC. One lyric line per track,
+  <p class="tiny">Built 23 Dec 2026, 11:23 UTC. One lyric line per track,
   linked, never full lyrics.</p>
 </footer>
 <script src="../app.js" defer></script>

@@ -210,18 +210,60 @@ def only_one_place(world_rows):
 
 # ---------------------------------------------------------------- enrichment
 
+def deezer_get(url):
+    """Deezer answers a call over its quota (50 in 5 seconds) with an error body, so wait and ask again."""
+    for _ in range(3):
+        d = get_json(url, tries=2)
+        if not (isinstance(d, dict) and (d.get("error") or {}).get("code") == 4):
+            return d if isinstance(d, dict) else {}
+        time.sleep(2)
+    return {}
+
+
 def deezer_track(artist, title):
-    q = 'artist:"%s" track:"%s"' % (artist.replace('"', ""), title.replace('"', ""))
-    url = "https://api.deezer.com/search?" + urllib.parse.urlencode({"q": q, "limit": 3})
-    d = get_json(url, tries=2)
-    for t in (d or {}).get("data", []) or []:
-        if norm(t.get("title", "")) == norm(title) or norm(title) in norm(t.get("title", "")):
-            return {
-                "isrc": t.get("isrc") or "",
-                "deezer": t.get("link") or "",
-                "album": (t.get("album") or {}).get("title", ""),
-            }
+    # Deezer's exact search often comes back empty for a song it has, so ask again in
+    # plain words: the lead artist and the title without its brackets. That search is
+    # loose, so its answer must also carry the lead artist's name.
+    lead = re.split(r",\s+|\s+&\s+", artist)[0]
+    plain = re.sub(r"\s*[(\[].*$", "", title) or title
+    exact = 'artist:"%s" track:"%s"' % (artist.replace('"', ""), title.replace('"', ""))
+    for q, want, who in ((exact, title, ""), ("%s %s" % (lead, plain), plain, lead)):
+        if q != exact and not (norm(want) and norm(who)):
+            break  # a name or title we cannot compare, such as one not in Latin script
+        d = deezer_get("https://api.deezer.com/search?" + urllib.parse.urlencode({"q": q, "limit": 3}))
+        # an exact title before a longer one, so the song wins over its remix
+        for t in sorted(d.get("data", []) or [], key=lambda t: norm(t.get("title", "")) != norm(want)):
+            if norm(want) in norm(t.get("title", "")) and \
+                    norm(who) in norm((t.get("artist") or {}).get("name", "")):
+                return {
+                    "isrc": t.get("isrc") or "",
+                    "deezer": t.get("link") or "",
+                    "album": (t.get("album") or {}).get("title", ""),
+                }
     return {"isrc": "", "deezer": "", "album": ""}
+
+
+def energy_of(bpm, gain):
+    """1 (quiet and slow) to 10 (loud and fast) from Deezer's tempo and loudness; 0 if unknown.
+
+    shortcut: a rough stand-in for how a song feels. Loudness follows the mastering era,
+    so old recordings read low, and Deezer has a tempo for only about a quarter of the songs.
+    Upgrade when a free source gives a real energy figure."""
+    if gain is None:
+        return 0
+    loud = min(1.0, max(0.0, (gain + 18) / 12))  # -18 dB is a quiet old record, -6 a loud new one
+    if not bpm:
+        return round(1 + 9 * loud)
+    while bpm < 80:  # half-time and double-time readings are the same beat
+        bpm *= 2
+    while bpm > 160:
+        bpm /= 2
+    return round(1 + 9 * (loud + (bpm - 80) / 80) / 2)
+
+
+def deezer_energy(link):
+    d = deezer_get("https://api.deezer.com/track/" + link.rsplit("/", 1)[-1]) if link else {}
+    return {"bpm": d.get("bpm") or 0, "energy": energy_of(d.get("bpm"), d.get("gain"))}
 
 
 def lrclib_line(artist, title):
@@ -780,6 +822,9 @@ def build():
         if not s.get("album"):
             s["album"] = dz["album"]
         s["spotify"] = spotify_search(s["artist"], s["title"])
+    # tempo and loudness for the Set page's energy order; few workers, Deezer allows 50 calls in 5 seconds
+    for k, e in zip(keys, pmap(lambda k: deezer_energy(pool[k]["deezer"]), keys, workers=3)):
+        pool[k].update(e)
 
     # ---- artist gender per credit; one at a time, MusicBrainz allows one call a second.
     # Answers are kept between runs, or this alone takes the build from 6 minutes to 30.
@@ -1612,7 +1657,8 @@ def render_set(payload):
     <fieldset><legend>4 &middot; Guest list <span>optional, their songs go in first</span></legend><div id="set-guests"></div></fieldset>
     <fieldset><legend>5 &middot; How long</legend>{sizes}</fieldset>
     <fieldset><legend>6 &middot; Which way</legend>{pick("radio", "o", "down", "Biggest song first", True)}
-      {pick("radio", "o", "up", "Biggest song last", False)}</fieldset>
+      {pick("radio", "o", "up", "Biggest song last", False)}
+      {pick("radio", "o", "arc", "Warm up, peak, wind down", False)}</fieldset>
   </form>
   <p class="bl" id="set-status" aria-live="polite">Loading the charts.</p>
   <div class="ex" id="set-actions" hidden>
@@ -1663,10 +1709,13 @@ def render_set(payload):
   rest follow by chart position, and no lead artist plays twice in a row while another
   song is left. The link in the address bar holds your picks, not the songs, so a
   shared link builds from that day's charts.
-  <strong>What it cannot do:</strong> order by tempo or energy, because no free source
-  gives a tempo for most of these songs and none for the India chart, or know how big
-  the room is. Songs play from YouTube, and a matched video can be the wrong one; a
-  song with no video plays the 30 seconds Apple chose for its preview. A request on the party screen goes into this browser's set
+  <strong>Warm up, peak, wind down</strong> keeps the same songs and lines them up by an
+  energy figure from 1 to 10, with the peak about two thirds in. The figure is a rough
+  estimate from Deezer's loudness for the song and, where Deezer has one, its tempo;
+  old recordings read low, and a song Deezer does not have sits in the middle.
+  <strong>What it cannot do:</strong> hear the songs, match beats or know how big the
+  room is. The excerpt you hear is the 30 seconds Apple chose for the preview; full
+  songs open on YouTube. A request on the party screen goes into this browser's set
   only: there is no server, so guests cannot send one from their phones.</p>
 </section>
 """

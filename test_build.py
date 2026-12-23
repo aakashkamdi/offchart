@@ -35,6 +35,25 @@ kept = {"A": ["male", "2026-01-01"], "B": ["", "2026-12-01"], "C": ["", "2026-12
 assert build.gender_due(["A", "B", "C", "D"], kept, "2026-12-13") == ["B", "D"]
 
 # one-click YouTube: ids come off a public search page, the list opens as one URL
+# Deezer: an empty exact search falls back to a plain one, which must carry the lead
+# artist and takes the exact title before a remix
+asked = []
+def fake_deezer(url):
+    asked.append(url)
+    if "artist%3A" in url:
+        return {"data": []}
+    return {"data": [{"title": "Song", "artist": {"name": "Other"}, "link": "wrong artist"},
+                     {"title": "Song (Lofi)", "artist": {"name": "Asha"}, "link": "remix"},
+                     {"title": "Song", "artist": {"name": "Asha"}, "link": "good"}]}
+real_deezer, build.deezer_get = build.deezer_get, fake_deezer
+assert build.deezer_track("Asha & Bela", 'Song (From "Film")')["deezer"] == "good" and len(asked) == 2
+assert build.deezer_track("\u5c71\u4e0b\u9054\u90ce", "Song")["deezer"] == ""  # no name to compare: no loose search
+build.deezer_get = real_deezer
+# energy: loud and fast is high, quiet and slow is low, a half-time tempo counts as its double
+assert build.energy_of(160, -6) == 10 and build.energy_of(80, -18) == 1
+assert build.energy_of(0, -12) == build.energy_of(None, -12) == 6  # no tempo: loudness alone
+assert build.energy_of(60, -12) == build.energy_of(120, -12) == 6
+assert build.energy_of(120, None) == 0  # Deezer did not have the song
 assert build.yt_first_video('x"videoRenderer":{"videoId":"Pd1yGW_g2T8","thumb') == "Pd1yGW_g2T8"
 assert build.yt_first_video("<html>captcha</html>") == ""
 two = [{"youtube": "aaaaaaaaaaa"}, {"youtube": ""}, {"youtube": "bbbbbbbbbbb"}]

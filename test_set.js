@@ -28,6 +28,12 @@ assert.deepStrictEqual(titles({ guests: ['Bela'], n: 2 }), ['Three', 'One']);
 assert.ok(/^guest list: Bela/.test(run({ guests: ['Bela'] })[0].why));
 // length, and biggest song last
 assert.deepStrictEqual(titles({ n: 2, order: 'up' }), ['Four', 'One']);
+// by energy: warm up, peak about two thirds in, wind down; the unknown one sits mid-way
+var en = { One: 9, Two: 2, Four: 6, Five: 4 };
+places.forEach(function (p) { p.songs.forEach(function (x) { x.energy = en[x.title] || 0; }); });
+assert.deepStrictEqual(titles({ order: 'arc' }), ['Two', 'Five', 'Three', 'One', 'Four']);
+assert.ok(/energy 9 of 10$/.test(run({ order: 'arc' })[3].why));
+assert.ok(!/energy/.test(run({})[0].why + run({ order: 'arc' })[2].why));
 // when only one artist is left, the set still fills
 assert.deepStrictEqual(titles({ charts: ['a'], eras: ['2020s'] }), ['One', 'Two']);
 console.log('ok');
