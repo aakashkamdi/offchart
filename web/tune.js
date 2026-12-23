@@ -31,7 +31,7 @@
   }
 
   var queue = [], at = 0, track = null, player = null, ready = false, apiReady = false;
-  var listened = 0, gate = 6, timer = 0, step = 'start', picked = null, worker = '';
+  var listened = 0, gate = 6, timer = 0, step = 'start', pickedStart = null, pickedEnd = null, worker = '';
   var pendingLoad = null;
   var votes = {}, last = 0;
 
@@ -49,6 +49,28 @@
     var b = typeof track.exit === 'number' ? track.exit : 0;
     if (!b || b <= a + 10) b = a + 55;
     return { start: a, end: b };
+  }
+  // what the listener has actually settled on: their dragged positions if they dragged,
+  // the cut the track came with otherwise
+  function now() {
+    var c = cut();
+    return {
+      start: typeof pickedStart === 'number' ? pickedStart : c.start,
+      end: typeof pickedEnd === 'number' ? pickedEnd : c.end
+    };
+  }
+  // how many listeners already agree on this track's open proposal, if any
+  function showAgree() {
+    if (!worker || !track) return;
+    fetch(worker.replace(/\/$/, '') + '/votes?keys=' + encodeURIComponent(track.key))
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (d) {
+        var v = d && d.votes && d.votes[track.key];
+        if (!v || !v.agree) return;
+        $('t-vote').innerHTML = '<b>' + v.agree + ' of 5</b> listeners already agree on a cut here: ' +
+          fmt(v.entry) + ' to ' + fmt(v.exit) + '. Confirm it, or drag to propose another.';
+      })
+      .catch(function () {});
   }
   function say(msg) { $('t-where').innerHTML = msg; }
   function setButtons() {
@@ -88,6 +110,7 @@
     say('Listen first: six seconds before the buttons work.');
     setButtons();
     $('t-vote').innerHTML = '';
+    showAgree();
     withApi(function () {
       var c = cut();
       if (!player) {
@@ -142,12 +165,20 @@
   function drag(on) {
     $('t-scrub').hidden = !on;
     if (!on) return;
-    var c = cut(), dur = track.duration || 600;
+    var c = now(), dur = track.duration || 600;
     $('t-scrub').max = dur;
     $('t-scrub').value = step === 'start' ? c.start : c.end;
     $('t-scrub').oninput = function () {
       var v = +this.value;
-      picked = v;
+      if (step === 'start') {
+        pickedStart = v;
+        // keep the window a real cut: move the end along if the start went past it
+        if (typeof pickedEnd !== 'number' || pickedEnd <= v + 20) {
+          pickedEnd = Math.min(dur, v + 56);
+        }
+      } else {
+        pickedEnd = v;
+      }
       withApi(function () {
         if (!ready) return;
         player.seekTo(Math.max(0, v - (step === 'start' ? 4 : 8)), true);
@@ -162,7 +193,7 @@
     if (step === 'start') {
       step = 'end';
       drag(false);
-      var c = cut();
+      var c = now();
       say('Ends at <b>' + fmt(c.end) + '</b>. Good place to stop, before it slows down?');
       withApi(function () {
         if (!ready) return;
@@ -175,12 +206,18 @@
     send();
   }
   function send() {
-    var c = cut(), entry = step === 'start' ? c.start : c.start;
+    var c = now();
     if (!worker) {
       $('t-vote').innerHTML = 'Voting is not connected on this build yet, so your answer is not being counted. Nothing was sent.';
       return;
     }
-    var body = { key: track.key, entry: entry, exit: c.end, voter: voter() };
+    if (c.end - c.start < 20) {
+      $('t-vote').innerHTML = 'A cut has to be at least twenty seconds long. Drag the end further out.';
+      step = 'end';
+      drag(true);
+      return;
+    }
+    var body = { key: track.key, entry: c.start, exit: c.end, voter: voter() };
     fetch(worker.replace(/\/$/, '') + '/propose', {
       method: 'POST', headers: { 'content-type': 'application/json' },
       body: JSON.stringify(body)
@@ -221,7 +258,7 @@
       load(0);
       return fetch('../data/config.json', { cache: 'no-cache' })
         .then(function (r) { return r.ok ? r.json() : {}; })
-        .then(function (c) { worker = (c && c.cuts_worker) || ''; })
+        .then(function (c) { worker = (c && c.cuts_worker) || ''; showAgree(); })
         .catch(function () { worker = ''; });
     })
     .catch(function () {
