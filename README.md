@@ -79,14 +79,13 @@ the biggest song opens or closes, or the set warms up, peaks and winds down. `we
 - shows the reason beside every song.
 
 Energy is 1 to 10, worked out in `build.py` (`energy_of`) from Deezer's loudness and
-tempo for the song. It is a rough estimate: Deezer has a tempo for about half the songs,
-old recordings read low, and a song Deezer does not have sits in the middle.
+tempo for the song. It is a rough estimate: Deezer has a tempo for about a quarter of the
+songs, old recordings read low, and a song Deezer does not have sits in the middle.
 
-**Play the set** plays each song's YouTube video from its cut, in a dock at the bottom
-of the screen that stays visible while it plays. Wide screens use two decks and fade
-between them; phones and iPads use one and cut. A song with no video plays its 30
-second preview. The picks live in the page address, so the link can be shared; it
-rebuilds from that day's charts.
+**Play the set** plays each song's 30 second preview back to back, each fading into
+the next over three seconds. No video plays on the page; "Play full" and "Open as
+YouTube playlist" open the songs on YouTube. The picks live in the page address, so
+the link can be shared; it rebuilds from that day's charts.
 
 **Party screen** puts the same player full screen: two decks with their state, the
 song large on a spinning record, a progress bar, a "booth" line that says what the

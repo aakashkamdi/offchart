@@ -1696,8 +1696,8 @@ def render_set(payload):
   estimate from Deezer's loudness for the song and, for about half of them, its tempo;
   old recordings read low, and a song Deezer does not have sits in the middle.
   <strong>What it cannot do:</strong> hear the songs, match beats or know how big the
-  room is. Songs play from YouTube, and a matched video can be the wrong one; a
-  song with no video plays the 30 seconds Apple chose for its preview. A request on the party screen goes into this browser's set
+  room is. The excerpt you hear is the 30 seconds Apple chose for the preview; full
+  songs open on YouTube. A request on the party screen goes into this browser's set
   only: there is no server, so guests cannot send one from their phones.</p>
 </section>
 """

@@ -345,15 +345,6 @@ body.partying{overflow:hidden}
   @keyframes drift{to{transform:translate(18vmax,-12vmax) scale(1.2)}}
 }
 
-/* the set's YouTube decks: always on screen while they play, with nothing over them */
-.dock{display:none}
-.docked .dock{position:fixed;left:0;right:0;bottom:0;z-index:101;display:flex;justify-content:center;gap:12px;
-  height:217px;padding:8px;background:var(--bg);border-top:1px solid var(--acc)}
-.dock iframe{flex:0 1 356px;min-width:200px;height:200px;border:0;outline:1px solid var(--line)}
-.dock[data-live=A] iframe:nth-child(1),.dock[data-live=B] iframe:nth-child(2){outline-color:var(--acc)}
-.docked{padding-bottom:217px}
-.docked .party{bottom:217px}
-
 /* the tune page */
 .tune{max-width:820px}
 .tune-frame{position:relative;aspect-ratio:16/9;margin:1rem 0;border-radius:14px;overflow:hidden;background:#000}
