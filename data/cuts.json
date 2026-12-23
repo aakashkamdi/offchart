@@ -5618,6 +5618,16 @@
   "why": "",
   "source": "lyrics"
  },
+ "cheema y gur sidhu|g star": {
+  "unsure": false,
+  "entry": 14,
+  "exit": 68,
+  "confidence": "high",
+  "hook_repeats": 8,
+  "lines": 43,
+  "why": "",
+  "source": "lyrics"
+ },
  "cheema y gur sidhu|ghost": {
   "unsure": false,
   "entry": 14,
@@ -9117,6 +9127,16 @@
   "exit": 253,
   "confidence": "low",
   "source": "seed"
+ },
+ "hugel imael angel ultra nate|movin to the sun": {
+  "unsure": false,
+  "entry": 32,
+  "exit": 85,
+  "confidence": "high",
+  "hook_repeats": 4,
+  "lines": 18,
+  "why": "",
+  "source": "lyrics"
  },
  "iggy azalea|fancy": {
   "unsure": false,
@@ -16845,16 +16865,6 @@
   "confidence": "low",
   "source": "seed"
  },
- "praagya jvstsayin|zeher": {
-  "unsure": false,
-  "entry": 22,
-  "exit": 77,
-  "confidence": "high",
-  "hook_repeats": 4,
-  "lines": 28,
-  "why": "",
-  "source": "lyrics"
- },
  "prabh gill|bacha": {
   "unsure": true,
   "entry": 102,
@@ -22293,16 +22303,6 @@
   "exit": 164,
   "confidence": "low",
   "source": "seed"
- },
- "slade|merry xmas everybody": {
-  "unsure": false,
-  "entry": 44,
-  "exit": 93,
-  "confidence": "high",
-  "hook_repeats": 6,
-  "lines": 29,
-  "why": "",
-  "source": "lyrics"
  },
  "snoop dogg|drop it like it s hot": {
   "unsure": true,
