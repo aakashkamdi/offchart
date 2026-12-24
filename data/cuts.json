@@ -4511,16 +4511,6 @@
   "confidence": "low",
   "source": "seed"
  },
- "bad bunny|yonaguni": {
-  "unsure": false,
-  "entry": 24,
-  "exit": 79,
-  "confidence": "high",
-  "hook_repeats": 3,
-  "lines": 63,
-  "why": "",
-  "source": "lyrics"
- },
  "badshah aastha|abhi toh party shuru hui hai": {
   "unsure": false,
   "entry": 21,
@@ -5279,6 +5269,16 @@
   "confidence": "high",
   "source": "seed"
  },
+ "burl ives|a holly jolly christmas single version": {
+  "unsure": false,
+  "entry": 28,
+  "exit": 73,
+  "confidence": "high",
+  "hook_repeats": 3,
+  "lines": 33,
+  "why": "",
+  "source": "lyrics"
+ },
  "calvin harris dua lipa|one kiss": {
   "unsure": false,
   "entry": 31,
@@ -5615,16 +5615,6 @@
   "confidence": "high",
   "hook_repeats": 9,
   "lines": 41,
-  "why": "",
-  "source": "lyrics"
- },
- "cheema y gur sidhu|g star": {
-  "unsure": false,
-  "entry": 14,
-  "exit": 68,
-  "confidence": "high",
-  "hook_repeats": 8,
-  "lines": 43,
   "why": "",
   "source": "lyrics"
  },
@@ -6211,6 +6201,16 @@
   "exit": 157,
   "confidence": "low",
   "source": "seed"
+ },
+ "deepthi suresh anirudh ravichander super subu|bindaas": {
+  "unsure": false,
+  "entry": 77,
+  "exit": 124,
+  "confidence": "high",
+  "hook_repeats": 5,
+  "lines": 47,
+  "why": "",
+  "source": "lyrics"
  },
  "demi lovato|confident": {
   "unsure": true,
@@ -7108,6 +7108,16 @@
   "confidence": "low",
   "source": "seed"
  },
+ "doris day|here comes santa claus down santa claus lane": {
+  "unsure": false,
+  "entry": 8,
+  "exit": 62,
+  "confidence": "high",
+  "hook_repeats": 8,
+  "lines": 46,
+  "why": "",
+  "source": "lyrics"
+ },
  "dr dre|still d r e": {
   "unsure": false,
   "entry": 80,
@@ -7156,16 +7166,6 @@
   "exit": 90,
   "confidence": "high",
   "source": "seed"
- },
- "drake|janice stfu": {
-  "unsure": false,
-  "entry": 15,
-  "exit": 70,
-  "confidence": "medium",
-  "hook_repeats": 2,
-  "lines": 65,
-  "why": "",
-  "source": "lyrics"
  },
  "drake|knife talk": {
   "unsure": true,
@@ -8488,6 +8488,16 @@
   "confidence": "low",
   "source": "seed"
  },
+ "gwen stefani|you make it feel like christmas": {
+  "unsure": false,
+  "entry": 19,
+  "exit": 74,
+  "confidence": "high",
+  "hook_repeats": 7,
+  "lines": 40,
+  "why": "",
+  "source": "lyrics"
+ },
  "gym class heroes|stereo hearts": {
   "unsure": true,
   "entry": 135,
@@ -9128,16 +9138,6 @@
   "confidence": "low",
   "source": "seed"
  },
- "hugel imael angel ultra nate|movin to the sun": {
-  "unsure": false,
-  "entry": 32,
-  "exit": 85,
-  "confidence": "high",
-  "hook_repeats": 4,
-  "lines": 18,
-  "why": "",
-  "source": "lyrics"
- },
  "iggy azalea|fancy": {
   "unsure": false,
   "entry": 7,
@@ -9595,16 +9595,6 @@
   "exit": 243,
   "confidence": "high",
   "source": "seed"
- },
- "jamie miller|babydoll": {
-  "unsure": false,
-  "entry": 52,
-  "exit": 107,
-  "confidence": "high",
-  "hook_repeats": 6,
-  "lines": 50,
-  "why": "",
-  "source": "lyrics"
  },
  "jamin khan|gherdar ghaghro": {
   "unsure": true,
@@ -10347,6 +10337,16 @@
   "exit": 96,
   "confidence": "low",
   "source": "seed"
+ },
+ "john lennon yoko ono|happy xmas war is over": {
+  "unsure": false,
+  "entry": 42,
+  "exit": 95,
+  "confidence": "high",
+  "hook_repeats": 3,
+  "lines": 44,
+  "why": "",
+  "source": "lyrics"
  },
  "jonas brothers|like it s christmas": {
   "unsure": false,
@@ -15272,6 +15272,16 @@
   "confidence": "low",
   "source": "seed"
  },
+ "nat king cole|deck the hall": {
+  "unsure": false,
+  "entry": 7,
+  "exit": 59,
+  "confidence": "high",
+  "hook_repeats": 11,
+  "lines": 21,
+  "why": "",
+  "source": "lyrics"
+ },
  "nat king cole|the christmas song merry christmas to you": {
   "unsure": true,
   "entry": 73,
@@ -15858,27 +15868,12 @@
   "why": "",
   "source": "lyrics"
  },
- "olivia dean|so easy to fall in love": {
-  "unsure": false,
-  "entry": 53,
-  "exit": 106,
-  "confidence": "high",
-  "hook_repeats": 6,
-  "lines": 38,
-  "why": "",
-  "source": "lyrics"
- },
  "olivia rodrigo|good 4 u": {
   "unsure": false,
   "entry": 44,
   "exit": 121,
   "confidence": "high",
   "source": "seed"
- },
- "olivia rodrigo|stupid song": {
-  "unsure": true,
-  "why": "no usable duration",
-  "source": "lyrics"
  },
  "olivia rodrigo|take me home 4 christmas": {
   "unsure": false,
@@ -16864,6 +16859,16 @@
   "exit": 133,
   "confidence": "low",
   "source": "seed"
+ },
+ "praagya jvstsayin|zeher": {
+  "unsure": false,
+  "entry": 22,
+  "exit": 77,
+  "confidence": "high",
+  "hook_repeats": 4,
+  "lines": 28,
+  "why": "",
+  "source": "lyrics"
  },
  "prabh gill|bacha": {
   "unsure": true,
@@ -18414,11 +18419,6 @@
   "exit": 134,
   "confidence": "high",
   "source": "seed"
- },
- "rasraj ji maharaj|hanuman chalisa lofi": {
-  "unsure": true,
-  "why": "the hook runs too short to cut",
-  "source": "lyrics"
  },
  "ratan kudi|dhakkan khol de kalalan": {
   "unsure": true,
@@ -22179,16 +22179,6 @@
   "confidence": "low",
   "source": "seed"
  },
- "sienna spiro|great expectation": {
-  "unsure": false,
-  "entry": 46,
-  "exit": 100,
-  "confidence": "high",
-  "hook_repeats": 3,
-  "lines": 40,
-  "why": "",
-  "source": "lyrics"
- },
  "sienna spiro|the end of the world from avengers doomsday": {
   "unsure": false,
   "entry": 21,
@@ -22303,6 +22293,16 @@
   "exit": 164,
   "confidence": "low",
   "source": "seed"
+ },
+ "slade|merry xmas everybody": {
+  "unsure": false,
+  "entry": 44,
+  "exit": 93,
+  "confidence": "high",
+  "hook_repeats": 6,
+  "lines": 29,
+  "why": "",
+  "source": "lyrics"
  },
  "snoop dogg|drop it like it s hot": {
   "unsure": true,
