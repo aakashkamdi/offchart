@@ -2718,16 +2718,6 @@
   "confidence": "low",
   "source": "seed"
  },
- "anuel aa|vuelve": {
-  "unsure": false,
-  "entry": 46,
-  "exit": 100,
-  "confidence": "high",
-  "hook_repeats": 4,
-  "lines": 75,
-  "why": "",
-  "source": "lyrics"
- },
  "anupam roy srijita mitra|tumi ke": {
   "unsure": false,
   "entry": 157,
@@ -3196,6 +3186,16 @@
   "exit": 121,
   "confidence": "low",
   "source": "seed"
+ },
+ "aretha franklin|winter wonderland": {
+  "unsure": false,
+  "entry": 23,
+  "exit": 77,
+  "confidence": "high",
+  "hook_repeats": 5,
+  "lines": 29,
+  "why": "",
+  "source": "lyrics"
  },
  "ariana grande justin bieber|stuck with u": {
   "unsure": false,
@@ -4003,16 +4003,6 @@
   "exit": 133,
   "confidence": "high",
   "source": "seed"
- },
- "ashe|stop the wedding": {
-  "unsure": false,
-  "entry": 52,
-  "exit": 107,
-  "confidence": "high",
-  "hook_repeats": 11,
-  "lines": 59,
-  "why": "",
-  "source": "lyrics"
  },
  "ashish kulkarni samir saptiskar vaibhav deshmukh|zanana jhala": {
   "unsure": true,
@@ -5618,16 +5608,6 @@
   "why": "",
   "source": "lyrics"
  },
- "cheema y gur sidhu|ghost": {
-  "unsure": false,
-  "entry": 14,
-  "exit": 70,
-  "confidence": "medium",
-  "hook_repeats": 2,
-  "lines": 33,
-  "why": "",
-  "source": "lyrics"
- },
  "cheema y gur sidhu|jackpot": {
   "unsure": true,
   "why": "the hook runs too short to cut",
@@ -6023,6 +6003,16 @@
   "exit": 201,
   "confidence": "high",
   "source": "seed"
+ },
+ "dan shay|officially christmas": {
+  "unsure": false,
+  "entry": 23,
+  "exit": 76,
+  "confidence": "high",
+  "hook_repeats": 7,
+  "lines": 55,
+  "why": "",
+  "source": "lyrics"
  },
  "danny pandit snehal vidhate|vastaguna huiya": {
   "unsure": false,
@@ -7268,6 +7258,16 @@
   "confidence": "low",
   "source": "seed"
  },
+ "eartha kitt|santa baby remastered 2001": {
+  "unsure": false,
+  "entry": 24,
+  "exit": 74,
+  "confidence": "high",
+  "hook_repeats": 5,
+  "lines": 34,
+  "why": "",
+  "source": "lyrics"
+ },
  "echosmith|cool kids": {
   "unsure": false,
   "entry": 93,
@@ -7358,16 +7358,6 @@
   "exit": 90,
   "confidence": "low",
   "source": "seed"
- },
- "ella langley|choosin texas": {
-  "unsure": false,
-  "entry": 68,
-  "exit": 122,
-  "confidence": "high",
-  "hook_repeats": 4,
-  "lines": 41,
-  "why": "",
-  "source": "lyrics"
  },
  "elle king|ex s oh s": {
   "unsure": true,
@@ -10434,16 +10424,6 @@
   "exit": 56,
   "confidence": "high",
   "source": "seed"
- },
- "justice sza king gizzard the lizard wizard tame impala|flower in a hurricane": {
-  "unsure": false,
-  "entry": 69,
-  "exit": 106,
-  "confidence": "high",
-  "hook_repeats": 4,
-  "lines": 29,
-  "why": "",
-  "source": "lyrics"
  },
  "justin bieber|baby": {
   "unsure": false,
@@ -15858,16 +15838,6 @@
   "confidence": "low",
   "source": "seed"
  },
- "olivia dean|man i need": {
-  "unsure": false,
-  "entry": 4,
-  "exit": 59,
-  "confidence": "high",
-  "hook_repeats": 8,
-  "lines": 62,
-  "why": "",
-  "source": "lyrics"
- },
  "olivia rodrigo|good 4 u": {
   "unsure": false,
   "entry": 44,
@@ -15882,16 +15852,6 @@
   "confidence": "high",
   "hook_repeats": 8,
   "lines": 49,
-  "why": "",
-  "source": "lyrics"
- },
- "olivia rodrigo|the cure": {
-  "unsure": false,
-  "entry": 135,
-  "exit": 190,
-  "confidence": "high",
-  "hook_repeats": 15,
-  "lines": 61,
   "why": "",
   "source": "lyrics"
  },
@@ -16755,6 +16715,16 @@
   "confidence": "low",
   "source": "seed"
  },
+ "perry como the fontane sisters|it s beginning to look a lot like christmas with mitchell ayres and his orchestra": {
+  "unsure": false,
+  "entry": 12,
+  "exit": 68,
+  "confidence": "high",
+  "hook_repeats": 5,
+  "lines": 36,
+  "why": "",
+  "source": "lyrics"
+ },
  "pharrell williams|happy": {
   "unsure": false,
   "entry": 6,
@@ -16859,16 +16829,6 @@
   "exit": 133,
   "confidence": "low",
   "source": "seed"
- },
- "praagya jvstsayin|zeher": {
-  "unsure": false,
-  "entry": 22,
-  "exit": 77,
-  "confidence": "high",
-  "hook_repeats": 4,
-  "lines": 28,
-  "why": "",
-  "source": "lyrics"
  },
  "prabh gill|bacha": {
   "unsure": true,
@@ -17793,16 +17753,6 @@
   "exit": 109,
   "confidence": "low",
   "source": "seed"
- },
- "quevedo elvis crespo|la graciosa": {
-  "unsure": false,
-  "entry": 51,
-  "exit": 106,
-  "confidence": "high",
-  "hook_repeats": 6,
-  "lines": 91,
-  "why": "",
-  "source": "lyrics"
  },
  "r d burman sapan chakraborty|golmaal hai bhai sab golmaal": {
   "unsure": true,
@@ -22294,16 +22244,6 @@
   "confidence": "low",
   "source": "seed"
  },
- "slade|merry xmas everybody": {
-  "unsure": false,
-  "entry": 44,
-  "exit": 93,
-  "confidence": "high",
-  "hook_repeats": 6,
-  "lines": 29,
-  "why": "",
-  "source": "lyrics"
- },
  "snoop dogg|drop it like it s hot": {
   "unsure": true,
   "entry": 13,
@@ -22569,6 +22509,16 @@
   "exit": 59,
   "confidence": "high",
   "source": "seed"
+ },
+ "stevie wonder|someday at christmas": {
+  "unsure": false,
+  "entry": 44,
+  "exit": 96,
+  "confidence": "high",
+  "hook_repeats": 3,
+  "lines": 33,
+  "why": "",
+  "source": "lyrics"
  },
  "stevie wonder|what christmas means to me": {
   "unsure": false,
@@ -23426,16 +23376,6 @@
   "exit": 81,
   "confidence": "high",
   "source": "seed"
- },
- "tate mcrae|housewife": {
-  "unsure": false,
-  "entry": 37,
-  "exit": 91,
-  "confidence": "high",
-  "hook_repeats": 3,
-  "lines": 46,
-  "why": "",
-  "source": "lyrics"
  },
  "taylor swift kendrick lamar|bad blood": {
   "unsure": true,
