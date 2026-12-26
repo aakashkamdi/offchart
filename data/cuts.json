@@ -2718,6 +2718,16 @@
   "confidence": "low",
   "source": "seed"
  },
+ "anuel aa|vuelve": {
+  "unsure": false,
+  "entry": 46,
+  "exit": 100,
+  "confidence": "high",
+  "hook_repeats": 4,
+  "lines": 75,
+  "why": "",
+  "source": "lyrics"
+ },
  "anupam roy srijita mitra|tumi ke": {
   "unsure": false,
   "entry": 157,
@@ -3186,16 +3196,6 @@
   "exit": 121,
   "confidence": "low",
   "source": "seed"
- },
- "aretha franklin|winter wonderland": {
-  "unsure": false,
-  "entry": 23,
-  "exit": 77,
-  "confidence": "high",
-  "hook_repeats": 5,
-  "lines": 29,
-  "why": "",
-  "source": "lyrics"
  },
  "ariana grande justin bieber|stuck with u": {
   "unsure": false,
@@ -4704,6 +4704,16 @@
   "confidence": "high",
   "hook_repeats": 9,
   "lines": 45,
+  "why": "",
+  "source": "lyrics"
+ },
+ "band aid|do they know it s christmas original 1984 version": {
+  "unsure": false,
+  "entry": 163,
+  "exit": 217,
+  "confidence": "high",
+  "hook_repeats": 7,
+  "lines": 43,
   "why": "",
   "source": "lyrics"
  },
@@ -7648,6 +7658,16 @@
   "exit": 96,
   "confidence": "low",
   "source": "seed"
+ },
+ "frank sinatra|let it snow let it snow let it snow with the b swanson quartet": {
+  "unsure": false,
+  "entry": 17,
+  "exit": 70,
+  "confidence": "high",
+  "hook_repeats": 5,
+  "lines": 39,
+  "why": "",
+  "source": "lyrics"
  },
  "fugees|ready or not": {
   "unsure": true,
@@ -16714,16 +16734,6 @@
   "exit": 110,
   "confidence": "low",
   "source": "seed"
- },
- "perry como the fontane sisters|it s beginning to look a lot like christmas with mitchell ayres and his orchestra": {
-  "unsure": false,
-  "entry": 12,
-  "exit": 68,
-  "confidence": "high",
-  "hook_repeats": 5,
-  "lines": 36,
-  "why": "",
-  "source": "lyrics"
  },
  "pharrell williams|happy": {
   "unsure": false,
