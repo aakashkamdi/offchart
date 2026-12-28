@@ -1182,6 +1182,16 @@
   "confidence": "high",
   "source": "seed"
  },
+ "alex warren|ordinary": {
+  "unsure": false,
+  "entry": 47,
+  "exit": 102,
+  "confidence": "high",
+  "hook_repeats": 6,
+  "lines": 44,
+  "why": "",
+  "source": "lyrics"
+ },
  "alfaaz|hai mera dil": {
   "unsure": false,
   "entry": 88,
@@ -2357,6 +2367,11 @@
   "exit": 73,
   "confidence": "low",
   "source": "seed"
+ },
+ "anirudh ravichander sublahshini asal kolaar vishnu edavan|monica from coolie tamil": {
+  "unsure": true,
+  "why": "no synced lyrics",
+  "source": "lyrics"
  },
  "anirudh ravichander sunidhi chauhan sanjana kalmanje|two two two": {
   "unsure": true,
@@ -4004,6 +4019,16 @@
   "confidence": "high",
   "source": "seed"
  },
+ "ashe|stop the wedding": {
+  "unsure": false,
+  "entry": 52,
+  "exit": 107,
+  "confidence": "high",
+  "hook_repeats": 11,
+  "lines": 59,
+  "why": "",
+  "source": "lyrics"
+ },
  "ashish kulkarni samir saptiskar vaibhav deshmukh|zanana jhala": {
   "unsure": true,
   "entry": 39,
@@ -5199,16 +5224,6 @@
   "confidence": "low",
   "source": "seed"
  },
- "bruce springsteen|santa claus is comin to town live at c w post college greenvale ny december 1975": {
-  "unsure": false,
-  "entry": 58,
-  "exit": 112,
-  "confidence": "high",
-  "hook_repeats": 12,
-  "lines": 53,
-  "why": "",
-  "source": "lyrics"
- },
  "bruno mars anderson paak silk sonic|leave the door open": {
   "unsure": true,
   "entry": 12,
@@ -5278,16 +5293,6 @@
   "exit": 62,
   "confidence": "high",
   "source": "seed"
- },
- "burl ives|a holly jolly christmas single version": {
-  "unsure": false,
-  "entry": 28,
-  "exit": 73,
-  "confidence": "high",
-  "hook_repeats": 3,
-  "lines": 33,
-  "why": "",
-  "source": "lyrics"
  },
  "calvin harris dua lipa|one kiss": {
   "unsure": false,
@@ -6037,16 +6042,6 @@
   "exit": 64,
   "confidence": "low",
   "source": "seed"
- },
- "darlene love|christmas baby please come home": {
-  "unsure": false,
-  "entry": 6,
-  "exit": 61,
-  "confidence": "high",
-  "hook_repeats": 18,
-  "lines": 85,
-  "why": "",
-  "source": "lyrics"
  },
  "darshan raval asees kaur|chogada": {
   "unsure": false,
@@ -7101,6 +7096,16 @@
   "confidence": "high",
   "source": "seed"
  },
+ "don toliver|vogue": {
+  "unsure": false,
+  "entry": 16,
+  "exit": 70,
+  "confidence": "high",
+  "hook_repeats": 3,
+  "lines": 50,
+  "why": "",
+  "source": "lyrics"
+ },
  "donny hathaway|this christmas": {
   "unsure": true,
   "entry": 44,
@@ -7156,6 +7161,16 @@
   "exit": 90,
   "confidence": "high",
   "source": "seed"
+ },
+ "drake|janice stfu": {
+  "unsure": false,
+  "entry": 15,
+  "exit": 70,
+  "confidence": "medium",
+  "hook_repeats": 2,
+  "lines": 65,
+  "why": "",
+  "source": "lyrics"
  },
  "drake|knife talk": {
   "unsure": true,
@@ -7241,32 +7256,12 @@
   "confidence": "low",
   "source": "seed"
  },
- "eagles|please come home for christmas": {
-  "unsure": false,
-  "entry": 54,
-  "exit": 110,
-  "confidence": "medium",
-  "hook_repeats": 2,
-  "lines": 18,
-  "why": "",
-  "source": "lyrics"
- },
  "eartha kitt|santa baby": {
   "unsure": true,
   "entry": 10,
   "exit": 95,
   "confidence": "low",
   "source": "seed"
- },
- "eartha kitt|santa baby remastered 2001": {
-  "unsure": false,
-  "entry": 24,
-  "exit": 74,
-  "confidence": "high",
-  "hook_repeats": 5,
-  "lines": 34,
-  "why": "",
-  "source": "lyrics"
  },
  "echosmith|cool kids": {
   "unsure": false,
@@ -7925,16 +7920,6 @@
   "confidence": "low",
   "source": "seed"
  },
- "gene autry|rudolph the red nosed reindeer": {
-  "unsure": false,
-  "entry": 23,
-  "exit": 74,
-  "confidence": "high",
-  "hook_repeats": 4,
-  "lines": 39,
-  "why": "",
-  "source": "lyrics"
- },
  "gene autry|rudolph the red nosed reindeer with the pinafores": {
   "unsure": true,
   "entry": 9,
@@ -8487,16 +8472,6 @@
   "exit": 102,
   "confidence": "low",
   "source": "seed"
- },
- "gwen stefani|you make it feel like christmas": {
-  "unsure": false,
-  "entry": 19,
-  "exit": 74,
-  "confidence": "high",
-  "hook_repeats": 7,
-  "lines": 40,
-  "why": "",
-  "source": "lyrics"
  },
  "gym class heroes|stereo hearts": {
   "unsure": true,
@@ -9138,6 +9113,16 @@
   "confidence": "low",
   "source": "seed"
  },
+ "hugel imael angel ultra nate|movin to the sun": {
+  "unsure": false,
+  "entry": 32,
+  "exit": 85,
+  "confidence": "high",
+  "hook_repeats": 4,
+  "lines": 18,
+  "why": "",
+  "source": "lyrics"
+ },
  "iggy azalea|fancy": {
   "unsure": false,
   "entry": 7,
@@ -9453,16 +9438,6 @@
   "confidence": "low",
   "source": "seed"
  },
- "jackson 5|santa claus is coming to town": {
-  "unsure": false,
-  "entry": 7,
-  "exit": 62,
-  "confidence": "high",
-  "hook_repeats": 16,
-  "lines": 48,
-  "why": "",
-  "source": "lyrics"
- },
  "jahnvi shrimankar shail hada dipti pragati rucha arohi archana|dholida": {
   "unsure": false,
   "entry": 9,
@@ -9595,6 +9570,16 @@
   "exit": 243,
   "confidence": "high",
   "source": "seed"
+ },
+ "jamie miller|babydoll": {
+  "unsure": false,
+  "entry": 52,
+  "exit": 107,
+  "confidence": "high",
+  "hook_repeats": 6,
+  "lines": 50,
+  "why": "",
+  "source": "lyrics"
  },
  "jamin khan|gherdar ghaghro": {
   "unsure": true,
@@ -10337,26 +10322,6 @@
   "exit": 96,
   "confidence": "low",
   "source": "seed"
- },
- "john lennon yoko ono|happy xmas war is over": {
-  "unsure": false,
-  "entry": 42,
-  "exit": 95,
-  "confidence": "high",
-  "hook_repeats": 3,
-  "lines": 44,
-  "why": "",
-  "source": "lyrics"
- },
- "jonas brothers|like it s christmas": {
-  "unsure": false,
-  "entry": 59,
-  "exit": 115,
-  "confidence": "high",
-  "hook_repeats": 6,
-  "lines": 47,
-  "why": "",
-  "source": "lyrics"
  },
  "jonas brothers|sucker": {
   "unsure": false,
@@ -14908,6 +14873,26 @@
   "confidence": "high",
   "source": "seed"
  },
+ "morgan wallen|been by now": {
+  "unsure": false,
+  "entry": 41,
+  "exit": 95,
+  "confidence": "high",
+  "hook_repeats": 3,
+  "lines": 41,
+  "why": "",
+  "source": "lyrics"
+ },
+ "morgan wallen|last thing you need": {
+  "unsure": false,
+  "entry": 46,
+  "exit": 100,
+  "confidence": "high",
+  "hook_repeats": 7,
+  "lines": 51,
+  "why": "",
+  "source": "lyrics"
+ },
  "moti khan|dhuso baje": {
   "unsure": false,
   "entry": 275,
@@ -15271,16 +15256,6 @@
   "exit": 259,
   "confidence": "low",
   "source": "seed"
- },
- "nat king cole|deck the hall": {
-  "unsure": false,
-  "entry": 7,
-  "exit": 59,
-  "confidence": "high",
-  "hook_repeats": 11,
-  "lines": 21,
-  "why": "",
-  "source": "lyrics"
  },
  "nat king cole|the christmas song merry christmas to you": {
   "unsure": true,
@@ -15868,12 +15843,42 @@
   "why": "",
   "source": "lyrics"
  },
+ "olivia dean|so easy to fall in love": {
+  "unsure": false,
+  "entry": 53,
+  "exit": 106,
+  "confidence": "high",
+  "hook_repeats": 6,
+  "lines": 38,
+  "why": "",
+  "source": "lyrics"
+ },
+ "olivia rodrigo|deja vu": {
+  "unsure": true,
+  "why": "the hook runs too short to cut",
+  "source": "lyrics"
+ },
+ "olivia rodrigo|drop dead": {
+  "unsure": false,
+  "entry": 45,
+  "exit": 100,
+  "confidence": "high",
+  "hook_repeats": 3,
+  "lines": 60,
+  "why": "",
+  "source": "lyrics"
+ },
  "olivia rodrigo|good 4 u": {
   "unsure": false,
   "entry": 44,
   "exit": 121,
   "confidence": "high",
   "source": "seed"
+ },
+ "olivia rodrigo|stupid song": {
+  "unsure": true,
+  "why": "no usable duration",
+  "source": "lyrics"
  },
  "olivia rodrigo|the cure": {
   "unsure": false,
@@ -16125,16 +16130,6 @@
   "exit": 76,
   "confidence": "low",
   "source": "seed"
- },
- "paul mccartney|wonderful christmastime edited version": {
-  "unsure": false,
-  "entry": 31,
-  "exit": 72,
-  "confidence": "high",
-  "hook_repeats": 10,
-  "lines": 30,
-  "why": "",
-  "source": "lyrics"
  },
  "pav dharia fateh j statik|funk": {
   "unsure": false,
@@ -19223,8 +19218,13 @@
   "source": "seed"
  },
  "sachin jigar arijit singh ed sheeran madhubanti bagchi kumaar|tu mil jaaye from king": {
-  "unsure": true,
-  "why": "no synced lyrics",
+  "unsure": false,
+  "entry": 38,
+  "exit": 91,
+  "confidence": "high",
+  "hook_repeats": 6,
+  "lines": 61,
+  "why": "",
   "source": "lyrics"
  },
  "sachin jigar atif aslam priya saraiya|jeena jeena": {
@@ -19605,6 +19605,16 @@
   "exit": 72,
   "confidence": "low",
   "source": "seed"
+ },
+ "sam fender olivia dean|rein me in": {
+  "unsure": false,
+  "entry": 103,
+  "exit": 159,
+  "confidence": "high",
+  "hook_repeats": 6,
+  "lines": 46,
+  "why": "",
+  "source": "lyrics"
  },
  "sam smith normani|dancing with a stranger bonus track": {
   "unsure": true,
@@ -20917,6 +20927,16 @@
   "confidence": "high",
   "source": "seed"
  },
+ "shashwat sachdev khan saab|jaan se guzarte hain": {
+  "unsure": false,
+  "entry": 54,
+  "exit": 94,
+  "confidence": "high",
+  "hook_repeats": 8,
+  "lines": 16,
+  "why": "",
+  "source": "lyrics"
+ },
  "shashwat sachdev sunidhi chauhan chotu khan|leta jaijo re coke studio bharat": {
   "unsure": false,
   "entry": 53,
@@ -22149,6 +22169,16 @@
   "confidence": "low",
   "source": "seed"
  },
+ "sienna spiro|great expectation": {
+  "unsure": false,
+  "entry": 46,
+  "exit": 100,
+  "confidence": "high",
+  "hook_repeats": 3,
+  "lines": 40,
+  "why": "",
+  "source": "lyrics"
+ },
  "sienna spiro|the end of the world from avengers doomsday": {
   "unsure": false,
   "entry": 21,
@@ -22263,16 +22293,6 @@
   "exit": 164,
   "confidence": "low",
   "source": "seed"
- },
- "slade|merry xmas everybody": {
-  "unsure": false,
-  "entry": 44,
-  "exit": 93,
-  "confidence": "high",
-  "hook_repeats": 6,
-  "lines": 29,
-  "why": "",
-  "source": "lyrics"
  },
  "snoop dogg|drop it like it s hot": {
   "unsure": true,
@@ -22533,22 +22553,22 @@
   "confidence": "low",
   "source": "seed"
  },
+ "stella lefty|boston": {
+  "unsure": false,
+  "entry": 8,
+  "exit": 62,
+  "confidence": "high",
+  "hook_repeats": 5,
+  "lines": 34,
+  "why": "",
+  "source": "lyrics"
+ },
  "stereo nation|nachangeh sari raat": {
   "unsure": false,
   "entry": 0,
   "exit": 59,
   "confidence": "high",
   "source": "seed"
- },
- "stevie wonder|what christmas means to me": {
-  "unsure": false,
-  "entry": 31,
-  "exit": 85,
-  "confidence": "high",
-  "hook_repeats": 4,
-  "lines": 48,
-  "why": "",
-  "source": "lyrics"
  },
  "sublahshini chandrabose|kissik": {
   "unsure": true,
@@ -23397,6 +23417,16 @@
   "confidence": "high",
   "source": "seed"
  },
+ "tate mcrae|housewife": {
+  "unsure": false,
+  "entry": 37,
+  "exit": 91,
+  "confidence": "high",
+  "hook_repeats": 3,
+  "lines": 46,
+  "why": "",
+  "source": "lyrics"
+ },
  "taylor swift kendrick lamar|bad blood": {
   "unsure": true,
   "entry": 129,
@@ -23564,6 +23594,16 @@
   "exit": 87,
   "confidence": "high",
   "source": "seed"
+ },
+ "the killers|mr brightside": {
+  "unsure": false,
+  "entry": 8,
+  "exit": 63,
+  "confidence": "medium",
+  "hook_repeats": 2,
+  "lines": 42,
+  "why": "",
+  "source": "lyrics"
  },
  "the lumineers|ho hey": {
   "unsure": false,
@@ -25839,6 +25879,16 @@
   "confidence": "low",
   "source": "seed"
  },
+ "zach bryan lana del rey|lies": {
+  "unsure": false,
+  "entry": 44,
+  "exit": 97,
+  "confidence": "high",
+  "hook_repeats": 5,
+  "lines": 39,
+  "why": "",
+  "source": "lyrics"
+ },
  "zack knight jasmin walia|bom diggy diggy": {
   "unsure": false,
   "entry": 28,
@@ -25882,8 +25932,13 @@
   "source": "seed"
  },
  "|": {
-  "unsure": true,
-  "why": "no synced lyrics",
+  "unsure": false,
+  "entry": 67,
+  "exit": 119,
+  "confidence": "medium",
+  "hook_repeats": 2,
+  "lines": 49,
+  "why": "",
   "source": "lyrics"
  }
 }

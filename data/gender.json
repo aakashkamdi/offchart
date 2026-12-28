@@ -3,6 +3,10 @@
   "female + male",
   "2026-12-20"
  ],
+ "Alex Warren": [
+  "male",
+  "2026-12-28"
+ ],
  "Andy Williams": [
   "male",
   "2026-12-20"
@@ -41,11 +45,11 @@
  ],
  "Band Aid": [
   "",
-  "2026-12-20"
+  "2026-12-28"
  ],
  "Banjaare": [
   "",
-  "2026-12-20"
+  "2026-12-28"
  ],
  "Banjaare & Roni": [
   "",
@@ -57,7 +61,7 @@
  ],
  "Bintu Pabra & Manisha Sharma": [
   "",
-  "2026-12-20"
+  "2026-12-28"
  ],
  "Bobby Helms": [
   "male",
@@ -106,6 +110,10 @@
  "Diljit Dosanjh": [
   "male",
   "2026-12-20"
+ ],
+ "Don Toliver": [
+  "male",
+  "2026-12-28"
  ],
  "Donny Hathaway": [
   "male",
@@ -245,7 +253,7 @@
  ],
  "Niyam": [
   "",
-  "2026-12-20"
+  "2026-12-28"
  ],
  "Olivia Dean": [
   "female",
@@ -289,11 +297,15 @@
  ],
  "Rito Riba & Siddhant Kaushal": [
   "",
-  "2026-12-20"
+  "2026-12-28"
  ],
  "SIENNA SPIRO": [
   "female",
   "2026-12-20"
+ ],
+ "STELLA LEFTY": [
+  "female",
+  "2026-12-28"
  ],
  "Sachin-Jigar, Arijit Singh & Amitabh Bhattacharya": [
   "",
@@ -367,9 +379,13 @@
   "female",
   "2026-12-20"
  ],
+ "The Killers": [
+  "",
+  "2026-12-28"
+ ],
  "The Pogues": [
   "",
-  "2026-12-20"
+  "2026-12-28"
  ],
  "The Rish & Jubin Nautiyal": [
   "male",
@@ -377,7 +393,7 @@
  ],
  "The Ronettes": [
   "",
-  "2026-12-20"
+  "2026-12-28"
  ],
  "Vishal & Shekhar, KK & Shilpa Rao": [
   "",
@@ -385,7 +401,11 @@
  ],
  "Wham!": [
   "",
-  "2026-12-20"
+  "2026-12-28"
+ ],
+ "あいみょん": [
+  "female",
+  "2026-12-28"
  ],
  "山下達郎": [
   "male",
