@@ -29,13 +29,13 @@
   <h1>Set</h1>
   <p class="sub">Tell it the room and it lines up a set from today's charts: whose
   charts, what kind, who has to be on it, how long. Every song carries the reason it
-  is there. Then it plays the 30 second previews back to back, each one fading into
+  is there. Party shelves add songs beyond the charts. Then it plays the 30 second previews back to back, each one fading into
   the next.</p>
   <p class="occs"><a class="occ occ-xmas" href="?c=world&amp;k=Holiday&amp;n=20">Christmas party? <b>5 songs</b> &rarr;</a><a class="occ occ-bolly" href="?c=india&amp;k=Bollywood&amp;n=20">Bollywood night? <b>14 songs</b> &rarr;</a><a class="occ occ-tamil" href="?c=india&amp;k=Tamil&amp;n=20">Tamil night? <b>9 songs</b> &rarr;</a></p>
 </section>
 <section class="block">
   <form class="setf" id="set-form">
-    <fieldset><legend>1 &middot; Whose charts</legend><label class="pick"><input type="checkbox" name="c" value="world" checked><span>World <b>50</b></span></label><label class="pick"><input type="checkbox" name="c" value="india" checked><span>India <b>50</b></span></label></fieldset>
+    <fieldset><legend>1 &middot; Whose charts <span>and party shelves, tick any</span></legend><label class="pick"><input type="checkbox" name="c" value="world" checked><span>World <b>50</b></span></label><label class="pick"><input type="checkbox" name="c" value="india" checked><span>India <b>50</b></span></label><label class="pick"><input type="checkbox" name="c" value="bollywood"><span>Bollywood <b>100</b></span></label><label class="pick"><input type="checkbox" name="c" value="punjabi"><span>Punjabi <b>100</b></span></label><label class="pick"><input type="checkbox" name="c" value="tamil"><span>Tamil <b>90</b></span></label><label class="pick"><input type="checkbox" name="c" value="telugu"><span>Telugu <b>53</b></span></label><label class="pick"><input type="checkbox" name="c" value="dance"><span>Dance <b>99</b></span></label><label class="pick"><input type="checkbox" name="c" value="electro"><span>Electro <b>100</b></span></label><label class="pick"><input type="checkbox" name="c" value="pop"><span>Pop <b>100</b></span></label><label class="pick"><input type="checkbox" name="c" value="hiphop"><span>Hip-hop <b>100</b></span></label><label class="pick"><input type="checkbox" name="c" value="rnb"><span>R&amp;B <b>100</b></span></label><label class="pick"><input type="checkbox" name="c" value="reggaeton"><span>Reggaeton <b>98</b></span></label><label class="pick"><input type="checkbox" name="c" value="afro"><span>Afro <b>100</b></span></label><label class="pick"><input type="checkbox" name="c" value="kpop"><span>K-pop and Asian <b>100</b></span></label><label class="pick"><input type="checkbox" name="c" value="rock"><span>Rock <b>100</b></span></label><label class="pick"><input type="checkbox" name="c" value="listened"><span>Most listened <b>47</b></span></label></fieldset>
     <fieldset><legend>2 &middot; What kind <span>optional</span></legend><div id="set-kinds"></div></fieldset>
     <fieldset><legend>3 &middot; From when <span>optional</span></legend><div id="set-eras"></div></fieldset>
     <fieldset><legend>4 &middot; Guest list <span>optional, their songs go in first</span></legend><div id="set-guests"></div></fieldset>
@@ -82,7 +82,7 @@
     <a class="btn ghost big" id="p-full" target="_blank" rel="noopener">Play full</a>
   </div>
   <form class="req" id="p-req">
-    <input id="p-req-in" list="p-req-list" placeholder="Request a song from today's charts" autocomplete="off">
+    <input id="p-req-in" list="p-req-list" placeholder="Request a song from the charts or shelves" autocomplete="off">
     <datalist id="p-req-list"></datalist>
     <button class="btn ghost" type="submit">Plays next</button>
   </form>
@@ -93,12 +93,15 @@
   rest follow by chart position, and no lead artist plays twice in a row while another
   song is left. The link in the address bar holds your picks, not the songs, so a
   shared link builds from that day's charts.
+  <strong>The party shelves</strong> are rebuilt daily from Deezer: its genre charts, the
+  most played songs of a dozen artists for each Indian scene, and, for "Most listened",
+  ListenBrainz's open listening data. Their previews come from Deezer as you play them.
   <strong>Warm up, peak, wind down</strong> keeps the same songs and lines them up by an
   energy figure from 1 to 10, with the peak about two thirds in. The figure is a rough
   estimate from Deezer's loudness for the song and, where Deezer has one, its tempo;
   old recordings read low, and a song Deezer does not have sits in the middle.
   <strong>What it cannot do:</strong> hear the songs, match beats or know how big the
-  room is. The excerpt you hear is the 30 seconds Apple chose for the preview; full
+  room is. The excerpt you hear is the 30 seconds Apple or Deezer chose for the preview; full
   songs open on YouTube. A request on the party screen goes into this browser's set
   only: there is no server, so guests cannot send one from their phones.</p>
 </section>
@@ -115,7 +118,7 @@
   <p><strong>What does not exist.</strong> No city-level listening chart is published for
   any Indian city, and no state-level chart exists at all, free or paid. City pages say so
   rather than inventing a number. Spotify and Apple links are search links unless noted.</p>
-  <p class="tiny">Built 28 Dec 2026, 10:23 UTC. One lyric line per track,
+  <p class="tiny">Built 29 Dec 2026, 09:25 UTC. One lyric line per track,
   linked, never full lyrics.</p>
 </footer>
 <script src="../app.js" defer></script>

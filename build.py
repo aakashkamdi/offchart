@@ -210,10 +210,10 @@ def only_one_place(world_rows):
 
 # ---------------------------------------------------------------- enrichment
 
-def deezer_get(url):
+def deezer_get(url, polite=0.0):
     """Deezer answers a call over its quota (50 in 5 seconds) with an error body, so wait and ask again."""
     for _ in range(3):
-        d = get_json(url, tries=2)
+        d = get_json(url, tries=2, polite=polite)
         if not (isinstance(d, dict) and (d.get("error") or {}).get("code") == 4):
             return d if isinstance(d, dict) else {}
         time.sleep(2)
@@ -264,6 +264,118 @@ def energy_of(bpm, gain):
 def deezer_energy(link):
     d = deezer_get("https://api.deezer.com/track/" + link.rsplit("/", 1)[-1]) if link else {}
     return {"bpm": d.get("bpm") or 0, "energy": energy_of(d.get("bpm"), d.get("gain"))}
+
+
+# ---------------------------------------------------------------- the party shelves
+# More songs than two charts hold, from public APIs that need no key: Deezer's genre
+# charts, the most played songs of a few artists where Deezer has no chart for the scene,
+# and ListenBrainz's open listening data. Nothing here comes from data/seed.json.
+SHELVES = [
+    ("bollywood", "Bollywood", ["Arijit Singh", "Pritam", "Shreya Ghoshal", "Vishal-Shekhar", "A.R. Rahman",
+                                "Badshah", "Neha Kakkar", "Sachin-Jigar", "Amit Trivedi", "Mika Singh",
+                                "Sunidhi Chauhan", "Yo Yo Honey Singh"]),
+    ("punjabi", "Punjabi", ["Diljit Dosanjh", "Karan Aujla", "AP Dhillon", "Sidhu Moose Wala", "Guru Randhawa",
+                            "Shubh", "Jazzy B", "Harrdy Sandhu", "Ammy Virk", "Daler Mehndi", "Jasmine Sandlas"]),
+    ("tamil", "Tamil", ["Anirudh Ravichander", "Yuvan Shankar Raja", "Harris Jayaraj", "Santhosh Narayanan",
+                        "Sai Abhyankkar", "G. V. Prakash", "Hiphop Tamizha", "Vijay Antony", "D. Imman"]),
+    ("telugu", "Telugu", ["Devi Sri Prasad", "Thaman S", "Mickey J. Meyer", "M.M. Keeravani",
+                          "Anurag Kulkarni", "Ram Miriyala", "Mangli"]),
+    ("dance", "Dance", 113), ("electro", "Electro", 106), ("pop", "Pop", 132),
+    ("hiphop", "Hip-hop", 116), ("rnb", "R&B", 165), ("reggaeton", "Reggaeton", 122),
+    ("afro", "Afro", 2), ("kpop", "K-pop and Asian", 16), ("rock", "Rock", 152),
+    ("listened", "Most listened", "listenbrainz"),
+]
+TRACKS = os.path.join(DATA, "deezer.json")          # what Deezer said about each song, kept between runs
+CATALOGUE = os.path.join(PUB, "data", "catalogue.json")
+
+
+def shelf_ids(source):
+    """Deezer track ids for one shelf, most played first."""
+    if source == "listenbrainz":
+        d = get_json("https://api.listenbrainz.org/1/stats/sitewide/recordings?range=month&count=100", tries=2)
+        rows = ((d or {}).get("payload") or {}).get("recordings") or []
+        found = pmap(lambda r: deezer_track(r.get("artist_name", ""), r.get("track_name", "")), rows, workers=3)
+        return [f["deezer"].rsplit("/", 1)[-1] for f in found if f["deezer"]]
+    if isinstance(source, int):
+        tracks = deezer_get("https://api.deezer.com/chart/%d/tracks?limit=100" % source).get("data") or []
+        return [str(t["id"]) for t in tracks]
+    tracks = {}
+    for a in filter(None, pmap(deezer_artist, source, workers=3)):
+        top = deezer_get("https://api.deezer.com/artist/%s/top?limit=15" % a["url"].rsplit("/", 1)[-1])
+        tracks.update({str(t["id"]): t.get("rank") or 0 for t in top.get("data") or []})
+    return sorted(tracks, key=lambda i: -tracks[i])
+
+
+def deezer_record(tid):
+    """One song as the site shows it, or None. The preview is a token, not a link: Deezer's
+    preview links stop working after 15 minutes, so web/app.js asks for one when it plays."""
+    d = deezer_get("https://api.deezer.com/track/" + tid, polite=0.3)
+    if not d.get("title") or not d.get("preview"):
+        return None
+    who = list(dict.fromkeys(c["name"] for c in d.get("contributors") or [d["artist"]]))  # Deezer repeats some
+    return {"title": d["title"], "artist": " & ".join(filter(None, [", ".join(who[:-1]), who[-1]])),
+            "artwork": (d.get("album") or {}).get("cover_medium") or "", "preview": "deezer:" + tid,
+            "deezer": d.get("link") or "", "isrc": d.get("isrc") or "", "released": d.get("release_date") or "",
+            "album": (d.get("album") or {}).get("title") or "", "energy": energy_of(d.get("bpm"), d.get("gain"))}
+
+
+def shelve(records, name, limit=100, per_artist=8):
+    """Drop repeats of a song, cap each lead artist, number what is left."""
+    out, seen, lead = [], set(), {}
+    for r in filter(None, records):
+        k, who = song_key(r["artist"], r["title"]), re.split(r",\s+|\s+&\s+", r["artist"])[0]
+        if k in seen or lead.get(who, 0) >= per_artist or len(out) == limit:
+            continue
+        seen.add(k)
+        lead[who] = lead.get(who, 0) + 1
+        out.append(dict(r, genre=name, rank=len(out) + 1, spotify=spotify_search(r["artist"], r["title"])))
+    return out
+
+
+def load_catalogue():
+    if not os.path.exists(CATALOGUE):
+        return []
+    with open(CATALOGUE, encoding="utf-8") as f:
+        return json.load(f)["shelves"]
+
+
+def build_catalogue():
+    known = {}
+    if os.path.exists(TRACKS):
+        with open(TRACKS, encoding="utf-8") as f:
+            known = json.load(f)
+    old = {s["slug"]: s for s in load_catalogue()}
+    ids = {slug: shelf_ids(source) for slug, _, source in SHELVES}
+    new = sorted({i for v in ids.values() for i in v} - set(known))
+    log("party shelves: %d new songs to ask Deezer about" % len(new))
+    # three at a time with a pause each keeps under Deezer's 50 calls in 5 seconds
+    known.update({i: r for i, r in zip(new, pmap(deezer_record, new, workers=3)) if r})
+    shelves = []
+    for slug, name, _ in SHELVES:
+        songs = shelve([known.get(i) for i in ids[slug]], name)
+        if len(songs) >= 20:
+            shelves.append({"slug": slug, "name": name, "songs": songs})
+        elif slug in old:  # the source was down today: yesterday's shelf beats an empty one
+            log("  ! shelf %s: only %d songs, keeping the last one" % (slug, len(songs)))
+            shelves.append(old[slug])
+    used = {s["preview"].split(":")[1] for sh in shelves for s in sh["songs"]} | {i for v in ids.values() for i in v}
+    with open(TRACKS, "w", encoding="utf-8") as f:
+        json.dump({i: r for i, r in sorted(known.items()) if i in used}, f, ensure_ascii=False, indent=0)
+    with open(CATALOGUE, "w", encoding="utf-8") as f:
+        json.dump({"generated": NOW.isoformat(timespec="seconds"), "shelves": shelves}, f,
+                  ensure_ascii=False, separators=(",", ":"))
+    log("party shelves: %s" % ", ".join("%s %d" % (s["slug"], len(s["songs"])) for s in shelves))
+
+
+def shelf_playlists(shelves):
+    """A ready-made playlist per shelf: its 30 most played songs, two per lead artist."""
+    sources = {slug: source for slug, _, source in SHELVES}
+    return [{"slug": "party-" + s["slug"], "title": s["name"] + " party", "place": "Party shelf", "shelf": s["slug"],
+             "why": ("The most played songs of the last month on ListenBrainz, an open listening log, where Deezer has them."
+                     if s["slug"] == "listened" else "From Deezer's %s, at most two per artist." % (
+                         "%s chart" % s["name"] if isinstance(sources[s["slug"]], int)
+                         else "most played songs by %d %s artists we picked" % (len(sources[s["slug"]]), s["name"]))),
+             "songs": shelve(s["songs"], s["name"], 30, 2)} for s in shelves]
 
 
 def lrclib_line(artist, title):
@@ -1003,6 +1115,7 @@ def build():
 
     for p in places_out:
         write_exports(p)
+    build_catalogue()
     render_site(payload)
     party = write_party(seed, mash, places_out, cuts)
     render_tune(party)
@@ -1038,7 +1151,7 @@ def write_exports(p):
 
 # ---------------------------------------------------------------- site
 
-ROW_FIELDS = ("artist", "title", "artwork", "apple_url", "spotify", "youtube", "preview")
+ROW_FIELDS = ("artist", "title", "artwork", "apple_url", "spotify", "youtube", "deezer", "preview")
 
 
 def one_click(songs):
@@ -1082,6 +1195,9 @@ def track_rows(songs, show_rank=True, limit=None):
         if s.get("youtube"):
             links.append('<a class="lnk" href="https://www.youtube.com/watch?v=%s" '
                          'target="_blank" rel="noopener">YouTube</a>' % esc(s["youtube"]))
+        if s.get("deezer") and not s.get("apple_url"):
+            links.append('<a class="lnk" href="%s" target="_blank" rel="noopener">Deezer</a>'
+                         % esc(s["deezer"]))
         links.append('<button class="add" aria-label="Add %s to my playlist">+</button>'
                      % esc(s["title"]))
         meta = " &middot; ".join(x for x in [esc(s.get("genre", "")),
@@ -1283,7 +1399,7 @@ def render_site(payload):
     BUILD_STAMP = payload.get("generated") or NOW.isoformat(timespec="seconds")
     places = {p["slug"]: p for p in payload["places"]}
     world = places["world"]
-    playlists = build_playlists(payload)
+    playlists = build_playlists(payload) + shelf_playlists(load_catalogue())
     payload["playlists"] = [{"slug": p["slug"], "title": p["title"], "place": p["place"],
                              "why": p["why"], "count": len(p["songs"])} for p in playlists]
 
@@ -1499,8 +1615,8 @@ def render_playlists(playlists):
 <section class="phead">
   <p class="kick">Built every run</p>
   <h1>Playlists</h1>
-  <p class="sub">Every mix here is computed from the same snapshot as the pages, in the
-  same scheduled run. Nothing is hand-curated and nothing needs an account. Take the m3u
+  <p class="sub">Every mix here is computed in the same scheduled run as the pages: from
+  the country charts, or for the party shelves from Deezer and ListenBrainz. Nothing is hand-curated and nothing needs an account. Take the m3u
   or the CSV into whatever you listen on, or copy the tracklist.</p>
 </section>
 <section class="block" id="mine">
@@ -1542,6 +1658,7 @@ def render_playlists(playlists):
   </div>
   <ul class="tracks">{track_rows(pl['songs'])}</ul>
   <div class="ex" data-slug="playlist-{slug}">
+    {'<a class="btn" href="/set/?c=%s&amp;n=20&amp;o=arc">Play as a set</a>' % pl["shelf"] if pl.get("shelf") else ""}
     {one_click(pl['songs'])}
     <button class="btn ghost" data-copy="txt">Copy tracklist</button>
     <button class="btn ghost" data-copy="csv">Copy CSV (ISRC)</button>
@@ -1627,6 +1744,8 @@ def render_set(payload):
     # a city page reads the India chart, so only the charts that differ are offered
     charts = "".join(pick("checkbox", "c", p["slug"], "%s <b>%d</b>" % (esc(p["name"]), len(p["songs"])), True)
                      for p in payload["places"] if p["kind"] != "city")
+    shelves = "".join(pick("checkbox", "c", s["slug"], "%s <b>%d</b>" % (esc(s["name"]), len(s["songs"])), False)
+                      for s in load_catalogue())
     sizes = "".join(pick("radio", "n", n, "%d songs" % n, n == 20) for n in (10, 20, 30))
     # a shortcut is offered only while the charts hold enough songs for it
     kinds = {(p["slug"], x.get("genre")) for p in payload["places"] for x in p["songs"]}
@@ -1645,13 +1764,13 @@ def render_set(payload):
   <h1>Set</h1>
   <p class="sub">Tell it the room and it lines up a set from today's charts: whose
   charts, what kind, who has to be on it, how long. Every song carries the reason it
-  is there. Then it plays the 30 second previews back to back, each one fading into
+  is there. Party shelves add songs beyond the charts. Then it plays the 30 second previews back to back, each one fading into
   the next.</p>
   <p class="occs">{occasions}</p>
 </section>
 <section class="block">
   <form class="setf" id="set-form">
-    <fieldset><legend>1 &middot; Whose charts</legend>{charts}</fieldset>
+    <fieldset><legend>1 &middot; Whose charts <span>and party shelves, tick any</span></legend>{charts}{shelves}</fieldset>
     <fieldset><legend>2 &middot; What kind <span>optional</span></legend><div id="set-kinds"></div></fieldset>
     <fieldset><legend>3 &middot; From when <span>optional</span></legend><div id="set-eras"></div></fieldset>
     <fieldset><legend>4 &middot; Guest list <span>optional, their songs go in first</span></legend><div id="set-guests"></div></fieldset>
@@ -1698,7 +1817,7 @@ def render_set(payload):
     <a class="btn ghost big" id="p-full" target="_blank" rel="noopener">Play full</a>
   </div>
   <form class="req" id="p-req">
-    <input id="p-req-in" list="p-req-list" placeholder="Request a song from today's charts" autocomplete="off">
+    <input id="p-req-in" list="p-req-list" placeholder="Request a song from the charts or shelves" autocomplete="off">
     <datalist id="p-req-list"></datalist>
     <button class="btn ghost" type="submit">Plays next</button>
   </form>
@@ -1709,12 +1828,15 @@ def render_set(payload):
   rest follow by chart position, and no lead artist plays twice in a row while another
   song is left. The link in the address bar holds your picks, not the songs, so a
   shared link builds from that day's charts.
+  <strong>The party shelves</strong> are rebuilt daily from Deezer: its genre charts, the
+  most played songs of a dozen artists for each Indian scene, and, for "Most listened",
+  ListenBrainz's open listening data. Their previews come from Deezer as you play them.
   <strong>Warm up, peak, wind down</strong> keeps the same songs and lines them up by an
   energy figure from 1 to 10, with the peak about two thirds in. The figure is a rough
   estimate from Deezer's loudness for the song and, where Deezer has one, its tempo;
   old recordings read low, and a song Deezer does not have sits in the middle.
   <strong>What it cannot do:</strong> hear the songs, match beats or know how big the
-  room is. The excerpt you hear is the 30 seconds Apple chose for the preview; full
+  room is. The excerpt you hear is the 30 seconds Apple or Deezer chose for the preview; full
   songs open on YouTube. A request on the party screen goes into this browser's set
   only: there is no server, so guests cannot send one from their phones.</p>
 </section>

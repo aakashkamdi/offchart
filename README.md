@@ -39,7 +39,8 @@ World, India, Pune, Mumbai, Delhi. World is computed: songs ranked by how many o
 | Track metadata, ISRC, artist listeners | Deezer public API | free, no key |
 | Artist place and releases | MusicBrainz | free, no key |
 | Lyric lines | LRCLIB | free, no key |
-| 30 second previews | iTunes lookup | free, no key |
+| Party shelves | Deezer genre charts and artist top songs, ListenBrainz listening data | free, no key |
+| 30 second previews | iTunes lookup; Deezer for shelf songs, asked for as they play | free, no key |
 | YouTube video ids | YouTube's public search page | free, no key, unofficial |
 
 Nothing paid, no accounts, no API keys, no database. `build.py` is stdlib-only Python:
@@ -90,8 +91,8 @@ the link can be shared; it rebuilds from that day's charts.
 **Party screen** puts the same player full screen: two decks with their state, the
 song large on a spinning record, a progress bar, a "booth" line that says what the
 player is doing (starting, fading, skipping a song with no preview), Skip, Play full
-(on YouTube) and Stop. "Request a song" puts any song on today's charts next in the
-set. There is no server, so requests come from this browser only, not guests' phones.
+(on YouTube) and Stop. "Request a song" puts any song on the charts or shelves next in
+the set. There is no server, so requests come from this browser only, not guests' phones.
 
 Shortcuts above the form ("Christmas party?", "Bollywood night?", "Tamil night?") fill
 it in, and each shows only while its chart holds at least five songs of that kind.
@@ -99,9 +100,21 @@ Every chart page has a "Play as a set" button, and songs out in the 14 days befo
 snapshot carry a "Just dropped" sticker. All motion is switched off for people whose
 system asks for reduced motion.
 
-It does not order by tempo or energy: Deezer gives a tempo for about half of the
-World chart and none of the India chart, so that order would be a guess. Check the
-ordering with `node test_set.js`.
+Check the ordering with `node test_set.js`.
+
+### Party shelves
+
+`SHELVES` in `build.py` lists 14 shelves (Bollywood, Punjabi, Tamil, Telugu, Dance and so
+on), about 1,250 songs in all. Tick any of them on the Set page, or open its ready-made
+playlist under Playlists. Genre shelves are Deezer's own genre charts. The Indian ones are
+the most played songs of a short list of artists, because Deezer has no chart for those
+scenes; edit the list to change the shelf. "Most listened" is ListenBrainz's last month.
+
+`data/deezer.json` keeps what Deezer said about each song, so a daily run asks only about
+new ones; from nothing it takes about five minutes at Deezer's rate limit. If a source is
+down, that shelf keeps yesterday's songs. Deezer's preview links stop working after 15
+minutes, so the page asks Deezer for one as a song plays. The shelves use nothing from
+`data/seed.json`.
 
 ## What does not exist
 

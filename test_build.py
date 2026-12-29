@@ -1,4 +1,7 @@
 """Self-check for the artist gender logic. Run: python3 test_build.py"""
+import json
+import os
+import tempfile
 import build
 
 MB = {"Shreya Ghoshal": "female", "Arijit Singh": "male",
@@ -49,6 +52,21 @@ real_deezer, build.deezer_get = build.deezer_get, fake_deezer
 assert build.deezer_track("Asha & Bela", 'Song (From "Film")')["deezer"] == "good" and len(asked) == 2
 assert build.deezer_track("\u5c71\u4e0b\u9054\u90ce", "Song")["deezer"] == ""  # no name to compare: no loose search
 build.deezer_get = real_deezer
+# party shelves: repeats go, a lead artist is capped, ranks close up, a missing record is skipped
+rec = lambda a, t: {"artist": a, "title": t, "preview": "deezer:1"}
+got = build.shelve([rec("Asha", "One"), None, rec("Asha", "One (feat. Bela)"), rec("Asha & Bela", "Two"),
+                    rec("Asha", "Three"), rec("Chen", "Four")], "Dance", limit=3, per_artist=2)
+assert [(s["title"], s["rank"], s["genre"]) for s in got] == [("One", 1, "Dance"), ("Two", 2, "Dance"), ("Four", 3, "Dance")]
+# a source that is down keeps yesterday's shelf
+real = build.shelf_ids, build.TRACKS, build.CATALOGUE
+with tempfile.TemporaryDirectory() as tmp:
+    build.TRACKS, build.CATALOGUE = os.path.join(tmp, "t.json"), os.path.join(tmp, "c.json")
+    with open(build.CATALOGUE, "w") as f:
+        json.dump({"shelves": [{"slug": "dance", "name": "Dance", "songs": got}]}, f)
+    build.shelf_ids = lambda source: []
+    build.build_catalogue()
+    assert [s["slug"] for s in build.load_catalogue()] == ["dance"]
+build.shelf_ids, build.TRACKS, build.CATALOGUE = real
 # energy: loud and fast is high, quiet and slow is low, a half-time tempo counts as its double
 assert build.energy_of(160, -6) == 10 and build.energy_of(80, -18) == 1
 assert build.energy_of(0, -12) == build.energy_of(None, -12) == 6  # no tempo: loudness alone

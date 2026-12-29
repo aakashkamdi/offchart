@@ -118,6 +118,8 @@
     var yt = window.offchart.youtubeAll(set);
     $('set-yt').hidden = !yt;
     $('set-yt').href = yt;
+    var has = set.filter(function (s) { return s.youtube; }).length;
+    $('set-yt').textContent = 'Open as YouTube playlist' + (has < set.length ? ' (' + has + ' of ' + set.length + ')' : '');
     history.replaceState(null, '', '?' + q);
     $('p-sum').textContent = q.getAll('c').concat(q.getAll('k'), q.getAll('e')).join(' \u00b7 ') +
       ' \u00b7 ' + set.length + ' songs';
@@ -128,6 +130,7 @@
     set.forEach(function (s) { out.appendChild(window.offchart.row(s, s.why)); });
     window.offchart.paint();
     mark();
+    if (now < 0 && set[0]) ready(set[0]);
   }
 
   // ---- the player: two decks, so the next preview can start under the one ending
@@ -171,24 +174,31 @@
   }
   function halt() {
     clearInterval(tick);
-    decks.forEach(function (d) { d.pause(); });
+    decks.forEach(window.offchart.quiet);
     $('p-bar').style.width = '0';
     now = -1;
     mark();
   }
+  // fetch a song's link ahead of time, so it starts at once
+  function ready(s) { if (s.preview) window.offchart.resolve(s.preview).catch(function () {}); }
   function go(i) {
     while (i < set.length && !set[i].preview) log('No preview for ' + set[i++].title + ', moving on');
+    clearInterval(tick);  // a skip mid-fade must not leave the old fade running
     if (i >= set.length) { log('That was the set. Press Play to run it again.'); return halt(); }
     var was = now, old = decks[deck], fresh = solo || old.paused;
     var a = solo ? old : decks[deck = 1 - deck];
     now = i;
     mark();
-    a.src = set[i].preview;
     a.volume = fresh ? 1 : 0;
     log(fresh ? 'Starting with ' + set[i].title
               : 'Fading into ' + set[i].title + ' on deck ' + (deck ? 'B' : 'A'));
-    a.play().catch(function () {
+    if (set[i + 1]) ready(set[i + 1]);
+    window.offchart.cue(a, set[i].preview).catch(function (e) {
       if (now !== i) return;  // stopped or skipped while this one was still loading
+      if (e.message === 'no preview') {
+        log('Deezer has no preview for ' + set[i].title + ' right now, moving on');
+        return go(i + 1);
+      }
       if (fresh) { log('The browser would not play ' + set[i].title + '. Press Play.'); return halt(); }
       // the second deck was refused (some phones want a tap for each player): keep
       // to the deck that is playing and change songs when it ends, without the fade
@@ -211,6 +221,7 @@
   }
   decks.forEach(function (d) {
     d.addEventListener('timeupdate', function () {
+      if (d.waiting) return;
       if (d === decks[deck] && now >= 0 && d.duration)
         $('p-bar').style.width = (100 * d.currentTime / d.duration) + '%';
       if (!solo && d === decks[deck] && now >= 0 && now + 1 < set.length &&
@@ -239,7 +250,7 @@
     var v = $('p-req-in').value, all = pool(data.places, data.places.map(function (p) { return p.slug; }));
     var s = all.filter(function (x) { return x.title + ' \u00b7 ' + x.artist === v; })[0] ||
       all.filter(function (x) { return norm(x.title + ' ' + x.artist).indexOf(norm(v)) >= 0; })[0];
-    if (!v.trim() || !s) return log(v.trim() ? 'Nothing called "' + v + '" on today\'s charts' : 'Type a song first');
+    if (!v.trim() || !s) return log(v.trim() ? 'Nothing called "' + v + '" on the charts or shelves' : 'Type a song first');
     var at = set.findIndex(function (x) { return x.title === s.title && x.artist === s.artist; });
     if (at >= 0 && at <= now) return log(s.title + ' already played in this set');
     if (at >= 0) s = set.splice(at, 1)[0];
@@ -270,10 +281,14 @@
     if (t.id === 'set-play' && !playing) { window.offchart.stop(); go(0); }
   });
 
-  fetch('../data/latest.json', { cache: 'no-cache' })
-    .then(function (r) { return r.json(); })
-    .then(function (d) {
-      data = d;
+  function load(name) {
+    return fetch('../data/' + name, { cache: 'no-cache' }).then(function (r) { return r.json(); });
+  }
+  // the page still works on the charts alone if the party shelves do not load
+  Promise.all([load('latest.json'), load('catalogue.json').catch(function () { return { shelves: [] }; })])
+    .then(function (got) {
+      var d = data = got[0];
+      d.places = d.places.concat(got[1].shelves);
       $('p-req-list').innerHTML = pool(d.places, d.places.map(function (p) { return p.slug; }))
         .map(function (x) { return '<option value="' + esc(x.title + ' \u00b7 ' + x.artist) + '">'; }).join('');
       var q = new URLSearchParams(location.search);

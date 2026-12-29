@@ -67,7 +67,7 @@
   // ---- My playlist. One click on + keeps a track in this browser; there is no
   // account, so the list never leaves it. The engine builds its rows with row() too.
   var KEY = 'offchart-mine';
-  var FIELDS = ['artist', 'title', 'artwork', 'apple_url', 'spotify', 'youtube', 'preview'];
+  var FIELDS = ['artist', 'title', 'artwork', 'apple_url', 'spotify', 'youtube', 'deezer', 'preview'];
 
   function esc(s) {
     return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;')
@@ -99,6 +99,7 @@
       '</span><span class="mt">' + esc(sub || '') + '</span></span><span class="lk">' +
       link(d.apple_url, 'Apple') + link(d.spotify, 'Spotify') +
       link(d.youtube && 'https://www.youtube.com/watch?v=' + d.youtube, 'YouTube') +
+      (d.apple_url ? '' : link(d.deezer, 'Deezer')) +
       '<button class="add" aria-label="Add ' + esc(d.title) + ' to my playlist">+</button></span>';
     return li;
   }
@@ -136,8 +137,49 @@
 
   // ---- 30 second previews: the cover is the play button, one track at a time
   var audio = new Audio(), playing = null;
+
+  // Deezer's preview links stop working after 15 minutes, so a song stored as
+  // "deezer:<id>" gets its link when it is wanted. Deezer sends no CORS header; this
+  // script callback is its documented way in for a web page, and needs no key.
+  var links = {}, asked = 0;
+  function resolve(p) {
+    if (!/^deezer:\d+$/.test(p)) return Promise.resolve(p);
+    var had = links[p];
+    if (had && Date.now() - had.at < 600000) return had.url;
+    var url = new Promise(function (ok, no) {
+      var cb = 'dz' + (++asked), s = document.createElement('script');
+      function done() { clearTimeout(late); s.remove(); window[cb] = function () {}; }
+      function fail() { done(); delete links[p]; no(new Error('no preview')); }
+      var late = setTimeout(fail, 8000);
+      window[cb] = function (d) { if (d && d.preview) { done(); ok(d.preview); } else fail(); };
+      s.onerror = fail;
+      s.src = 'https://api.deezer.com/track/' + p.slice(7) + '?output=jsonp&callback=' + cb;
+      document.head.appendChild(s);
+    });
+    links[p] = { at: Date.now(), url: url };
+    return url;
+  }
+  // Play a preview on this audio element. Browsers only allow sound that starts inside
+  // the tap, so a loop of silence holds the element open while Deezer answers.
+  var SILENCE = 'data:audio/wav;base64,UklGRiQBAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQABAACA' + new Array(86).join('gICA');
+  function cue(a, p) {
+    var turn = a.turn = (a.turn || 0) + 1;
+    a.waiting = /^deezer:/.test(p);
+    if (!a.waiting) { a.loop = false; a.src = p; return a.play(); }
+    a.loop = true;
+    a.src = SILENCE;
+    a.play().catch(function () {});
+    return resolve(p).then(function (url) {
+      if (a.turn !== turn) return;  // stopped, or on to another song, while waiting
+      a.waiting = a.loop = false;
+      a.src = url;
+      return a.play();
+    }, function (e) { if (a.turn === turn) { quiet(a); throw e; } });
+  }
+  function quiet(a) { a.turn = (a.turn || 0) + 1; a.waiting = false; a.pause(); }
+
   function stop() {
-    audio.pause();
+    quiet(audio);
     if (playing) playing.classList.remove('on');
     playing = null;
   }
@@ -152,8 +194,7 @@
       if (again) return;
       playing = t;
       t.classList.add('on');
-      audio.src = t.dataset.preview;
-      audio.play().catch(stop);
+      cue(audio, t.dataset.preview).catch(function () { if (playing === t) stop(); });
       return;
     }
     var list = mine();
@@ -178,6 +219,7 @@
     paint();
   });
 
-  window.offchart = { row: row, paint: paint, youtubeAll: youtubeAll, copy: copy, flash: flash, stop: stop };
+  window.offchart = { row: row, paint: paint, youtubeAll: youtubeAll, copy: copy, flash: flash, stop: stop,
+    resolve: resolve, cue: cue, quiet: quiet };
   paint();
 })();
