@@ -699,6 +699,26 @@
   "confidence": "low",
   "source": "seed"
  },
+ "ade la|ain t in la": {
+  "unsure": false,
+  "entry": 16,
+  "exit": 70,
+  "confidence": "high",
+  "hook_repeats": 4,
+  "lines": 44,
+  "why": "",
+  "source": "lyrics"
+ },
+ "ade la|nicole kidman": {
+  "unsure": false,
+  "entry": 23,
+  "exit": 78,
+  "confidence": "high",
+  "hook_repeats": 4,
+  "lines": 55,
+  "why": "",
+  "source": "lyrics"
+ },
  "adele|hello": {
   "unsure": false,
   "entry": 128,
@@ -4732,16 +4752,6 @@
   "confidence": "low",
   "source": "seed"
  },
- "band aid|do they know it s christmas 1984 version": {
-  "unsure": false,
-  "entry": 155,
-  "exit": 209,
-  "confidence": "high",
-  "hook_repeats": 9,
-  "lines": 45,
-  "why": "",
-  "source": "lyrics"
- },
  "banjaare roni|barsaat": {
   "unsure": false,
   "entry": 69,
@@ -5186,16 +5196,6 @@
   "confidence": "low",
   "source": "seed"
  },
- "brenda lee|rockin around the christmas tree single": {
-  "unsure": false,
-  "entry": 7,
-  "exit": 57,
-  "confidence": "high",
-  "hook_repeats": 4,
-  "lines": 24,
-  "why": "",
-  "source": "lyrics"
- },
  "brijesh shandllya swati sharma|banno": {
   "unsure": false,
   "entry": 113,
@@ -5633,11 +5633,6 @@
   "why": "",
   "source": "lyrics"
  },
- "cheema y gur sidhu|jackpot": {
-  "unsure": true,
-  "why": "the hook runs too short to cut",
-  "source": "lyrics"
- },
  "cheema y gur sidhu|louie v": {
   "unsure": false,
   "entry": 54,
@@ -5738,16 +5733,6 @@
   "exit": 78,
   "confidence": "low",
   "source": "seed"
- },
- "chris rea|driving home for christmas": {
-  "unsure": false,
-  "entry": 58,
-  "exit": 111,
-  "confidence": "high",
-  "hook_repeats": 4,
-  "lines": 40,
-  "why": "",
-  "source": "lyrics"
  },
  "chris rea|driving home for christmas 2019 remaster": {
   "unsure": false,
@@ -6196,16 +6181,6 @@
   "exit": 157,
   "confidence": "low",
   "source": "seed"
- },
- "deepthi suresh anirudh ravichander super subu|bindaas": {
-  "unsure": false,
-  "entry": 77,
-  "exit": 124,
-  "confidence": "high",
-  "hook_repeats": 5,
-  "lines": 47,
-  "why": "",
-  "source": "lyrics"
  },
  "demi lovato|confident": {
   "unsure": true,
@@ -7354,6 +7329,16 @@
   "confidence": "low",
   "source": "seed"
  },
+ "ella langley|be her": {
+  "unsure": false,
+  "entry": 39,
+  "exit": 91,
+  "confidence": "high",
+  "hook_repeats": 6,
+  "lines": 36,
+  "why": "",
+  "source": "lyrics"
+ },
  "ella langley|choosin texas": {
   "unsure": false,
   "entry": 68,
@@ -7618,6 +7603,16 @@
   "exit": 67,
   "confidence": "high",
   "source": "seed"
+ },
+ "finn askew|music all over her body": {
+  "unsure": false,
+  "entry": 60,
+  "exit": 115,
+  "confidence": "high",
+  "hook_repeats": 5,
+  "lines": 46,
+  "why": "",
+  "source": "lyrics"
  },
  "flo rida|club can t handle me": {
   "unsure": false,
@@ -11303,16 +11298,6 @@
   "exit": 189,
   "confidence": "low",
   "source": "seed"
- },
- "kelly clarkson ariana grande|santa can t you hear me": {
-  "unsure": false,
-  "entry": 35,
-  "exit": 89,
-  "confidence": "high",
-  "hook_repeats": 3,
-  "lines": 47,
-  "why": "",
-  "source": "lyrics"
  },
  "kelly clarkson|stronger what doesn t kill you": {
   "unsure": false,
@@ -15833,6 +15818,16 @@
   "confidence": "low",
   "source": "seed"
  },
+ "oasis|wonderwall remastered": {
+  "unsure": false,
+  "entry": 33,
+  "exit": 88,
+  "confidence": "high",
+  "hook_repeats": 3,
+  "lines": 42,
+  "why": "",
+  "source": "lyrics"
+ },
  "olivia dean|man i need": {
   "unsure": false,
   "entry": 4,
@@ -16844,6 +16839,16 @@
   "exit": 133,
   "confidence": "low",
   "source": "seed"
+ },
+ "praagya jvstsayin|zeher": {
+  "unsure": false,
+  "entry": 22,
+  "exit": 77,
+  "confidence": "high",
+  "hook_repeats": 4,
+  "lines": 28,
+  "why": "",
+  "source": "lyrics"
  },
  "prabh gill|bacha": {
   "unsure": true,
@@ -18395,6 +18400,11 @@
   "confidence": "high",
   "source": "seed"
  },
+ "rasraj ji maharaj|hanuman chalisa lofi": {
+  "unsure": true,
+  "why": "the hook runs too short to cut",
+  "source": "lyrics"
+ },
  "ratan kudi|dhakkan khol de kalalan": {
   "unsure": true,
   "entry": 42,
@@ -18429,6 +18439,16 @@
   "exit": 108,
   "confidence": "low",
   "source": "seed"
+ },
+ "raye|where is my husband": {
+  "unsure": false,
+  "entry": 6,
+  "exit": 60,
+  "confidence": "high",
+  "hook_repeats": 4,
+  "lines": 123,
+  "why": "",
+  "source": "lyrics"
  },
  "rdb|aja mahi": {
   "unsure": true,
@@ -20554,6 +20574,16 @@
   "confidence": "low",
   "source": "seed"
  },
+ "shaboozey|a bar song tipsy": {
+  "unsure": false,
+  "entry": 58,
+  "exit": 111,
+  "confidence": "high",
+  "hook_repeats": 6,
+  "lines": 43,
+  "why": "",
+  "source": "lyrics"
+ },
  "shadaab hashmi neha kakkar|party shoes": {
   "unsure": false,
   "entry": 125,
@@ -22181,11 +22211,11 @@
  },
  "sienna spiro|the end of the world from avengers doomsday": {
   "unsure": false,
-  "entry": 21,
+  "entry": 22,
   "exit": 77,
   "confidence": "high",
   "hook_repeats": 4,
-  "lines": 18,
+  "lines": 23,
   "why": "",
   "source": "lyrics"
  },
@@ -22328,6 +22358,16 @@
   "exit": 126,
   "confidence": "high",
   "source": "seed"
+ },
+ "sombr|my body isn t ready": {
+  "unsure": false,
+  "entry": 54,
+  "exit": 110,
+  "confidence": "high",
+  "hook_repeats": 4,
+  "lines": 36,
+  "why": "",
+  "source": "lyrics"
  },
  "sona mohapatra|ambarsariya": {
   "unsure": false,
@@ -23483,6 +23523,16 @@
   "confidence": "high",
   "source": "seed"
  },
+ "taylor swift|the fate of ophelia": {
+  "unsure": false,
+  "entry": 50,
+  "exit": 104,
+  "confidence": "high",
+  "hook_repeats": 3,
+  "lines": 66,
+  "why": "",
+  "source": "lyrics"
+ },
  "taylor swift|we are never ever getting back together": {
   "unsure": false,
   "entry": 9,
@@ -23611,16 +23661,6 @@
   "exit": 160,
   "confidence": "high",
   "source": "seed"
- },
- "the pogues|fairytale of new york": {
-  "unsure": false,
-  "entry": 114,
-  "exit": 156,
-  "confidence": "high",
-  "hook_repeats": 3,
-  "lines": 52,
-  "why": "",
-  "source": "lyrics"
  },
  "the prophec|kina chir": {
   "unsure": true,
@@ -25015,6 +25055,16 @@
   "confidence": "high",
   "hook_repeats": 7,
   "lines": 69,
+  "why": "",
+  "source": "lyrics"
+ },
+ "whiskey myers|broken window serenade": {
+  "unsure": false,
+  "entry": 76,
+  "exit": 131,
+  "confidence": "high",
+  "hook_repeats": 7,
+  "lines": 55,
   "why": "",
   "source": "lyrics"
  },
