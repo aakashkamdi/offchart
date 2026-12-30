@@ -2388,11 +2388,6 @@
   "confidence": "low",
   "source": "seed"
  },
- "anirudh ravichander sublahshini asal kolaar vishnu edavan|monica from coolie tamil": {
-  "unsure": true,
-  "why": "no synced lyrics",
-  "source": "lyrics"
- },
  "anirudh ravichander sunidhi chauhan sanjana kalmanje|two two two": {
   "unsure": true,
   "entry": 112,
@@ -3510,16 +3505,6 @@
   "exit": 153,
   "confidence": "high",
   "source": "seed"
- },
- "arjn kds fifty4 shreya ghoshal|kalyani remix": {
-  "unsure": false,
-  "entry": 40,
-  "exit": 93,
-  "confidence": "high",
-  "hook_repeats": 4,
-  "lines": 86,
-  "why": "",
-  "source": "lyrics"
  },
  "arjun janya balu belagundi indu nagaraj|gangi gangi": {
   "unsure": false,
@@ -5633,6 +5618,11 @@
   "why": "",
   "source": "lyrics"
  },
+ "cheema y gur sidhu|jackpot": {
+  "unsure": true,
+  "why": "the hook runs too short to cut",
+  "source": "lyrics"
+ },
  "cheema y gur sidhu|louie v": {
   "unsure": false,
   "entry": 54,
@@ -7130,6 +7120,16 @@
   "confidence": "high",
   "source": "seed"
  },
+ "drake|headlines": {
+  "unsure": false,
+  "entry": 71,
+  "exit": 126,
+  "confidence": "high",
+  "hook_repeats": 11,
+  "lines": 57,
+  "why": "",
+  "source": "lyrics"
+ },
  "drake|hotline bling": {
   "unsure": false,
   "entry": 33,
@@ -7370,16 +7370,6 @@
   "confidence": "low",
   "source": "seed"
  },
- "elton john|step into christmas": {
-  "unsure": false,
-  "entry": 50,
-  "exit": 105,
-  "confidence": "high",
-  "hook_repeats": 12,
-  "lines": 69,
-  "why": "",
-  "source": "lyrics"
- },
  "elton john|step into christmas remastered": {
   "unsure": true,
   "entry": 14,
@@ -7611,6 +7601,16 @@
   "confidence": "high",
   "hook_repeats": 5,
   "lines": 46,
+  "why": "",
+  "source": "lyrics"
+ },
+ "fleetwood mac|dreams": {
+  "unsure": false,
+  "entry": 60,
+  "exit": 103,
+  "confidence": "high",
+  "hook_repeats": 3,
+  "lines": 30,
   "why": "",
   "source": "lyrics"
  },
@@ -11306,16 +11306,6 @@
   "confidence": "high",
   "source": "seed"
  },
- "kelly clarkson|underneath the tree": {
-  "unsure": false,
-  "entry": 15,
-  "exit": 69,
-  "confidence": "high",
-  "hook_repeats": 4,
-  "lines": 57,
-  "why": "",
-  "source": "lyrics"
- },
  "kendrick lamar|humble": {
   "unsure": false,
   "entry": 65,
@@ -14305,6 +14295,16 @@
   "confidence": "high",
   "source": "seed"
  },
+ "michael jackson|billie jean": {
+  "unsure": false,
+  "entry": 86,
+  "exit": 139,
+  "confidence": "high",
+  "hook_repeats": 20,
+  "lines": 65,
+  "why": "",
+  "source": "lyrics"
+ },
  "michael jackson|thriller": {
   "unsure": false,
   "entry": 0,
@@ -15826,6 +15826,11 @@
   "hook_repeats": 3,
   "lines": 42,
   "why": "",
+  "source": "lyrics"
+ },
+ "olivia dean|a couple minutes": {
+  "unsure": true,
+  "why": "the hook runs too short to cut",
   "source": "lyrics"
  },
  "olivia dean|man i need": {
@@ -23502,6 +23507,16 @@
   "confidence": "high",
   "source": "seed"
  },
+ "taylor swift|patient zero": {
+  "unsure": false,
+  "entry": 73,
+  "exit": 127,
+  "confidence": "high",
+  "hook_repeats": 4,
+  "lines": 51,
+  "why": "",
+  "source": "lyrics"
+ },
  "taylor swift|ready for it": {
   "unsure": true,
   "entry": 46,
@@ -23623,6 +23638,16 @@
   "exit": 103,
   "confidence": "high",
   "source": "seed"
+ },
+ "the goo goo dolls|iris": {
+  "unsure": false,
+  "entry": 64,
+  "exit": 113,
+  "confidence": "high",
+  "hook_repeats": 7,
+  "lines": 31,
+  "why": "",
+  "source": "lyrics"
  },
  "the imbachi bhadra rajin bibin ashok|kokkedelic": {
   "unsure": true,
@@ -25047,16 +25072,6 @@
   "exit": 108,
   "confidence": "high",
   "source": "seed"
- },
- "wham|last christmas single version": {
-  "unsure": false,
-  "entry": 11,
-  "exit": 62,
-  "confidence": "high",
-  "hook_repeats": 7,
-  "lines": 69,
-  "why": "",
-  "source": "lyrics"
  },
  "whiskey myers|broken window serenade": {
   "unsure": false,
