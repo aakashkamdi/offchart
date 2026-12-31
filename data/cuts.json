@@ -447,6 +447,16 @@
   "confidence": "high",
   "source": "seed"
  },
+ "abeer arora|kangana tera ni": {
+  "unsure": false,
+  "entry": 28,
+  "exit": 83,
+  "confidence": "high",
+  "hook_repeats": 11,
+  "lines": 51,
+  "why": "",
+  "source": "lyrics"
+ },
  "abhijeet akriti kakar|police chorer preme porechhe": {
   "unsure": true,
   "entry": 37,
@@ -1201,6 +1211,16 @@
   "exit": 66,
   "confidence": "high",
   "source": "seed"
+ },
+ "alex warren|fever dream": {
+  "unsure": false,
+  "entry": 31,
+  "exit": 86,
+  "confidence": "high",
+  "hook_repeats": 3,
+  "lines": 43,
+  "why": "",
+  "source": "lyrics"
  },
  "alex warren|ordinary": {
   "unsure": false,
@@ -3247,6 +3267,16 @@
   "exit": 193,
   "confidence": "low",
   "source": "seed"
+ },
+ "ariana grande|hate that i made you love me": {
+  "unsure": false,
+  "entry": 48,
+  "exit": 102,
+  "confidence": "high",
+  "hook_repeats": 5,
+  "lines": 53,
+  "why": "",
+  "source": "lyrics"
  },
  "ariana grande|problem": {
   "unsure": true,
@@ -7120,16 +7150,6 @@
   "confidence": "high",
   "source": "seed"
  },
- "drake|headlines": {
-  "unsure": false,
-  "entry": 71,
-  "exit": 126,
-  "confidence": "high",
-  "hook_repeats": 11,
-  "lines": 57,
-  "why": "",
-  "source": "lyrics"
- },
  "drake|hotline bling": {
   "unsure": false,
   "entry": 33,
@@ -7328,6 +7348,16 @@
   "exit": 90,
   "confidence": "low",
   "source": "seed"
+ },
+ "ella langley morgan wallen|i can t love you anymore": {
+  "unsure": false,
+  "entry": 40,
+  "exit": 94,
+  "confidence": "high",
+  "hook_repeats": 5,
+  "lines": 62,
+  "why": "",
+  "source": "lyrics"
  },
  "ella langley|be her": {
   "unsure": false,
@@ -8848,6 +8878,16 @@
   "exit": 158,
   "confidence": "high",
   "source": "seed"
+ },
+ "harry styles|coming up roses": {
+  "unsure": false,
+  "entry": 213,
+  "exit": 246,
+  "confidence": "high",
+  "hook_repeats": 4,
+  "lines": 39,
+  "why": "",
+  "source": "lyrics"
  },
  "harry styles|watermelon sugar": {
   "unsure": false,
@@ -15748,6 +15788,16 @@
   "confidence": "high",
   "source": "seed"
  },
+ "noor chahal|ranjha": {
+  "unsure": false,
+  "entry": 3,
+  "exit": 49,
+  "confidence": "high",
+  "hook_repeats": 8,
+  "lines": 44,
+  "why": "",
+  "source": "lyrics"
+ },
  "nucleya benny dayal badshah|let s nacho": {
   "unsure": false,
   "entry": 24,
@@ -16823,6 +16873,16 @@
   "exit": 66,
   "confidence": "low",
   "source": "seed"
+ },
+ "post malone|i had some help": {
+  "unsure": false,
+  "entry": 45,
+  "exit": 99,
+  "confidence": "high",
+  "hook_repeats": 3,
+  "lines": 44,
+  "why": "",
+  "source": "lyrics"
  },
  "post malone|rockstar": {
   "unsure": false,
@@ -18405,11 +18465,6 @@
   "confidence": "high",
   "source": "seed"
  },
- "rasraj ji maharaj|hanuman chalisa lofi": {
-  "unsure": true,
-  "why": "the hook runs too short to cut",
-  "source": "lyrics"
- },
  "ratan kudi|dhakkan khol de kalalan": {
   "unsure": true,
   "entry": 42,
@@ -19471,16 +19526,6 @@
   "exit": 84,
   "confidence": "low",
   "source": "seed"
- },
- "sai abhyankkar rokesh|alaakaa loova from om chapter 1 udhiram the blood wood": {
-  "unsure": false,
-  "entry": 23,
-  "exit": 73,
-  "confidence": "high",
-  "hook_repeats": 3,
-  "lines": 59,
-  "why": "",
-  "source": "lyrics"
  },
  "sai abhyankkar sai smriti|aasa kooda": {
   "unsure": false,
@@ -20578,16 +20623,6 @@
   "exit": 67,
   "confidence": "low",
   "source": "seed"
- },
- "shaboozey|a bar song tipsy": {
-  "unsure": false,
-  "entry": 58,
-  "exit": 111,
-  "confidence": "high",
-  "hook_repeats": 6,
-  "lines": 43,
-  "why": "",
-  "source": "lyrics"
  },
  "shadaab hashmi neha kakkar|party shoes": {
   "unsure": false,
@@ -22363,6 +22398,16 @@
   "exit": 126,
   "confidence": "high",
   "source": "seed"
+ },
+ "sombr|12 to 12": {
+  "unsure": false,
+  "entry": 67,
+  "exit": 122,
+  "confidence": "high",
+  "hook_repeats": 4,
+  "lines": 44,
+  "why": "",
+  "source": "lyrics"
  },
  "sombr|my body isn t ready": {
   "unsure": false,
@@ -25072,16 +25117,6 @@
   "exit": 108,
   "confidence": "high",
   "source": "seed"
- },
- "whiskey myers|broken window serenade": {
-  "unsure": false,
-  "entry": 76,
-  "exit": 131,
-  "confidence": "high",
-  "hook_repeats": 7,
-  "lines": 55,
-  "why": "",
-  "source": "lyrics"
  },
  "will i am|scream shout": {
   "unsure": false,
