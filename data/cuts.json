@@ -1212,16 +1212,6 @@
   "confidence": "high",
   "source": "seed"
  },
- "alex warren|fever dream": {
-  "unsure": false,
-  "entry": 31,
-  "exit": 86,
-  "confidence": "high",
-  "hook_repeats": 3,
-  "lines": 43,
-  "why": "",
-  "source": "lyrics"
- },
  "alex warren|ordinary": {
   "unsure": false,
   "entry": 47,
@@ -3536,6 +3526,16 @@
   "confidence": "high",
   "source": "seed"
  },
+ "arjn kds fifty4 shreya ghoshal|kalyani remix": {
+  "unsure": false,
+  "entry": 40,
+  "exit": 93,
+  "confidence": "high",
+  "hook_repeats": 4,
+  "lines": 86,
+  "why": "",
+  "source": "lyrics"
+ },
  "arjun janya balu belagundi indu nagaraj|gangi gangi": {
   "unsure": false,
   "entry": 44,
@@ -4561,6 +4561,16 @@
   "confidence": "low",
   "source": "seed"
  },
+ "bad bunny|baile inolvidable": {
+  "unsure": false,
+  "entry": 154,
+  "exit": 210,
+  "confidence": "high",
+  "hook_repeats": 5,
+  "lines": 66,
+  "why": "",
+  "source": "lyrics"
+ },
  "bad bunny|yonaguni": {
   "unsure": false,
   "entry": 24,
@@ -5126,6 +5136,16 @@
   "exit": 227,
   "confidence": "low",
   "source": "seed"
+ },
+ "black eyed peas|i gotta feeling": {
+  "unsure": false,
+  "entry": 18,
+  "exit": 74,
+  "confidence": "high",
+  "hook_repeats": 16,
+  "lines": 71,
+  "why": "",
+  "source": "lyrics"
  },
  "black eyed peas|shut up": {
   "unsure": true,
@@ -6202,6 +6222,16 @@
   "confidence": "low",
   "source": "seed"
  },
+ "deepthi suresh anirudh ravichander super subu|bindaas": {
+  "unsure": false,
+  "entry": 77,
+  "exit": 124,
+  "confidence": "high",
+  "hook_repeats": 5,
+  "lines": 47,
+  "why": "",
+  "source": "lyrics"
+ },
  "demi lovato|confident": {
   "unsure": true,
   "entry": 11,
@@ -7150,6 +7180,16 @@
   "confidence": "high",
   "source": "seed"
  },
+ "drake|headlines": {
+  "unsure": false,
+  "entry": 71,
+  "exit": 126,
+  "confidence": "high",
+  "hook_repeats": 11,
+  "lines": 57,
+  "why": "",
+  "source": "lyrics"
+ },
  "drake|hotline bling": {
   "unsure": false,
   "entry": 33,
@@ -7348,16 +7388,6 @@
   "exit": 90,
   "confidence": "low",
   "source": "seed"
- },
- "ella langley morgan wallen|i can t love you anymore": {
-  "unsure": false,
-  "entry": 40,
-  "exit": 94,
-  "confidence": "high",
-  "hook_repeats": 5,
-  "lines": 62,
-  "why": "",
-  "source": "lyrics"
  },
  "ella langley|be her": {
   "unsure": false,
@@ -7626,11 +7656,11 @@
  },
  "finn askew|music all over her body": {
   "unsure": false,
-  "entry": 60,
-  "exit": 115,
+  "entry": 47,
+  "exit": 103,
   "confidence": "high",
-  "hook_repeats": 5,
-  "lines": 46,
+  "hook_repeats": 10,
+  "lines": 51,
   "why": "",
   "source": "lyrics"
  },
@@ -8878,16 +8908,6 @@
   "exit": 158,
   "confidence": "high",
   "source": "seed"
- },
- "harry styles|coming up roses": {
-  "unsure": false,
-  "entry": 213,
-  "exit": 246,
-  "confidence": "high",
-  "hook_repeats": 4,
-  "lines": 39,
-  "why": "",
-  "source": "lyrics"
  },
  "harry styles|watermelon sugar": {
   "unsure": false,
@@ -10406,6 +10426,16 @@
   "exit": 87,
   "confidence": "low",
   "source": "seed"
+ },
+ "journey|don t stop believin 2024 remaster": {
+  "unsure": false,
+  "entry": 98,
+  "exit": 153,
+  "confidence": "high",
+  "hook_repeats": 5,
+  "lines": 39,
+  "why": "",
+  "source": "lyrics"
  },
  "jubin nautiyal neeti mohan tanishk bagchi|socha hai": {
   "unsure": false,
@@ -15788,16 +15818,6 @@
   "confidence": "high",
   "source": "seed"
  },
- "noor chahal|ranjha": {
-  "unsure": false,
-  "entry": 3,
-  "exit": 49,
-  "confidence": "high",
-  "hook_repeats": 8,
-  "lines": 44,
-  "why": "",
-  "source": "lyrics"
- },
  "nucleya benny dayal badshah|let s nacho": {
   "unsure": false,
   "entry": 24,
@@ -15876,11 +15896,6 @@
   "hook_repeats": 3,
   "lines": 42,
   "why": "",
-  "source": "lyrics"
- },
- "olivia dean|a couple minutes": {
-  "unsure": true,
-  "why": "the hook runs too short to cut",
   "source": "lyrics"
  },
  "olivia dean|man i need": {
@@ -16904,16 +16919,6 @@
   "exit": 133,
   "confidence": "low",
   "source": "seed"
- },
- "praagya jvstsayin|zeher": {
-  "unsure": false,
-  "entry": 22,
-  "exit": 77,
-  "confidence": "high",
-  "hook_repeats": 4,
-  "lines": 28,
-  "why": "",
-  "source": "lyrics"
  },
  "prabh gill|bacha": {
   "unsure": true,
@@ -19527,6 +19532,16 @@
   "confidence": "low",
   "source": "seed"
  },
+ "sai abhyankkar rokesh|alaakaa loova from om chapter 1 udhiram the blood wood": {
+  "unsure": false,
+  "entry": 23,
+  "exit": 73,
+  "confidence": "high",
+  "hook_repeats": 3,
+  "lines": 59,
+  "why": "",
+  "source": "lyrics"
+ },
  "sai abhyankkar sai smriti|aasa kooda": {
   "unsure": false,
   "entry": 71,
@@ -20623,6 +20638,16 @@
   "exit": 67,
   "confidence": "low",
   "source": "seed"
+ },
+ "shaboozey|a bar song tipsy": {
+  "unsure": false,
+  "entry": 58,
+  "exit": 111,
+  "confidence": "high",
+  "hook_repeats": 6,
+  "lines": 43,
+  "why": "",
+  "source": "lyrics"
  },
  "shadaab hashmi neha kakkar|party shoes": {
   "unsure": false,
@@ -22364,6 +22389,16 @@
   "confidence": "low",
   "source": "seed"
  },
+ "slayyyter|brand new chanel": {
+  "unsure": false,
+  "entry": 196,
+  "exit": 237,
+  "confidence": "high",
+  "hook_repeats": 3,
+  "lines": 60,
+  "why": "",
+  "source": "lyrics"
+ },
  "snoop dogg|drop it like it s hot": {
   "unsure": true,
   "entry": 13,
@@ -22398,16 +22433,6 @@
   "exit": 126,
   "confidence": "high",
   "source": "seed"
- },
- "sombr|12 to 12": {
-  "unsure": false,
-  "entry": 67,
-  "exit": 122,
-  "confidence": "high",
-  "hook_repeats": 4,
-  "lines": 44,
-  "why": "",
-  "source": "lyrics"
  },
  "sombr|my body isn t ready": {
   "unsure": false,
@@ -23552,16 +23577,6 @@
   "confidence": "high",
   "source": "seed"
  },
- "taylor swift|patient zero": {
-  "unsure": false,
-  "entry": 73,
-  "exit": 127,
-  "confidence": "high",
-  "hook_repeats": 4,
-  "lines": 51,
-  "why": "",
-  "source": "lyrics"
- },
  "taylor swift|ready for it": {
   "unsure": true,
   "entry": 46,
@@ -23683,16 +23698,6 @@
   "exit": 103,
   "confidence": "high",
   "source": "seed"
- },
- "the goo goo dolls|iris": {
-  "unsure": false,
-  "entry": 64,
-  "exit": 113,
-  "confidence": "high",
-  "hook_repeats": 7,
-  "lines": 31,
-  "why": "",
-  "source": "lyrics"
  },
  "the imbachi bhadra rajin bibin ashok|kokkedelic": {
   "unsure": true,
@@ -26033,11 +26038,11 @@
  },
  "|": {
   "unsure": false,
-  "entry": 67,
-  "exit": 119,
-  "confidence": "medium",
-  "hook_repeats": 2,
-  "lines": 49,
+  "entry": 37,
+  "exit": 87,
+  "confidence": "high",
+  "hook_repeats": 3,
+  "lines": 34,
   "why": "",
   "source": "lyrics"
  }
