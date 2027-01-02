@@ -4561,16 +4561,6 @@
   "confidence": "low",
   "source": "seed"
  },
- "bad bunny|baile inolvidable": {
-  "unsure": false,
-  "entry": 154,
-  "exit": 210,
-  "confidence": "high",
-  "hook_repeats": 5,
-  "lines": 66,
-  "why": "",
-  "source": "lyrics"
- },
  "bad bunny|yonaguni": {
   "unsure": false,
   "entry": 24,
@@ -4945,6 +4935,16 @@
   "confidence": "low",
   "source": "seed"
  },
+ "benson boone|beautiful things": {
+  "unsure": false,
+  "entry": 73,
+  "exit": 126,
+  "confidence": "high",
+  "hook_repeats": 4,
+  "lines": 47,
+  "why": "",
+  "source": "lyrics"
+ },
  "berny ignatius k j yesudas k s chithra jyothi menon george peter|katturumbinu": {
   "unsure": true,
   "entry": 42,
@@ -5136,16 +5136,6 @@
   "exit": 227,
   "confidence": "low",
   "source": "seed"
- },
- "black eyed peas|i gotta feeling": {
-  "unsure": false,
-  "entry": 18,
-  "exit": 74,
-  "confidence": "high",
-  "hook_repeats": 16,
-  "lines": 71,
-  "why": "",
-  "source": "lyrics"
  },
  "black eyed peas|shut up": {
   "unsure": true,
@@ -7388,6 +7378,16 @@
   "exit": 90,
   "confidence": "low",
   "source": "seed"
+ },
+ "ella langley morgan wallen|i can t love you anymore": {
+  "unsure": false,
+  "entry": 40,
+  "exit": 94,
+  "confidence": "high",
+  "hook_repeats": 5,
+  "lines": 62,
+  "why": "",
+  "source": "lyrics"
  },
  "ella langley|be her": {
   "unsure": false,
@@ -22389,16 +22389,6 @@
   "confidence": "low",
   "source": "seed"
  },
- "slayyyter|brand new chanel": {
-  "unsure": false,
-  "entry": 196,
-  "exit": 237,
-  "confidence": "high",
-  "hook_repeats": 3,
-  "lines": 60,
-  "why": "",
-  "source": "lyrics"
- },
  "snoop dogg|drop it like it s hot": {
   "unsure": true,
   "entry": 13,
@@ -23577,6 +23567,16 @@
   "confidence": "high",
   "source": "seed"
  },
+ "taylor swift|patient zero": {
+  "unsure": false,
+  "entry": 73,
+  "exit": 127,
+  "confidence": "high",
+  "hook_repeats": 4,
+  "lines": 51,
+  "why": "",
+  "source": "lyrics"
+ },
  "taylor swift|ready for it": {
   "unsure": true,
   "entry": 46,
@@ -23698,6 +23698,16 @@
   "exit": 103,
   "confidence": "high",
   "source": "seed"
+ },
+ "the goo goo dolls|iris": {
+  "unsure": false,
+  "entry": 64,
+  "exit": 113,
+  "confidence": "high",
+  "hook_repeats": 7,
+  "lines": 31,
+  "why": "",
+  "source": "lyrics"
  },
  "the imbachi bhadra rajin bibin ashok|kokkedelic": {
   "unsure": true,
@@ -24821,6 +24831,11 @@
   "exit": 102,
   "confidence": "high",
   "source": "seed"
+ },
+ "vishal mishra anantha sriram|rendu hrudayalu from spirit telugu": {
+  "unsure": true,
+  "why": "no synced lyrics",
+  "source": "lyrics"
  },
  "vishal mishra mika singh jyotica tangri raj shekhar|bhasad macha": {
   "unsure": true,
